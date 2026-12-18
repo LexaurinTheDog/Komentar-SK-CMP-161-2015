@@ -555,6 +555,11 @@ Ustanovenie zabezpečuje trvalú archiváciu originálu závetu po skončení ko
 >
 > Ak treba, urobí súd aj bez návrhu neodkladné úkony, najmä zabezpečí dedičstvo, vykoná súpis na mieste samom, zverí veci osobnej potreby manželovi poručiteľa alebo inému členovi domácnosti, postará sa o predaj vecí, ktoré nemožno uschovať bez nebezpečenstva škody alebo nepomerných nákladov, prípadne ustanoví správcu dedičstva alebo jeho časti.
 
+**Judikatúra (z miestnych zdrojov) — § 179**
+
+- <a name="jud-sk-144099"></a>*NS SR* [6Cdo/217/2016](https://www.nsud.sk/data/att/544/649146.33796f.pdf#page=4) — 2017-09-25, PDF, s. 4 · [karta rozhodnutia](judikatura/NS-SR-6Cdo-217-2016.md)
+  > „Pre úplnosť dovolací súd dodáva, že vo všeobecnosti zmyslom neodkladných opatrení (s účinnosťou od 1. 7. 2016 neodkladných úkonov - § 179 C. m. p.) v dedičskom konaní je zabezpečiť, aby nedošlo k poškodeniu alebo k znehodnoteniu dedičstva.“
+
 Ustanovenie priznáva súdu širokú právomoc konať ex offo v naliehavých situáciách, ktoré si nemôžu počkať na štandardný priebeh konania a rozhodnutie o dedičstve. Demonštratívny výpočet (uvedený slovom „najmä") zahŕňa najtypickejšie neodkladné úkony: fyzické zabezpečenie dedičstva pred stratou či znehodnotením, vykonanie súpisu majetku priamo na mieste (napríklad v byte poručiteľa), zverenie vecí osobnej potreby pozostalému manželovi alebo inému členovi domácnosti (z humanitárnych a praktických dôvodov), predaj vecí podliehajúcich skaze alebo vyžadujúcich neprimerané náklady na úschovu, a napokon ustanovenie správcu dedičstva alebo jeho časti tam, kde je potrebná priebežná správa majetku ešte pred skončením konania. Spoločným menovateľom všetkých týchto opatrení je ochrana majetkovej podstaty dedičstva pred jeho znehodnotením alebo stratou počas trvania konania.
 
 ## Zabezpečenie dedičstva
