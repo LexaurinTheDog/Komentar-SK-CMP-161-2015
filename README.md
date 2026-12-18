@@ -1,6 +1,6 @@
 # Komentár k zákonu č. 161/2015 Z. z., Civilný mimosporový poriadok
 
-[Výber z judikatúry NS SR](judikatura/README.md)
+[Výber z judikatúry NS SR a ÚS SR](judikatura/README.md)
 
 Odborný komentár k slovenskému Civilnému mimosporovému poriadku — procesnému kódexu upravujúcemu konanie súdu v mimosporových veciach: konanie vo veciach starostlivosti súdu o maloletých, konanie o dedičstve, konanie o spôsobilosti na právne úkony, opatrovnícke konania, konanie o vyhlásení za mŕtveho, konanie o osvojení, konanie o výkone rozhodnutia vo veciach maloletých a niektoré ďalšie osobitné konania. Spolu s Civilným sporovým poriadkom (160/2015) a Správnym súdnym poriadkom (162/2015) tvorí trojicu procesných kódexov, ktoré od 1. júla 2016 nahradili pôvodný Občiansky súdny poriadok. Zákon nadobudol účinnosť 1. júla 2016. Komentár pokrýva Čl. I (§ 1 – § 397) — **404 paragrafových jednotiek**.
 

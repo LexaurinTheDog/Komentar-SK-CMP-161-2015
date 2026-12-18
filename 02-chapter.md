@@ -629,6 +629,11 @@ Odsek 2 určuje okamih vzniku správcovskej funkcie viazaný na doručenie uznes
 >
 > (3) Na výzvu súdu správca dedičstva predloží priebežnú správu o svojej činnosti.
 
+**Judikatúra ÚS SR — § 184**
+
+- <a name="jud-us-f81f7522-26ed-4d69-9c9d-6c756f26f53e"></a>*ÚS SR* [II. ÚS 478/2022](https://www.ustavnysud.sk/docDownload/f81f7522-26ed-4d69-9c9d-6c756f26f53e#page=4) — 2022-10-26, bod 19, s. 4 · [karta rozhodnutia](judikatura/US-SR-2022-2.US.478.2022.1.md)
+  > „Účelom ustanovenia správcu dedičstva je vytvorenie podmienok na to, aby boli počas konania zachované majetkové hodnoty patriace k dedičstvu (§ 184 CMP).“
+
 Odsek 1 vymedzuje vecný rozsah právomocí správcu — obmedzuje ich na úkony nevyhnutné na zachovanie majetkových hodnôt (teda konzervačné, nie dispozičné úkony presahujúce rámec bežnej správy) a striktne v rozsahu určenom súdom v uznesení o ustanovení (§ 183 ods. 1). Správca teda nie je oprávnený nakladať s majetkom nad rámec tejto správcovskej právomoci.
 
 Odsek 2 stanovuje kvalifikovaný štandard starostlivosti (odbornú starostlivosť, nie len bežnú starostlivosť) a s ním spojenú zodpovednosť za škodu spôsobenú porušením povinností vyplývajúcich z funkcie — táto zodpovednosť je dôsledkom dôverného charakteru funkcie, pri ktorej správca disponuje cudzím majetkom bez priebežného dohľadu vlastníkov (dedičov, ktorí ešte nie sú s istotou určení). Odsek 3 zabezpečuje priebežnú kontrolu výkonu funkcie prostredníctvom oprávnenia súdu vyžiadať si správu o činnosti kedykoľvek počas trvania správy, nielen pri jej skončení (na rozdiel od konečnej správy podľa § 186 ods. 3).

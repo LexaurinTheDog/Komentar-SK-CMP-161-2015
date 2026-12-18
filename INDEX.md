@@ -1,6 +1,6 @@
 # INDEX — Komentár k zákonu č. 161/2015 Z. z., Civilný mimosporový poriadok
 
-[Výber z judikatúry NS SR](judikatura/README.md)
+[Výber z judikatúry NS SR a ÚS SR](judikatura/README.md)
 
 - [00-uvod.md](00-uvod.md) — Úvod, metóda, základné údaje
 - [01-chapter.md](01-chapter.md) — Kapitola 01: Prvá časť — Všeobecné ustanovenia; Druhá časť, Prvá hlava — Konanie v prvej inštancii, všeobecné a osobitné ustanovenia (starostlivosť súdu o maloletých, poručníctvo, súhlas s uzavretím manželstva a i.) (§ 1 – § 132)
