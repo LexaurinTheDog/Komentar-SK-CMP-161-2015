@@ -555,6 +555,11 @@ Ustanovenie zabezpečuje trvalú archiváciu originálu závetu po skončení ko
 >
 > Ak treba, urobí súd aj bez návrhu neodkladné úkony, najmä zabezpečí dedičstvo, vykoná súpis na mieste samom, zverí veci osobnej potreby manželovi poručiteľa alebo inému členovi domácnosti, postará sa o predaj vecí, ktoré nemožno uschovať bez nebezpečenstva škody alebo nepomerných nákladov, prípadne ustanoví správcu dedičstva alebo jeho časti.
 
+**Judikatúra (z miestnych zdrojov) — § 179**
+
+- <a name="jud-sk-144099"></a>*NS SR* [6Cdo/217/2016](https://www.nsud.sk/data/att/544/649146.33796f.pdf#page=4) — 2017-09-25, PDF, s. 4 · [karta rozhodnutia](judikatura/NS-SR-6Cdo-217-2016.md)
+  > „Pre úplnosť dovolací súd dodáva, že vo všeobecnosti zmyslom neodkladných opatrení (s účinnosťou od 1. 7. 2016 neodkladných úkonov - § 179 C. m. p.) v dedičskom konaní je zabezpečiť, aby nedošlo k poškodeniu alebo k znehodnoteniu dedičstva.“
+
 Ustanovenie priznáva súdu širokú právomoc konať ex offo v naliehavých situáciách, ktoré si nemôžu počkať na štandardný priebeh konania a rozhodnutie o dedičstve. Demonštratívny výpočet (uvedený slovom „najmä") zahŕňa najtypickejšie neodkladné úkony: fyzické zabezpečenie dedičstva pred stratou či znehodnotením, vykonanie súpisu majetku priamo na mieste (napríklad v byte poručiteľa), zverenie vecí osobnej potreby pozostalému manželovi alebo inému členovi domácnosti (z humanitárnych a praktických dôvodov), predaj vecí podliehajúcich skaze alebo vyžadujúcich neprimerané náklady na úschovu, a napokon ustanovenie správcu dedičstva alebo jeho časti tam, kde je potrebná priebežná správa majetku ešte pred skončením konania. Spoločným menovateľom všetkých týchto opatrení je ochrana majetkovej podstaty dedičstva pred jeho znehodnotením alebo stratou počas trvania konania.
 
 ## Zabezpečenie dedičstva
@@ -623,6 +628,11 @@ Odsek 2 určuje okamih vzniku správcovskej funkcie viazaný na doručenie uznes
 > (2) Správca dedičstva je povinný pri výkone funkcie postupovať s odbornou starostlivosťou a zodpovedá za škodu, ktorá vznikla porušením povinností vyplývajúcich z funkcie správcu dedičstva.
 >
 > (3) Na výzvu súdu správca dedičstva predloží priebežnú správu o svojej činnosti.
+
+**Judikatúra ÚS SR — § 184**
+
+- <a name="jud-us-f81f7522-26ed-4d69-9c9d-6c756f26f53e"></a>*ÚS SR* [II. ÚS 478/2022](https://www.ustavnysud.sk/docDownload/f81f7522-26ed-4d69-9c9d-6c756f26f53e#page=4) — 2022-10-26, bod 19, s. 4 · [karta rozhodnutia](judikatura/US-SR-2022-2.US.478.2022.1.md)
+  > „Účelom ustanovenia správcu dedičstva je vytvorenie podmienok na to, aby boli počas konania zachované majetkové hodnoty patriace k dedičstvu (§ 184 CMP).“
 
 Odsek 1 vymedzuje vecný rozsah právomocí správcu — obmedzuje ich na úkony nevyhnutné na zachovanie majetkových hodnôt (teda konzervačné, nie dispozičné úkony presahujúce rámec bežnej správy) a striktne v rozsahu určenom súdom v uznesení o ustanovení (§ 183 ods. 1). Správca teda nie je oprávnený nakladať s majetkom nad rámec tejto správcovskej právomoci.
 
