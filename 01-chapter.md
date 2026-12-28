@@ -7,6 +7,11 @@
 
 Ustanovenie § 1 vymedzuje predmet celej právnej úpravy formou odkazu na jednotlivé skutkové podstaty, ktoré zákon v ďalších častiach výslovne pomenúva. Civilný mimosporový poriadok tak nezakladá všeobecnú právomoc súdu konať mimosporovým spôsobom o čomkoľvek, čo nemá povahu sporu medzi rovnocennými stranami, ale viaže aplikáciu tohto kódexu výlučne na tie veci, ktoré sú v ňom taxatívne uvedené (najmä konania vo veciach rodinnoprávnych, konanie o dedičstve, konanie o spôsobilosti na právne úkony, konania týkajúce sa obchodných spoločností a družstiev a ďalšie osobitné konania upravené v druhej časti zákona). Ak určitá vec nie je v zákone výslovne označená ako mimosporová, súd postupuje podľa Civilného sporového poriadku, ktorý je vo vzťahu k CMP normou všeobecnou. Toto ustanovenie má tak predovšetkým delimitačnú funkciu – oddeľuje pôsobnosť dvoch procesných kódexov a zabraňuje pochybnostiam o tom, podľa ktorého predpisu sa má vec prejednať.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [18SKomp/14/2025](https://www.nssud.sk/rozhodovacia-cinnost/) — 10. 11. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-18SKomp-14-2025.md)
+  > „Osobitnou podkategóriou právomoci súdov sú veci, ktoré sú ustanovené v Civilnom mimosporovom poriadku a ktoré podľa jeho § 1 CMP súdy prejednávajú a rozhodujú v civilnom mimosporovom konaní.“
+
 ### § 2
 
 **Doslovné znenie:**
@@ -41,6 +46,11 @@ Odsek 1 zakotvuje subsidiárnu aplikáciu Civilného sporového poriadku – CMP
 
 Ustanovenie upravuje miestnu príslušnosť subsidiárne k osobitným úpravám pri jednotlivých typoch konaní v druhej časti zákona. Odsek 1 stanovuje prednosť osobitnej úpravy príslušnosti (napr. pri konaní o dedičstve, o rozvode, vo veciach starostlivosti o maloletých), odsek 2 zavádza zvyškové (rezíduálne) pravidlo – ak osobitná úprava chýba, príslušný je všeobecný súd navrhovateľa, teda súd podľa jeho bydliska či sídla. Odseky 3 a 4 koncentrujú niektoré agendy do rúk špecializovaných súdov v Bratislave (Mestský súd Bratislava II a Mestský súd Bratislava IV), čo je dôsledok reformy súdnej mapy a snahy o špecializáciu sudcov v citlivých alebo odborne náročných veciach. Odseky 5 a 6 potom prekrížene rozdeľujú odvolaciu agendu medzi krajské súdy tak, aby odvolací súd nebol súdom, ktorý by inak v danom kraji rozhodoval prvostupňovo (ide o zámernú funkčnú deľbu zamedzujúcu prílišnej koncentrácii agendy na jednom krajskom súde). Odsek 7 rieši miesto konania pojednávania pred krajským súdom – z dôvodu blízkosti účastníkom sa pojednávanie zásadne koná v obvode okresného súdu, ktorého rozhodnutie sa napáda, pričom táto úprava je doplnená možnosťou účasti prostredníctvom videokonferencie.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Ndc/46/2023](https://obcan.justice.sk/content/public/item/78a543dd-5b17-41f0-8475-17a6e2c9ae4d) — 14. 12. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Ndc-46-2023.md)
+  > „Najvyšší súd preto dospel k záveru, že nadriadený (odvolací) súd v kauzálne určených veciach daných miestnou príslušnosťou odvolacích súdov podľa § 3 ods. 5 písm. a), písm. b) a písm. c) CMP bude rozhodovať vo (všetkých) veciach spojených s týmito kauzálne určenými konaniami. Opačný záver by viedol k popretiu hlavného zámeru súdnej reformy, aby veci rodinnoprávnej (tzv. poručenskej) agendy rozhodovali súdy, na ktorom sú zriadené senáty špecializujúce sa na rodinnoprávnu (poručenskú) agendu.“
+
 ### § 4
 
 **Doslovné znenie:**
@@ -65,6 +75,11 @@ Ide o prejav zásady oficiality a verejnoprávneho charakteru mimosporového kon
 > (3) Právne účinky spojené s podaním návrhu na začatie konania alebo iného podania zostávajú pri postúpení veci zachované.
 
 Postúpenie veci pri zistení nepríslušnosti prebieha bez formálneho rozhodnutia (uznesenia), čo zrýchľuje procesný postup a odbremeňuje strany od nutnosti podávať opravný prostriedok proti postupujúcemu úkonu. Ak medzi súdmi vznikne spor o príslušnosť (súd, ktorému bola vec postúpená, s postúpením nesúhlasí), rieši sa kladný alebo záporný kompetenčný konflikt predložením spisu spoločne nadriadenému súdu, prípadne priamo nadriadenému súdu prijímajúceho súdu, ak ide výlučne o spor o miestnu príslušnosť; rozhodnutie o príslušnosti je pre oba súdy záväzné a vylučuje ďalšie prieťahy spôsobené opakovaným postupovaním veci. Odsek 3 chráni navrhovateľa pred negatívnymi dôsledkami chybného podania návrhu na nepríslušnom súde – všetky hmotnoprávne aj procesné účinky spojené s podaním (napr. stavenie premlčacej alebo prekluzívnej lehoty) zostávajú zachované aj po postúpení veci príslušnému súdu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Ndc/58/2023](https://obcan.justice.sk/content/public/item/572e6939-27e9-4922-adde-ca835070157f) — 14. 12. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Ndc-58-2023.md)
+  > „Nadriadený súd, ktorý je príslušný rozhodnúť spor o miestnu príslušnosť, nie je v § 6 ods. 2 CMP špecifikovaný, no s prihliadnutím i na špecifickú povahu týchto konaní pri aplikácii vyššie citovaného čl. 3 ods. 2 CMP (s prihliadnutím na zachovanie princípov všeobecnej spravodlivosti a princípov, na ktorých spočíva tento zákon tak, aby výsledkom bolo rozumné usporiadanie procesných vzťahov), možno dospieť k záveru, že v týchto veciach bude nadriadeným súdom Krajský súd v Trnave (kauzálne nadriadený súd, t. j. súd špecializovaný na rodinnoprávnu agendu). Opačný záver by sa priečil účelu súdnej reformy (popieral by jej zmysel); na zreteli treba mať aj zachovanie plynulosti a rýchlosti konania.“
 
 ### § 6a
 
@@ -334,12 +349,30 @@ Ustanovenie výslovne vylučuje aplikáciu niektorých inštitútov CSP, ktoré 
 
 Toto ustanovenie je jadrom vyšetrovacej (inkvizičnej, resp. oficiálnej vyšetrovacej) zásady, ktorá v mimosporovom konaní nahrádza zásadu prejednávaciu typickú pre spor. Súd nie je viazaný len skutkovými tvrdeniami a dôkaznými návrhmi účastníkov, ale má povinnosť aktívne smerovať k zisteniu skutočného (materiálneho) stavu veci, čo je nevyhnutným predpokladom spravodlivého rozhodnutia vo veciach, kde je vysoký verejný záujem na správnosti rozhodnutia (napr. status osoby, starostlivosť o maloletého, spôsobilosť na právne úkony).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3CdoR/9/2024](https://obcan.justice.sk/content/public/item/1ec50bf3-d6a6-4fca-9f2a-134d141406fd) — 19. 3. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3CdoR-9-2024.md)
+  > „Súd je povinný na účely zistenia skutočného stavu veci vykonať všetky potrebné dôkazy, aj keď ich účastníci konania nenavrhli. Uvedený článok determinuje materiálne vedenie konania a ukladá súdu povinnosť zistiť skutočný stav veci. Ak aj účastníci konania nevyvinú aktivitu, aby bol skutočný stav veci dostatočne spoľahlivo zistený pre následné rozhodnutie, má súd podľa vyšetrovacieho princípu povinnosť prebrať za nich procesnú aktivitu a vykonať aj dôkazy, ktoré účastníci nenavrhli. Dôkazné bremeno a zodpovednosť za riadne zistenie skutočného stavu veci má teda súd.“
+  *Poznámka:* Pasáž vykladá čl. 6 CMP; podľa rozhodnutia na tento článok nadväzuje § 35 CMP.
+- *NS SR* [9Cdo/339/2021](https://obcan.justice.sk/content/public/item/9c0253c5-33d5-46e8-98c6-6910cd4bdd99) — 22. 2. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9Cdo-339-2021.md)
+  > „I keď súd v konaniach podľa Civilného mimosporového konania má zisťovať skutočný stav veci (§ 35 CMP), nemôže byť na neho prenášaná zodpovednosť účastníka za jeho vlastné záležitosti.“
+- *NS SR* [1CdoGp/2/2021](https://obcan.justice.sk/content/public/item/874a9ed6-e15a-44d9-9473-9a04eb620d49) — 25. 11. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1CdoGp-2-2021.md)
+  > „Dedičský súd, t. j. notár ako súdny komisár sa pri zisťovaní majetku a dlhov poručiteľa riadi všeobecnými pravidlami dokazovania v mimosporovom konaní (§ 35 až § 37 CMP). Dedičský súd je povinný zistiť skutočný stav veci (vyšetrovací princíp), pričom nie je limitovaným dôkaznými návrhmi účastníkov konania, ani ich zhodnými skutkovými tvrdeniami.“
+
 ### § 36
 
 **Doslovné znenie:**
 > Súd je povinný vykonať aj iné dôkazy, ako navrhli účastníci, ak je to potrebné na zistenie skutočného stavu veci.
 
 Ustanovenie konkretizuje zásadu z § 35 do podoby konkrétnej procesnej povinnosti súdu v oblasti dokazovania – súd nie je pri vykonávaní dokazovania viazaný len návrhmi účastníkov, ale je povinný z vlastnej iniciatívy vykonať aj ďalšie dôkazy, ak je to potrebné na zistenie skutočného stavu veci. Ide o zásadný rozdiel oproti sporovému konaniu, kde platí prejednávacia zásada a súd vykonáva v zásade len navrhnuté dôkazy; v mimosporovej agende táto povinnosť zaručuje, že rozhodnutie nebude len výsledkom procesnej aktivity (či neaktivity) účastníkov, ale skutočne zisteného skutkového stavu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1CdoGp/2/2021](https://obcan.justice.sk/content/public/item/874a9ed6-e15a-44d9-9473-9a04eb620d49) — 25. 11. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1CdoGp-2-2021.md)
+  > „Z citovaného zákonného ustanovenia § 36 CMP vyplýva, že v mimosporových konaniach, ktorým je aj konanie o schválení právneho úkonu maloletého (§ 111 písm. i) CMP), platí vyšetrovacia zásada, ktorá znamená, že súd je povinný zisťovať čo najdôslednejšie skutočný stav veci.“
+- *NS SR* [4Asan/4/2020](https://obcan.justice.sk/content/public/item/d0c3d4b7-4ca1-4d56-b06d-b903b3ddea61) — 1. 3. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Asan-4-2020.md)
+  > „Kasačný súd taktiež považuje za nepochybný záver, zastávaný v doterajšej rozhodovacej praxi najvyššieho súdu (rozhodnutia najvyššieho súdu vedené v konaniach vedených pod sp. zn. 3Asan/3/2020, sp. zn. 6Asan/4/2020, sp. zn. 8Asan/7/2020), že sa podľa aktuálnej právnej úpravy na konanie podľa § 16 ods. 5 zákona o RPVS, a teda na konanie o námietkach, na konanie podľa § 12 a na konanie o pokute, primerane použijú ustanovenia Civilného mimosporového poriadku, s výnimkou aplikácie čl. 6 CMP a § 35 a § 36 CMP, nepochybne teda ide o konanie súkromnoprávneho nesporového charakteru.“
+  *Poznámka:* Rozhodnutie sa týka konaní podľa zákona č. 315/2016 Z. z. o registri partnerov verejného sektora, nie konaní upravených priamo v CMP.
 
 ### § 37
 
@@ -356,6 +389,17 @@ Ustanovenie umožňuje súdu procesnú ekonómiu tam, kde sa účastníci zhoduj
 > (2) Názor maloletého zisťuje súd spôsobom zodpovedajúcim jeho veku a vyspelosti. Podľa povahy veci zisťuje súd názor maloletého bez prítomnosti iných osôb.
 
 Ustanovenie premieta do procesnej roviny právo dieťaťa byť vypočuté, vyplývajúce z Dohovoru o právach dieťaťa a z Čl. 4 základných princípov zákona. Odsek 1 ukladá súdu povinnosť prihliadnuť na názor maloletého účastníka, ak je tento schopný svoj názor samostatne vyjadriť – schopnosť sa posudzuje individuálne, nie podľa pevne stanovenej vekovej hranice. Odsek 2 upravuje spôsob zisťovania tohto názoru – musí zodpovedať veku a vyspelosti dieťaťa (napr. formou primeranou jeho chápaniu, prípadne za asistencie odborníka) a podľa povahy veci sa má vykonať bez prítomnosti iných osôb (najmä rodičov), aby sa predišlo ovplyvňovaniu dieťaťa a zabezpečila sa autenticita jeho vyjadrenia.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2CdoR/1/2025](https://obcan.justice.sk/content/public/item/968d8fa8-08a8-496c-bb7f-74ccca9c8afd) — 30. 4. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2CdoR-1-2025.md)
+  > „Rešpektujúc participačné práva dieťaťa a záväzky vyplývajúce z Dohovoru o právach dieťaťa, premietnuté do § 38 ods. 2 CMP nová právna úprava uprednostňuje priame zisťovanie názoru maloletého, aby bol naplnený účel zachovania ochrany a presadzovania najlepšieho záujmu dieťaťa v konfrontácii s jeho autonómiou vôle“
+  >
+  > „Jedným z kritérií bude teda povaha predmetu konania, keď najmä vo veciach zložitejších a tiež takých, ktoré sú závažným zásahom do postavenia dieťaťa alebo ho môžu zaťažiť konfliktom lojality a následným pocitom viny, je dôvodné uskutočnenie zistenia názoru maloletého bez prítomnosti iných osôb.“
+  >
+  > „Dovolací súd dopĺňa, že účelom predmetného ustanovenia § 38 ods. 2 CMP je zabezpečiť naozaj úprimné odpovede, bez tlaku, možnosti ovplyvnenia, ale aj bez obáv z následkov vyjadreného názoru dieťaťa na ďalšie vzťahy s jeho blízkymi. V záujme uchránenia maloletého pred možnými následkami prebieha zisťovanie jeho názoru iba so súdom a je úplne logické, že iba súd sa oboznamuje so záznamom, prípadne iným zachytením tohto pohovoru. Je povinnosťou súdu svoje skutkové zistenia vyhodnotiť tak, aby nedošlo k porušeniu práva na spravodlivý proces ďalších účastníkov konania“
+- *NS SR* [4Cdo/137/2022](https://obcan.justice.sk/content/public/item/9034e92b-7d5b-4f10-9c8f-d8dddbea7310) — 25. 7. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Cdo-137-2022.md)
+  > „Pokiaľ dovolatelia namietali porušenie čl. 4, § 38 a § 116 CMP vo vzťahu k maloletým žalobcom 2/ a 3/, tak dovolací súd uvádza, že v zmysle § 1 CMP sa ustanovenia Civilného mimosporového poriadku aplikujú len na konania ustanovené v tomto zákone. Nie je teda prípustné subsidiárne aplikovať ustanovenia tohto zákona na sporové konanie (alebo konanie v správnom súdnictve či konanie upravené v iných právnych predpisoch), o ktoré ide v prejednávanom prípade.“
 
 ### § 39
 
@@ -467,12 +511,22 @@ Rovnako ako pri dedičskom konaní, aj v konaní o umorenie listiny (vyhlásenie
 
 Základné pravidlo pre náhradu trov konania medzi účastníkmi navzájom je v mimosporovej agende opačné než v spore, kde spravidla platí zásada úspechu (kto mal vo veci úspech, má nárok na náhradu trov od neúspešnej strany). V mimosporovom konaní naopak platí, že žiaden účastník nemá nárok na náhradu trov od druhého, ibaže zákon pri konkrétnom type konania ustanovuje výnimku (ako napríklad v § 53 alebo § 54). Táto koncepcia zodpovedá povahe mimosporových vecí, kde sa spravidla nerozhoduje o spore medzi protichodnými záujmami v ekonomickom zmysle, ale o usporiadaní právnych pomerov, kde pojem „úspech vo veci" nemusí byť jednoznačne aplikovateľný.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9CdoR/2/2026](https://obcan.justice.sk/content/public/item/2743a218-2611-4511-afe2-84a075ec7e29) — 16. 6. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9CdoR-2-2026.md)
+  > „Keďže neboli dané dôvody na priznanie náhrady trov konania podľa § 54 ani podľa § 55 CMP, dovolací súd aplikoval základnú úpravu náhrady trov mimosporového konania ustanovenú v § 52 CMP, podľa ktorej žiaden z účastníkov nemá nárok na náhradu trov konania.“
+
 ### § 53
 
 **Doslovné znenie:**
 > V konaní vo veciach určenia rodičovstva a v konaniach vo veciach notárskych úschov môže súd priznať náhradu trov konania účastníkom, ktorí mali vo veci úspech, proti účastníkom, ktorí úspech nemali, ak to možno spravodlivo požadovať.
 
 Ustanovenie zavádza výnimku zo zásady vylúčenia náhrady trov (§ 52) pre dva typovo odlišné okruhy konaní – konania vo veciach určenia rodičovstva a konania vo veciach notárskych úschov – kde už možno vysledovať prvky sporu medzi účastníkmi s protichodnými záujmami, a teda je odôvodnené priznať úspešnému účastníkovi náhradu trov proti neúspešnému. Priznanie náhrady je však fakultatívne (súd „môže" priznať, nie „musí") a viazané na korektívne kritérium spravodlivosti – aj v týchto konaniach teda súd musí zvážiť okolnosti konkrétneho prípadu predtým, než náhradu trov prizná.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6CdoR/1/2024](https://obcan.justice.sk/content/public/item/08fbedbf-2bdf-487e-abd0-38b71ed5ff1d) — 28. 11. 2024, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6CdoR-1-2024.md)
+  > „V takto skončenom dovolacom konaní žalobca s dovolaním neuspel a takémuto jeho neúspechu zodpovedal (s ohľadom na povahu veci plný) procesný úspech žalovaných (jeho súperov). Dovolací súd preto, pre už vyššie spomínanú povahu konania v prejednávanej veci ako sporu (navzdory jeho legislatívnemu zaradeniu do CMP) a v súlade s úpravou z ustanovení §§ 53 a 105 CMP a § 255 ods. 1, § 262 ods. 1 a § 438 ods. 1 CSP rozhodol o nároku úspešných žalovaných na náhradu trov dovolacieho konania“
 
 ### § 54
 
@@ -576,6 +630,15 @@ Ustanovenie rozširuje dispozičné oprávnenie navrhovateľa meniť návrh na z
 
 Ustanovenie prenáša princíp neviazanosti súdu návrhmi účastníkov (§ 40) do odvolacieho konania – tam, kde je daný verejný záujem odôvodňujúci možnosť začať konanie ex offo, odvolací súd nie je limitovaný rozsahom, v akom bolo rozhodnutie napadnuté odvolaním, a môže preskúmať a zmeniť napadnuté rozhodnutie aj nad rámec odvolacieho návrhu. Táto úprava zabezpečuje konzistentnosť medzi prvostupňovým a odvolacím konaním v otázke miery ochrany verejného záujmu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9CdoR/9/2025](https://obcan.justice.sk/content/public/item/1a1f21a9-947d-476f-a3c9-121e4be9db4d) — 17. 12. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9CdoR-9-2025.md)
+  > „V konaniach vo veciach starostlivosti súdu o maloletých nie je odvolací súd viazaný rozsahom odvolania (§ 65 CMP).“
+  >
+  > „Procesný postup odvolacieho súdu preto nemožno v danom prípade považovať za formalistický, naopak, odvolací súd postupoval v súlade so základnými zásadami mimosporového konania, najmä vyšetrovacím princípom a princípom oficiality v záujme zistenia skutočného stavu veci.“
+- *NS SR* [9CdoR/14/2025](https://obcan.justice.sk/content/public/item/cd77cdb9-a0ef-4ea6-9691-8d5306438998) — 27. 1. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9CdoR-14-2025.md)
+  > „Napokon je potrebné dodať, že konanie vo veciach starostlivosti súdu o maloletých je konaním, v ktorom súdy nie sú striktne viazané návrhmi účastníkov konania (§ 40 a § 65 CMP) a majú možnosť stanoviť vzájomné práva a povinnosti rodičov aj inak, než bolo vymedzené v návrhoch účastníkov konania.“
+
 ### § 65a
 
 **Doslovné znenie:**
@@ -611,6 +674,13 @@ Ustanovenie zavádza kauzálny korektív pre relevanciu procesných vád konania
 > Odvolací súd dokazovanie zopakuje alebo doplní, ak to pre zistenie skutočného stavu veci považuje za potrebné.
 
 Ustanovenie priznáva odvolaciemu súdu v mimosporovej agende širšie dokazovacie oprávnenia než v sporovom konaní – môže dokazovanie vykonané pred súdom prvej inštancie zopakovať alebo ho doplniť o nové dôkazy (v nadväznosti na § 63), ak to považuje za potrebné pre zistenie skutočného stavu veci. Táto úprava umožňuje odvolaciemu súdu vo vhodných prípadoch rozhodnúť sám vo veci bez potreby vrátenia veci súdu prvej inštancie, čím sa napĺňa zásada rýchlosti konania.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Cdo/63/2021](https://obcan.justice.sk/content/public/item/5626eeff-3b73-4268-b86b-c75ce359a048) — 24. 8. 2022, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Cdo-63-2021.md)
+  > „Uvedené ustanovenie zakotvuje povinnosť súdu zopakovať alebo doplniť dokazovanie, ak to je potrebné na to, aby bol skutočný stav zistený riadne a dôsledne. Z uvedeného vyplýva, že len čo sa odvolací súd domnieva, že súd prvej inštancie nedostatočne zistil skutkový stav, má sám povinnosť ho riadne zistiť, a to doplnením alebo zopakovaním dokazovania. Nedostatočne zistený skutkový stav môže byť dôsledkom toho, že súd na základe vykonaných dôkazov dospel k nesprávnym skutkovým zisteniam; vtedy prichádza do úvahy zopakovanie dokazovania. Doplnenie dokazovania prichádza do úvahy zase vtedy, ak súd prvej inštancie nevykonal dôkaz, ktorý strana navrhla, alebo ak súd sám ex offo považuje za potrebné dôkaz vykonať. Na tento účel odvolací súd nariadi pojednávanie.“
+- *NS SR* [8CdoR/9/2025](https://obcan.justice.sk/content/public/item/bdebf251-8614-4600-acbb-f68142aaf824) — 26. 11. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8CdoR-9-2025.md)
+  > „V zmysle CMP odvolací súd pritom dokazovanie zopakuje alebo doplní, (len) ak to pre zistenie skutočného stavu veci považuje za nevyhnutné (§ 68 CMP). O tom, či je potrebné vo veci zopakovať alebo doplniť dokazovanie, rozhoduje odvolací súd.“
 
 ### § 69
 
@@ -696,12 +766,32 @@ Ustanovenie rozširuje aktívnu legitimáciu na podanie mimoriadneho opravného 
 
 Ustanovenie vylučuje dovolanie (mimoriadny opravný prostriedok na Najvyšší súd Slovenskej republiky) proti rozsudkom o osobnom stave manželov, obdobne ako pri žalobe na obnovu konania podľa § 74, a zároveň aj proti uzneseniam v konaní o návrat maloletého do cudziny. Kým pri veciach osobného stavu je dôvodom právna istota, pri konaní o návrat maloletého je dôvodom predovšetkým požiadavka na maximálnu rýchlosť konania vyplývajúca z medzinárodných záväzkov Slovenskej republiky (Haagsky dohovor) – dovolacie konanie by svojou dĺžkou mohlo zmariť účel rýchleho návratu dieťaťa.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4CdoR/6/2025](https://obcan.justice.sk/content/public/item/93f1f153-3fdc-472d-91e9-d2d9340e977c) — 25. 6. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4CdoR-6-2025.md)
+  > „Civilný mimosporový poriadok vo veciach rozvodu manželstva obsahuje osobitnú úpravu dovolacieho konania, kde dovolanie nie je prípustné proti rozsudku, ktorým sa vyslovilo, že manželstvo sa rozvádza (pozri § 76 CMP).“
+  >
+  > „Najvyšší súd v tejto súvislosti dodáva, že prípustnosť dovolania proti rozhodnutiu vydanému odvolacím súdom v konaní o rozvod manželstva je v zmysle § 76 CMP vylúčená a nemôžu ju založiť ani prípadné procesné vady konania uvedené v § 420 CSP.“
+- *NS SR* [2Cdo/61/2018](https://obcan.justice.sk/content/public/item/df810807-05d3-4d94-bccc-dd5ca7c7eb71) — 31. 5. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Cdo-61-2018.md)
+  > „CMP obsahuje osobitnú úpravu (aj dovolania a podmienok jeho prípustnosti), ktorá sa vzťahuje na veci v pôsobnosti tohto procesného predpisu (viď § 76 a § 77 CMP).“
+  >
+  > „Vzhľadom na vyššie uvedené možno uzavrieť, že prípustnosť dovolania manželky podaného po 1. júli 2016 proti rozsudku, ktorým sa vyslovilo, že sa manželstvo rozvádza, je v zmysle § 76 CMP vylúčené a nemôžu ju založiť ani prípadné procesné vady konania uvedené v § 420 CSP a rovnako ani prípadné nesprávne právne posúdenie v zmysle § 421 ods. 1 CSP.“
+- *NS SR* [2Cdo/107/2019](https://www.nsud.sk/data/att/ab2/513538.bf788a.pdf) — 30. 4. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Cdo-107-2019.md)
+  > „Na konania podľa osobitného predpisu (CMP) sa použije CSP, ak CMP neustanovuje inak (§ 2 ods. l CMP). V danom prípade práve zákon v § 76 CMP (osobitný predpis, ktorý má prednosť pred všeobecným predpisom) vymedzuje prípady, v ktorých (v pôsobnosti tohto osobitného zákona) dovolanie prípustné nie je (bod 12. tohto rozhodnutia). Dovolací súd tiež akcentuje, že súd svojím poučením nemôže založiť prípustnosť dovolania, ktorá je zákonom vylúčená.“
+
 ### § 77
 
 **Doslovné znenie:**
 > Dovolací súd nie je viazaný rozsahom dovolania vo veciach, v ktorých možno začať konanie aj bez návrhu.
 
 Ustanovenie prenáša princíp neviazanosti súdu rozsahom opravného prostriedku (uplatnený už pri odvolaní v § 65) aj do dovolacieho konania – tam, kde je daný verejný záujem odôvodňujúci možnosť začatia konania ex offo, dovolací súd nie je viazaný rozsahom, v akom bolo rozhodnutie napadnuté dovolaním, a môže ho preskúmať v širšom rozsahu, ak si to ochrana dotknutého záujmu vyžaduje.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5CdoR/17/2023](https://obcan.justice.sk/content/public/item/f5c733bc-cd5a-4986-aa3c-8e27f0dc729b) — 25. 1. 2024, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5CdoR-17-2023.md)
+  > „Ak dovolateľka v tejto súvislosti poukázala na § 77 CMP, v zmysle ktorého dovolací súd nie je viazaný rozsahom dovolania vo veciach, v ktorých možno začať konanie aj bez návrhu, žiada sa uviesť, že konaním, ktoré možno začať aj bez návrhu je aj (vychádzajúc z § 121 CMP) konanie o priznaní, obmedzení alebo o pozbavení rodičovských práv a povinností alebo o pozastavení ich výkonu. Z právnej úpravy Civilného sporového poriadku možno ale vyvodiť, že rozsahom dovolania (§ 439 CSP) treba rozumieť napadnuté výroky rozhodnutia odvolacieho súdu, dôvodmi dovolania sú námietky uvedené dovolateľom podľa ustanovení § 431 CSP a § 432 CSP. Rozsahom dovolania teda nemožno rozumieť revíziu skutkových zistení (skutočného stavu veci) urobených (zisteného) v právoplatne skončenom konaní súdov nižších inštancií.“
+- *NS SR* [3Cdo/88/2017](https://obcan.justice.sk/content/public/item/6192ab7d-d3e1-47cc-b6be-bc9e6a876dd3) — 19. 3. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Cdo-88-2017.md)
+  > „Dovolací súd je dovolacími dôvodmi viazaný (§ 440 CSP). Dovolacím dôvodom je nesprávnosť vytýkaná v dovolaní (porovnaj § 428 CSP). Dovolací súd nie je viazaný rozsahom dovolania vo veciach, v ktorých možno začať konanie aj bez návrhu (§ 77 CMP). Rozsahom dovolania (kvantitatívnou stránkou dovolania) sa rozumie dovolateľom vykonané určenie toho, či napáda všetky výroky rozhodnutia odvolacieho súdu, alebo len niektorý (niektoré) z nich.“
 
 ### § 77a
 
@@ -1018,6 +1108,17 @@ Obdobne ako pri rozvodovom konaní (§ 100) zákon zakotvuje obligatórne proces
 
 Ustanovenie predstavuje kľúčový katalóg agendy patriacej pod konanie vo veciach starostlivosti súdu o maloletých – ide o najrozsiahlejšiu a najfrekventovanejšiu skupinu mimosporových konaní, zahŕňajúcu tak bežné otázky výkonu rodičovských práv a povinností a výživy (písm. b, c), ako aj závažnejšie zásahy do rodinnej starostlivosti (ústavná starostlivosť, výchovné a ochranné opatrenia, poručníctvo, opatrovníctvo – písm. e, f, l, m, n), náhradné formy starostlivosti o dieťa mimo pôvodnej rodiny (pestúnska starostlivosť, náhradná osobná starostlivosť – písm. o, p), ako aj administratívno-právne otázky súvisiace so správou majetku a právnym zastupovaním maloletého (písm. i, j, k). Písmeno r) obsahuje generálnu klauzulu umožňujúcu zaradenie ďalších vecí týkajúcich sa maloletých, ak tak ustanovuje osobitný predpis, čo zaručuje, že katalóg zostáva otvorený pre budúci vývoj právnej úpravy starostlivosti o deti.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5CdoR/15/2025](https://obcan.justice.sk/content/public/item/4015a04e-8137-494b-90e8-77abfa23e8dc) — 27. 11. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5CdoR-15-2025.md)
+  > „Najvyšší súd tak judikoval, že v civilných mimosporových konaniach je možné návrhom uplatniť aj neodkladné opatrenia podľa § 325 ods. 2 CSP (napr. zákaz kontaktovania, zákaz priblíženia), avšak toto konanie bude vždy vecou starostlivosti súdu o maloletých podľa § 111 CMP, ak sa týka maloletej osoby.“
+  >
+  > „Avšak konanie o zákaze kontaktovania a priblíženia tretej osoby k maloletému je nepochybne konaním vo veci starostlivosti o maloletých, ktoré sa posudzuje podľa CMP (§ 111 CMP), za subsidiárneho použitia ustanovení CSP.“
+- *NS SR* [5Ndc/1/2026](https://obcan.justice.sk/content/public/item/e090953f-cd60-4c91-8f6a-d01e8705f342) — 22. 1. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Ndc-1-2026.md)
+  > „V zmysle tohto ustanovenia v konaní vo veciach starostlivosti súdu o maloletých súd rozhoduje o veciach maloletého, o ktorých sa rodičia nevedia dohodnúť. Z obsahu posudzovaného návrhu takéto vymedzenie predmetu konania nevyplýva.“
+  >
+  > „Civilný mimosporový poriadok s odkazom na jeho § 1 umožňuje súdom podľa jeho ustanovení prejednávať a rozhodovať veci v ňom ustanovené, medzi ktoré spory o ochranu osobnosti nepatria.“
+
 ### § 112
 
 **Doslovné znenie:**
@@ -1030,6 +1131,11 @@ Ustanovenie predstavuje kľúčový katalóg agendy patriacej pod konanie vo vec
 > (3) Ak ide o maloletého, ktorý nemá v Slovenskej republike bydlisko určené podľa odseku 1, a na konanie vo veciach starostlivosti súdu o maloletých má súd právomoc podľa osobitného predpisu, je na konanie miestne príslušný súd, ktorý je s ohľadom na záujem maloletého a okolnosti prípadu vhodný na prejednanie veci.
 
 Odsek 1 stanovuje ako základné kritérium miestnej príslušnosti bydlisko maloletého v čase začatia konania, určené dohodou rodičov alebo iným zákonným spôsobom – ide o väzbu na skutočné centrum životných záujmov dieťaťa, ktoré je pre agendu starostlivosti o maloletých kľúčové. Odsek 2 rieši dynamiku tejto väzby – ak sa zákonným spôsobom zmenia okolnosti rozhodujúce pre určenie príslušnosti (napr. dieťa sa presťahuje s rodičom, ktorému bolo zverené do starostlivosti), súd môže preniesť svoju príslušnosť na iný, teraz vhodnejší súd, ak to vyžaduje záujem maloletého; prípadný spor medzi súdmi o prenesenie rieši ich spoločne nadriadený súd. Dôležitá je výnimka, podľa ktorej zmena bydliska v dôsledku umiestnenia dieťaťa v zariadení na základe súdneho rozhodnutia (ústavná starostlivosť, výchovné či ochranné opatrenia podľa § 111 písm. l) až n) sama osebe nezakladá zmenu príslušnosti – týmto sa zabraňuje účelovému alebo nechcenému „presunu" príslušnosti len v dôsledku umiestnenia dieťaťa mimo jeho domáceho prostredia. Odsek 3 rieši medzinárodné prípady, keď maloletý nemá bydlisko na Slovensku určené podľa vnútroštátnych kritérií, ale slovenský súd má právomoc podľa osobitného predpisu (najmä európskych nariadení alebo medzinárodných zmlúv) – v takom prípade sa príslušnosť určuje flexibilne, podľa vhodnosti súdu s ohľadom na záujem maloletého a okolnosti prípadu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Ndc/65/2023](https://obcan.justice.sk/content/public/item/226a81b5-14a8-46db-8699-d58b33bff19a) — 25. 1. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Ndc-65-2023.md)
+  > „Nadriadený súd nie je síce v ustanovení § 112 ods. 2 CMP špecifikovaný, no i s prihliadnutím na špecifickú povahu konaní podľa zákona, o ktorom je reč, pri aplikácii taktiež vyššie citovaného čl. 3 ods. 2 CMP (s prihliadnutím na zachovanie princípov všeobecnej spravodlivosti a princípov, na ktorých spočíva tento zákon, tak, aby výsledkom bolo rozumné usporiadanie procesných vzťahov), možno dospieť k záveru, že v týchto veciach bude aj nadriadeným súdom Krajský súd v Trnave (kauzálne nadriadený súd). Opačný záver by sa priečil účelu súdnej reformy (popieral by jej zmysel). Tu treba mať na zreteli aj zachovanie plynulosti a rýchlosti konania. Nie je možné vykladať pojem nadriadený súd v danom prípade inak, než vychádzajúc z uvedených princípov (nakoľko dôsledkom takéhoto iného výkladu by bol nežiadúci stav rozdelenia rozhodovania v čiastkových otázkach týkajúcich sa maloletého dieťaťa medzi viac súdov a tým aj predĺženie a spomalenie konania).“
 
 ### § 113
 
@@ -1058,6 +1164,13 @@ Ustanovenie priznáva súdu preventívnu a dohliadaciu právomoc nad riadnou sta
 > Ak sa to neprieči účelu konania, súd je povinný informovať o prebiehajúcom konaní maloletého, ktorý je s prihliadnutím na rozumovú a vôľovú vyspelosť schopný pochopiť jeho význam, a objasniť mu dôsledky súdneho rozhodnutia vo veci.
 
 Ustanovenie dopĺňa právo dieťaťa byť vypočuté (§ 38) o symetrické právo byť informovaný – súd má povinnosť primerane informovať maloletého, ktorý je vzhľadom na svoju rozumovú a vôľovú vyspelosť schopný pochopiť význam konania, o priebehu konania a objasniť mu dôsledky súdneho rozhodnutia. Táto informačná povinnosť je podmienená tým, že sa neprieči účelu konania – v niektorých prípadoch (napr. pri veľmi citlivých alebo traumatizujúcich okolnostiach) môže byť v najlepšom záujme dieťaťa poskytnúť informácie v obmedzenejšom rozsahu alebo odloženým spôsobom.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/138/2021](https://obcan.justice.sk/content/public/item/7e5d676c-0f06-4874-bd3e-f4d35ca88c30) — 27. 10. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Cdo-138-2021.md)
+  > „Nie je nevyhnutné, aby súd dieťa detailne oboznamoval so všetkými aspektmi súdenej veci, ktorá sa ho týka, ale má mu vec objasniť do takej miery, aby to bolo pre dieťa postačujúce na sformulovanie vlastného názoru (R 22/2018). Súd musí vždy s ohľadom na okolnosti prípadu dbať predovšetkým na to, aby jeho postupom pri zisťovaní názoru dieťaťa ale i pri oboznamovaní ho s obsahom a priebehom konania nedošlo k zbytočnému stretu a psychickej záťaži dieťaťa. Nezastupiteľnú úlohu tu zohráva okrem rodičov maloletého (najmä toho, v starostlivosti ktorého sa nachádza) aj kolízny opatrovník, ktorý maloletého zastupuje a v konaní má hájiť jeho záujmy a mal by podľa okolností maloletého aj informovať, čo sa v konaní deje.“
+- *NS SR* [5Cdo/190/2018](https://www.nsud.sk/data/att/cc6/643218.b2ed88.pdf) — 27. 11. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-190-2018.md)
+  > „Súd musí vždy s ohľadom na okolnosti prípadu dbať predovšetkým na to, aby jeho postupom pri zisťovaní názoru dieťaťa nedošlo k zbytočnému stretu a psychickej záťaži dieťaťa, osobitne to platí u detí predškolského veku. Preto nie je možné a to najmä u mladších detí, aby sa prianie dieťaťa zisťovalo nevhodnými otázkami typu "U koho by si chcel (a) bývať, ostať?"; prianie dieťaťa sa musí posudzovať komplexne, t.j. najmä formou nepriamych otázok.“
 
 ### § 117
 
@@ -1095,6 +1208,11 @@ Ustanovenie potvrdzuje formu rozsudku pre meritórne rozhodnutia v tejto agende 
 > Rozsudky o úprave výkonu rodičovských práv a povinností a výžive maloletých a o priznaní, obmedzení alebo o pozbavení rodičovských práv a povinností alebo o pozastavení ich výkonu možno zmeniť alebo zrušiť aj bez návrhu, ak sa zmenia pomery.
 
 Ustanovenie zakotvuje osobitnú prielomovú vlastnosť rozsudkov v tejto oblasti – na rozdiel od zásady stability právoplatných rozhodnutí platnej vo všeobecnosti, rozsudky o rodičovských právach a povinnostiach a o výžive maloletých nie sú definitívne uzavreté, ale môžu byť zmenené alebo zrušené, ak dôjde k zmene pomerov, ktoré boli podkladom pre ich vydanie. Zákon výslovne pripúšťa, že k takejto zmene môže dôjsť aj bez návrhu (teda z úradnej moci súdu), čo je logickým dôsledkom oficiality a ochrannej funkcie tejto agendy – ak zmenené okolnosti vyžadujú úpravu v záujme dieťaťa, súd nemusí čakať na iniciatívu rodičov.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Cdo/313/2021](https://obcan.justice.sk/content/public/item/ff2e843d-1b16-42a6-ad9d-f4d2fec88146) — 24. 2. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Cdo-313-2021.md)
+  > „Vo všeobecnosti platí, že len čo sa vo veci právoplatne rozhodlo, nemôže sa prejednávať znova (§ 219 ods. 4 CSP). Táto základná zásada je prelomená § 121 CMP, v zmysle ktorého rozsudky o úprave výkonu rodičovských práv a povinností a výžive maloletých a o priznaní, obmedzení alebo o pozbavení rodičovských práv a povinností alebo o pozastavení ich výkonu, možno zmeniť alebo zrušiť aj bez návrhu, ak sa zmenia pomery. Právna úprava vychádza z koncepcie zmeniteľnosti právoplatných rozhodnutí v prípade zmeny pomerov, a to v dôsledku uplatnenia klauzuly rebus sic stantibus (výhrada zmeny pomerov). Nové rozhodnutie bude reflektovať zmenené pomery, bez potreby riešiť uvedené prostredníctvom systému opravných prostriedkov. Pri zmene takéhoto rozsudku, už súd nemôže preskúmavať správnosť pôvodného rozsudku, môže sa zaoberať len otázkou, či došlo k zmene rozhodujúcich pomerov. Ak súd vyhovie návrhu na zmenu rozsudku podľa § 121 CMP, musí vo výroku rozsudku vyjadriť, že ide o zmenu pôvodného rozsudku. Civilný mimosporový poriadok pod pojmom „zmena pomerov“ rozumie len zmenu podstatnú a závažnú, nie zmeny krátkodobého charakteru.“
 
 ### § 122
 

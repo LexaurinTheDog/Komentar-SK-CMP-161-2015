@@ -273,6 +273,13 @@ Odsek 2 chráni právnu istotu účastníkov tým, že zachováva právne účin
 
 Odsek 3 rieši osobitne citlivú otázku plynutia procesných lehôt cez hranicu účinnosti nového zákona — pri lehotách, ktoré ku dňu nadobudnutia účinnosti zákona ešte neuplynuli, sa použije nová úprava, s výnimkou (ochranným pravidlom v prospech účastníka) že ak predchádzajúca úprava stanovovala dlhšiu lehotu, uplatní sa táto dlhšia, pre účastníka priaznivejšia lehota. Ide o zjavný prejav zásady ochrany legitímnych očakávaní účastníkov konania, ktorí sa mohli spoliehať na dĺžku lehoty platnú v čase, keď táto lehota začala plynúť.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Cdo/925/2015](https://www.nsud.sk/data/att/4ef/590062.fd5987.pdf) — 18. 10. 2016, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Cdo-925-2015.md)
+  > „Z týchto dôvodov dospel najvyšší súd k záveru, že dovolanie príjemcu 2/, ktoré bolo podľa právnej úpravy účinnej do 30. júna 2016 procesne neprípustné, nevyvolalo účinok sledovaný dovolaním (možnosť uskutočniť meritórny dovolací prieskum), ktorý by zostal zachovaný aj po tomto dni (§ 395 ods. 2 CMP).“
+- *NS SR* [2Cdo/77/2017](https://www.nsud.sk/data/att/93a/570836.9f04ba.pdf) — 29. 6. 2017, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Cdo-77-2017.md)
+  > „Dovolanie dediča bolo podané 15. júna 2016, t. j. pred 1. júlom 2016, za účinnosti zákona č. 99/1963 Zb. Občiansky súdny poriadok v znení neskorších predpisov (ďalej len „O.s.p.“), preto dovolací súd postupoval podľa prechodných ustanovení § 395 ods. 2 CMP a § 470 ods. 2 CSP a posudzoval splnenie podmienok dovolacieho konania aj podľa ustanovenia § 241 ods. 1 O.s.p.“
+
 ### § 396
 
 **Doslovné znenie:**
@@ -293,6 +300,11 @@ Ustanovenie vymenúva výnimky zo zásady okamžitej aplikability nového zákon
 Odseky 1, 3, 4 a 5 zhodne stanovujú, že konania o dedičstve, konania o úschovách, konania o umorenie listín a konania vo veciach obchodného registra (vrátane rozhodovania o námietkach), ktoré sa začali pred 1. júlom 2016, sa dokončia podľa doterajších predpisov. Spoločným menovateľom týchto štyroch okruhov vecí je skutočnosť, že ide o konania s výraznou mierou notárskej alebo registrovej (mimosúdnej) participácie, ktorých procesný priebeh (napríklad poverenie notára ako súdneho komisára v dedičskom konaní) by prechod na novú právnu úpravu uprostred konania mohol výrazne skomplikovať alebo znehodnotiť už vykonané úkony.
 
 Odsek 2 dopĺňa osobitné prechodné pravidlo týkajúce sa organizačného zabezpečenia dedičských konaní — rozvrh práce, na základe ktorého predseda krajského súdu (na návrh Notárskej komory Slovenskej republiky) poveruje notárov výkonom úkonov v dedičskom konaní ako súdnych komisárov podľa doterajších predpisov, zostáva použiteľný do 31. decembra 2016, teda po prechodné obdobie približne pol roka od nadobudnutia účinnosti zákona, kým nebude nahradený novým rozvrhom práce zodpovedajúcim novej právnej úprave.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1VObdo/1/2021](https://www.nsud.sk/data/att/237/501690.468965.pdf) — 24. 6. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1VObdo-1-2021.md)
+  > „Rozhodovaná vec sa síce s poukazom na znenie prechodného ustanovenia § 396 ods. 5 C. m. p. má dokončiť podľa právnej úpravy obsiahnutej v Občianskom súdnom poriadku (podľa ustanovenia § 200a O. s. p.), avšak právne závery vyslovené v predmetnom uznesení sú podľa názoru veľkého senátu obchodnoprávneho kolégia plne aplikovateľné aj na súčasnú právnu úpravu konaní vo veciach obchodného registra (podľa ustanovenia § 278 a nasl. C. m. p.).“
 
 ### § 396a — Prechodné ustanovenia k úpravám účinným od 1. októbra 2020
 
@@ -325,6 +337,11 @@ Odsek 2 stanovuje obdobné pravidlo pre konania o zápise údajov do obchodného
 Ustanovenie reaguje na novelizáciu účinnú od 1. júna 2023, ktorá súvisela s reformou súdnej mapy Slovenskej republiky (zmenou vecnej a miestnej príslušnosti súdov, vrátane zriadenia špecializovaných súdov v niektorých agendách). Základným pravidlom je zotrvanie konaní začatých a právoplatne neskončených do 31. mája 2023 na súdoch, ktoré boli vecne a miestne príslušné podľa predpisov účinných do tohto dátumu — teda konanie sa nemá „presúvať“ na novo príslušný súd len z dôvodu legislatívnej zmeny príslušnosti, čím sa zabezpečuje kontinuita a predchádza sa prieťahom spôsobeným odovzdávaním spisov.
 
 Výnimku z tohto pravidla predstavuje situácia, keď podľa osobitného predpisu (typicky práve predpisu upravujúceho reformu súdnej mapy) výkon súdnictva v danej agende prechádza z pôvodne príslušného súdu na iný súd — v takom prípade sa neuplatní zotrvávacie pravidlo, ale konanie prejde na súd, ktorému bola agenda odňatá pôvodnému súdu zverená, keďže tu ide o systémový presun celej agendy, nie iba o zmenu všeobecných kritérií príslušnosti v jednotlivom prípade.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9Ndc/47/2023](https://obcan.justice.sk/content/public/item/b27f8e0f-882c-4a64-a525-8640135977e0) — 27. 9. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9Ndc-47-2023.md)
+  > „Pokiaľ teda na konanie o odvolaní podľa predpisov účinných do 31. mája 2023 bol funkčne príslušný Krajský súd v Trenčíne, zatiaľ čo s účinnosťou od 1. júna 2023 je na konanie o odvolaní v zmysle § 3 ods. 5 písm. a/ CMP funkčne príslušný Krajský súd v Žiline a súčasne § 396b CMP ako intertemporálne ustanovenie explicitne neupravilo, že konanie o odvolaní začaté a právoplatne neskončené do 31. mája 2023 sa dokončí na súde funkčne príslušnom podľa predpisov účinných do 31. mája 2023, potom so zreteľom na princíp okamžitej aplikovateľnosti novej procesnej právnej úpravy, je na konanie o odvolaní začaté a právoplatne neskončené do 31. mája 2023 funkčne príslušný Krajský súd v Žiline.“
 
 ### § 396c — Prechodné ustanovenia k úpravám účinným od 1. januára 2023
 
