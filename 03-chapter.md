@@ -1288,6 +1288,13 @@ Ustanovenie vymedzuje okruh účastníkov konania o výkone rozhodnutia — vžd
 
 Ustanovenie upravuje subsidiárne použitie všeobecných ustanovení zákona (prvej časti, obsahujúcej spoločné zásady a všeobecné procesné inštitúty) a osobitne aj piateho dielu prvej hlavy druhej časti (upravujúceho niektoré ďalšie konania vo veciach maloletých), pokiaľ táto (štvrtá) časť neustanovuje odchylnú úpravu. Ide o štandardnú legislatívnu techniku vylučujúcu nutnosť duplicitne upravovať spoločné inštitúty (napríklad zastúpenie, doručovanie) osobitne pre výkon rozhodnutia.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Cdo/2/2017](https://www.nsud.sk/data/att/ebf/647340.93fb17.pdf) — 29. 11. 2017, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Cdo-2-2017.md)
+  > „To znamená, že v zmysle tohto ustanovenia platia pre výkon rozhodnutia vo veciach maloletých (okrem iného) tie ustanovenia všeobecnej časti Civilného mimosporového poriadku, ktoré nie sú vylúčené osobitnou úpravou tým, že rovnaká otázka je pre výkon rozhodnutia vo veciach maloletých upravená inak, prípadne tým, že ich aplikácia v tomto konaní je úplne vylúčená, vzhľadom na ich podstatu nezlučiteľnú s účelom tohto osobitného konania.“
+- *NS SR* [7CdoR/17/2024](https://obcan.justice.sk/content/public/item/6b3fc066-0498-425d-9707-6759c01fc8dd) — 19. 3. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-7CdoR-17-2024.md)
+  > „Keďže ustanovenia § 370 až § 391 štvrtej časti Civilného mimosporového poriadku neobsahujú osobitné ustanovenia o dovolaní, aj pre výkon rozhodnutia platí vzájomný vzťah medzi Civilným mimosporovým poriadkom a Civilným sporovým poriadkom upravený v ustanovení § 2 ods. 1 CMP, podľa ktorého na konania podľa tohto zákona sa použijú ustanovenia Civilného sporového poriadku, ak tento zákon neustanovuje inak. Posudzovanie prípustnosti dovolania vo veciach výkonu rozhodnutia maloletých je preto potrebné posudzovať podľa ustanovení Civilného sporového poriadku.“
+
 ### § 374
 
 **Doslovné znenie:**

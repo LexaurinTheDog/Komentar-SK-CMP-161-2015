@@ -694,6 +694,15 @@ Odsek 1 upravuje zjednodušený procesný postup pri nepatrnej hodnote pozostalo
 
 Odsek 2 stanovuje dve výnimky, keď sa tento zjednodušený postup neuplatní — nesúhlas osoby, ktorá sa o pohreb postarala, s prevzatím majetku, alebo spornosť samotnej otázky, kto sa o pohreb postaral; v oboch prípadoch sa majetok musí riadne prejednať ako dedičstvo štandardným postupom. Odsek 3 rozširuje okruh osôb, ktorým sa uznesenie doručuje, oproti § 187 ods. 2 aj o osobu, ktorá sa postarala o pohreb (ktorá má v tomto konaní osobitné postavenie účastníka podľa § 167).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [5Sfk/38/2025](https://obcan.justice.sk/content/public/item/0b3747aa-0817-45e1-ad1e-283fc8b5d732) — 29. 4. 2026, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-5Sfk-38-2025.md)
+  > „V tomto smere kasačný súd pripomína, že osoba, ktorá sa postarala o pohreb poručiteľa, a z tohto dôvodu nadobudla podprahový majetok, nevstupuje do práv a povinností poručiteľa a teda nie je jeho právnym nástupcom (R 18/1986), rovnako ako ostatní účastníci dedičského konania, ktoré bolo zastavené z dôvodu majetku poručiteľa nepatrnej hodnoty (§ 188 ods. 1 CMP), keďže v takomto konaní sa ani neprikročilo k zisťovaniu dedičského práva a k stanoveniu dedičských podielov (II. ÚS 525/2013).“
+- *NSS SR* [8Sfk/1/2025](https://obcan.justice.sk/content/public/item/bb0b115f-7eac-429f-9ef9-201232bb1fb7) — 23. 4. 2026, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-8Sfk-1-2025.md)
+  > „Právnym dôvodom nadobudnutia vlastníctva v takomto prípade je rozhodnutie štátneho orgánu, keďže majetok sa nenadobúda titulom dedenia po poručiteľovi.“
+  >
+  > „majetok poručiteľa nebol prejednaný ako dedičstvo. Z tohto titulu sa potenciálni dedičia sťažovateľa … nestali jeho právnymi nástupcami, preto s nimi neprichádzalo do úvahy pokračovať v konaní.“
+
 ## Upovedomenie o dedičskom práve
 
 ### § 189
@@ -787,6 +796,13 @@ Na rozdiel od § 193 tu ide o zložitejší typ sporu, kde sú sporné samotné 
 Odsek 2 stanovuje, že dedičské konanie sa po vydaní odkazovacieho uznesenia neprerušuje bezpodmienečne, ale pokračuje s účastníkmi v závislosti od výsledku sporu — teda dedičské konanie čaká na výsledok žaloby, aby mohlo definitívne určiť okruh dedičov.
 
 Odsek 3 zakotvuje procesnú fikciu v prospech dediča, ktorého dedičské právo sa javilo ako pravdepodobnejšie — ak odkázaný dedič žalobu vôbec nepodá v stanovenej lehote, alebo ak bolo konanie o žalobe zastavené, alebo ak bola žaloba odmietnutá, platí nevyvrátiteľná domnienka, že spor bol rozhodnutý v jeho neprospech. Táto fikcia zabraňuje tomu, aby nečinnosť alebo procesná neúspešnosť odkázaného dediča blokovala pokračovanie dedičského konania donekonečna.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Cdo/70/2024](https://obcan.justice.sk/content/public/item/dd62d865-6972-4e0d-8e0a-725ccc373363) — 28. 4. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Cdo-70-2024.md)
+  > „Keďže predmetom konania, na iniciovanie ktorého mali byť žalobcovia dedičským súdom odkázaní, môžu byť len otázky skutkové, mal správne dedičský súd, s ohľadom na formuláciu dôvodov vydedenia žalobcov poručiteľom, žalobcov odkázať na podanie žaloby o určenie, že nie sú dané dôvody vydedenia uvedené v listine o vydedení.“
+  >
+  > „Nesprávny procesný postup súdu, resp. v tomto prípade súdneho komisára nemôže ísť na ujmu účastníka konania domáhajúceho sa svojho práva. Ak boli žalobcovia nesprávne odkázaní na podanie žaloby o určenie, že sú dedičmi poručiteľa, je nutné ich žalobu o určenie, že listina o vydedení, prípadne závet poručiteľa sú neplatnými právnymi úkonmi považovať za žalobu, ktorou sa domáhajú v zmysle odkazu dedičského súdu určenia svojho dedičského práva a teda za žalobu, na podanie ktorej boli dedičským súdom odkázaní podľa § 194 ods. 1 CMP.“
 
 ## Vyporiadanie bezpodielového spoluvlastníctva manželov
 

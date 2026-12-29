@@ -16,6 +16,11 @@
 
 > „Keďže neboli dané dôvody na priznanie náhrady trov konania podľa § 54 ani podľa § 55 CMP, dovolací súd aplikoval základnú úpravu náhrady trov mimosporového konania ustanovenú v § 52 CMP, podľa ktorej žiaden z účastníkov nemá nárok na náhradu trov konania.“
 
+**K § 57:**
+
+> „Keďže dovolateľka v dovolaní žiadala, aby dovolací súd rozhodol aj o povinnosti nahradiť jej trovy dovolacieho konania (§ 57 CMP), je súčasťou tohto rozhodnutia aj výrok o trovách.“
+
 ## Citované v komentári
 
 - § 52 — [01-chapter.md](../01-chapter.md)
+- § 57 — [01-chapter.md](../01-chapter.md)

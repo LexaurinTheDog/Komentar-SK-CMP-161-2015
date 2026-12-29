@@ -58,6 +58,11 @@ Ustanovenie upravuje miestnu príslušnosť subsidiárne k osobitným úpravám 
 
 Delegácia veci z dôvodu vhodnosti (inak upravená v CSP) je procesným inštitútom umožňujúcim prikázanie veci inému než miestne príslušnému súdu, ak je to účelné napr. z dôvodu vzdialenosti účastníkov, dostupnosti dôkazov alebo iných praktických okolností. Ustanovenie zaručuje účastníkom práva byť vypočutý – právo vyjadriť sa k návrhu na delegáciu majú len tí účastníci, ktorých účasť v konaní je súdu známa v čase podania návrhu; ak by sa počas konania objavil ďalší účastník neskôr, jeho procesné práva v tomto smere nie sú dotknuté spätne. Ustanovenie tak modifikuje všeobecnú úpravu CSP o delegácii pre potreby mimosporovej agendy, kde okruh účastníkov môže byť pohyblivý (napr. postupné pribratie ďalších osôb podľa § 10).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Ndc/2/2026](https://obcan.justice.sk/content/public/item/fcaa1a75-f3c8-4250-b7a0-1992558369f2) — 26. 2. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Ndc-2-2026.md)
+  > „Keďže CMP vo vzťahu k možnosti prikázania veci z dôvodu vhodnosti, okrem práva vyjadriť sa k návrhu na prikázanie veci tých účastníkov, ktorých účasť v konaní vyšla najavo v čase podania návrhu (§ 4 CMP) neustanovuje inak, treba na danú vec aplikovať ustanovenie CSP o prikázaní veci inému súdu.“
+
 ### § 5
 
 **Doslovné znenie:**
@@ -542,6 +547,11 @@ Ide o tzv. zavinenú náhradu trov konania – sankčný mechanizmus, ktorý sa 
 
 Ustanovenie predstavuje všeobecnú (generálnu) korektívnu klauzulu doplňujúcu taxatívne vymedzené výnimky zo zásady vylúčenia náhrady trov – súd môže priznať náhradu trov konania aj mimo situácií výslovne upravených v § 53 a § 54, ak to okolnosti konkrétneho prípadu vyžadujú zo spravodlivostných dôvodov. Ide o prejav zásady materiálnej spravodlivosti (equity), ktorá umožňuje súdu reagovať na atypické situácie nepredvídané zákonodarcom, kde by mechanická aplikácia zásady „žiaden nemá nárok na náhradu" viedla k nespravodlivému výsledku.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5CdoR/5/2025](https://obcan.justice.sk/content/public/item/a4bec361-e273-4833-a13b-1c5d8ca96aa5) — 18. 12. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5CdoR-5-2025.md)
+  > „Zároveň uvádza, že ak odvolací súd prípadne nereagoval na námietky dovolateľa (aplikácia § 55 CMP), táto skutočnosť nezakladá vadu zmätočnosti konania podľa § 420 písm. f) CSP, pretože jednoznačne uviedol, že neboli zistené dôvody pre iné rozhodnutie o trovách odvolacieho konania v zmysle § 54, § 55 CMP.“
+
 ### § 56
 
 **Doslovné znenie:**
@@ -555,6 +565,11 @@ Ustanovenie chráni prokurátora a komisára pre osoby so zdravotným postihnut�
 > O povinnosti nahradiť trovy konania, ak nejde o trovy konania štátu, rozhoduje súd len na návrh.
 
 Ustanovenie zavádza dispozičný prvok do inak vyšetrovacou zásadou ovládanej mimosporovej agendy – o povinnosti nahradiť trovy konania medzi účastníkmi navzájom súd rozhoduje výlučne na návrh, nie z úradnej moci. Ide o logický dôsledok skutočnosti, že náhrada trov je predovšetkým súkromnoprávnym nárokom jedného účastníka voči druhému, a preto sa na jej uplatnenie vyžaduje procesná iniciatíva oprávneného. Výnimkou je náhrada trov konania štátu, o ktorej súd rozhoduje aj bez návrhu, keďže tu ide o verejnoprávny nárok.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9CdoR/2/2026](https://obcan.justice.sk/content/public/item/2743a218-2611-4511-afe2-84a075ec7e29) — 16. 6. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9CdoR-2-2026.md)
+  > „Keďže dovolateľka v dovolaní žiadala, aby dovolací súd rozhodol aj o povinnosti nahradiť jej trovy dovolacieho konania (§ 57 CMP), je súčasťou tohto rozhodnutia aj výrok o trovách.“
 
 ### § 58
 
@@ -602,6 +617,11 @@ Odsek 1 vylučuje pre rozsudky o rozvode, neplatnosti alebo neexistencii manžel
 > (3) Ak odvolanie neobsahuje odvolacie dôvody alebo ak sú odvolacie dôvody nezrozumiteľné, súd vyzve odvolateľa na doplnenie odvolacích dôvodov.
 
 Odsek 1 rozširuje okruh prípustných odvolacích dôvodov oproti štandardnému civilnému procesu o samostatný dôvod spočívajúci v nesprávnom alebo neúplnom zistení skutkového stavu – táto širšia možnosť napadnutia skutkových záverov prvostupňového súdu je prirodzeným dôsledkom vyšetrovacej zásady a povinnosti súdu zistiť skutočný stav veci (§ 35). Odsek 2 umožňuje flexibilnú zmenu a doplnenie odvolacích dôvodov až do rozhodnutia o odvolaní, čo je výnimka z inak prísnejšieho režimu koncentrácie odvolacieho konania v spore (porov. aj § 63 o možnosti uvádzať nové skutkové tvrdenia). Odsek 3 zakotvuje procesnú povinnosť súdu vyzvať odvolateľa na doplnenie odvolania, ak neobsahuje odvolacie dôvody vôbec, alebo sú nezrozumiteľné – ide o prejav poučovacej povinnosti súdu smerujúcej k tomu, aby formálny nedostatok podania nezmaril meritórne posúdenie odvolania.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Cdo/210/2017](https://www.nsud.sk/data/att/f48/545714.f092ba.pdf) — 23. 5. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Cdo-210-2017.md)
+  > „Civilný mimosporový poriadok na rozdiel od všeobecnej úpravy v Civilnom sporovom poriadku je postavený na koncepcii úplného apelačného systému. V mimosporových konaniach zmena a dopĺňanie odvolacích dôvodov nie je obmedzená lehotou na podanie odvolania a procesnú aktivitu účastníkov konania vrátane tzv. práva novôt neobmedzuje princíp koncentrácie. Z toho vyplýva, že aj v odvolacom konaní je možné uvádzať nové skutočnosti a predkladať nové dôkazné návrhy a súd je povinný v súčinnosti s účastníkmi konania zistiť skutočný stav veci a na účely tohto zistenia vykonať všetky potrebné dôkazy, aj keď ich účastníci konania nenavrhli (čl. 6 C.m.p.).“
 
 ### § 63
 
@@ -658,6 +678,11 @@ Ustanovenie dopĺňa procesné oprávnenia komisára pre osoby so zdravotným po
 > Odvolací súd nie je odvolacími dôvodmi viazaný.
 
 Na rozdiel od niektorých typov sporového konania, kde je odvolací súd pri preskúmaní rozhodnutia limitovaný uplatnenými odvolacími dôvodmi, v mimosporovom konaní odvolací súd môže preskúmať napadnuté rozhodnutie z akéhokoľvek hľadiska bez ohľadu na to, ktoré konkrétne dôvody odvolateľ uviedol. Táto neviazanosť je ďalším dôsledkom vyšetrovacej zásady prenesenej do odvolacieho konania – správnosť rozhodnutia sa má preskúmať komplexne, nie iba v medziach vytýčených odvolateľom.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Cdo/157/2022](https://obcan.justice.sk/content/public/item/8f47b060-7af8-4a07-80ee-3b3232d04505) — 27. 10. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Cdo-157-2022.md)
+  > „Mimosporové konania sú ovládané princípom oficiality, z ktorého okrem iného vyplýva, že v odvolacom konaní platí zásada neviazanosti odvolacieho súdu rozsahom odvolania vo veciach, ktoré možno začať bez návrhu, ako aj zásada neviazanosti odvolacieho súdu odvolacími dôvodmi. Právna úprava odvolacieho konania v mimosporových konaniach teda neobmedzuje odvolací súd na preskúmanie odvolania len z dôvodov, ktoré uviedol účastník v odvolaní. V praxi to znamená, že ak odvolací súd v priebehu preskúmavania odvolania podaného účastníkom, rozhodnutia a postupu súdu prvej inštancie zistí, že je daný ďalší, účastníkom neuplatnený odvolací dôvod, môže preskúmať vec aj z tohto dôvodu. Z uvedeného vyplýva, že odvolací súd môže preskúmať rozhodnutie z pohľadu všetkých prípustných odvolacích dôvodov.“
 
 ### § 67
 
@@ -811,6 +836,17 @@ Ustanovenie dopĺňa triádu mimoriadnych oprávnení komisára pre osoby so zdr
 
 Dovolanie generálneho prokurátora predstavuje mimoriadny opravný prostriedok slúžiaci výlučne ochrane verejného záujmu, nie ochrane subjektívnych práv jednotlivých účastníkov (na rozdiel od bežného dovolania). Odsek 1 stanovuje dva kumulatívne predpoklady jeho prípustnosti – existenciu verejného záujmu alebo potreby ochrany práv na jednej strane, a subsidiaritu tohto prostriedku (nemožnosť dosiahnuť nápravu inak) na strane druhej. Odsek 2 dopĺňa materiálne kritérium prevahy záujmu na náprave nad princípom právnej istoty a nezmeniteľnosti právoplatných rozhodnutí – ide o typický test proporcionality uplatňovaný pri mimoriadnych zásahoch do právoplatnosti, ktorý má zabrániť tomu, aby sa tento inštitút stal bežným ďalším stupňom opravného konania.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1CdoGp/1/2024](https://obcan.justice.sk/content/public/item/94ed4a5f-a21b-4228-99e6-ac3563bed13a) — 28. 5. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1CdoGp-1-2024.md)
+  > „Dovolanie generálneho prokurátora je potrebné vnímať ako mimoriadny opravný prostriedok v tom zmysle, že jeho využitie by malo byť výnimočné a využívané len v prípadoch stanovených zákonom. Ustanovenie § 78 CMP vymedzuje prípustnosť dovolania generálneho prokurátora z pohľadu troch kritérií, a to kritéria legitímneho cieľa, kritéria subsidiarity a kritéria proporcionality.“
+  >
+  > „Proporcionalita vyjadruje balans medzi záujmom zmeniť rozhodnutie a záujmom zachovať právnu istotu a do rozhodnutia nezasahovať; záujem zmeniť rozhodnutie prichádza do úvahy, ak sú v rozhodnutí alebo v konaní, ktoré mu predchádzalo, závažné fundamentálne chyby spôsobilé zásadným spôsobom narušiť integritu konania.“
+- *NS SR* [2CdoGp/2/2021](https://obcan.justice.sk/content/public/item/8ea09503-f3ed-49b7-add0-173c98cc1c83) — 24. 2. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2CdoGp-2-2021.md)
+  > „Ako už bolo uvedené, dovolanie generálneho prokurátora je subsidiárnym mimoriadnym opravným prostriedkom; podľa § 78 ods. 1 CMP je (na ochranu práv) prípustné iba za predpokladu, ak nápravu nemožno v čase podania dovolania dosiahnuť inými prípustnými opravnými prostriedkami.“
+  >
+  > „Včasné podanie dovolania právneho otca treba v zmysle § 78 ods. 1 CMP považovať za iný opravný prostriedok, ktorým sa môže (aj keď nemusí) dosiahnuť náprava. Za takej situácie, pred rozhodnutím dovolacieho súdu o dovolaní právneho otca, potom dovolanie generálneho prokurátora nie je prípustné - ide o predčasne podaný subsidiárny opravný prostriedok.“
+
 ### § 79
 
 **Doslovné znenie:**
@@ -860,6 +896,13 @@ Odsek 1 vymedzuje obligatórne obsahové náležitosti dovolania generálneho pr
 > i) rozhodnutie vychádza z nesprávneho právneho posúdenia veci.
 
 Ustanovenie taxatívne vymenúva deväť dovolacích dôvodov, ktoré možno rozdeliť do niekoľkých kategórií – zásadné vady právomoci a procesnej subjektivity (písm. a) až c), prekážky vecí právoplatne rozhodnutej a začatej (písm. d), vady zloženia súdu (písm. e), procesné pochybenia so vzťahom k spravodlivému procesu vrátane všeobecnej zvyškovej kategórie iných vád (písm. f) a g), a napokon skutkové a právne pochybenia (písm. h) a i). Šírka týchto dôvodov, zahŕňajúca na rozdiel od bežného dovolania aj nesprávne alebo neúplné zistenie skutkového stavu a nesprávne právne posúdenie, odráža mimoriadnu povahu tohto prostriedku určeného na nápravu závažných pochybení vo veci verejného záujmu, nie len na zjednocovanie judikatúry.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1CdoGp/1/2024](https://obcan.justice.sk/content/public/item/94ed4a5f-a21b-4228-99e6-ac3563bed13a) — 28. 5. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1CdoGp-1-2024.md)
+  > „V danom prípade aj podľa dovolacieho súdu došlo k tomu, že bolo porušené ust. § 83 písm. e) CMP, keď analogicky vo veci rozhodoval nesprávne obsadený súd.“
+  >
+  > „Keďže v predmetnej veci došlo k vydaniu rozhodnutia, ktoré vydal notár ako súdny komisár, bez poverenia zo strany súdu, dovolací súd sa stotožnil s názorom generálného prokurátora, že v danom prípade rozhodnutie vydal notár, ktorý nebol vo veci poverený, ide o takú fundamentálnu chybu, ktorá aj v budúcnosti môže spochybňovať rozhodnutie o dedičstve či už jedným z dedičov, veriteľmi poručiteľa alebo dotknutými tretími osobami, čo môže vyvolať stav neželanej právnej neistoty.“
 
 ### § 84
 
@@ -993,6 +1036,12 @@ Rozvodové konanie je z povahy veci naviazané na existenciu oboch manželov ako
 > S konaním o rozvod manželstva je spojené konanie o úpravu pomerov manželov k ich maloletým deťom na čas po rozvode.
 
 Ustanovenie zakotvuje obligatórne procesné spojenie dvoch vecne odlišných konaní – konania o rozvod manželstva samotného a konania o úprave pomerov k spoločným maloletým deťom na obdobie po rozvode. Toto spojenie zabezpečuje, že súd o osude manželstva a o budúcom usporiadaní starostlivosti o deti rozhoduje spoločne a v úzkej vzájomnej súvislosti, čo je nevyhnutné najmä preto, že v slovenskom právnom poriadku nemožno rozviesť manželstvo bez toho, aby súčasne bola právoplatne upravená starostlivosť o maloleté deti pochádzajúce z tohto manželstva.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6CdoR/3/2024](https://obcan.justice.sk/content/public/item/0047004b-01f2-4f7e-8aaa-6aeaabe590a3) — 25. 4. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6CdoR-3-2024.md)
+  > „Len u nich totiž neprichádza k automatickému zániku tzv. predrozvodovej úpravy práv a povinností nadobudnutím účinnosti tej porozvodovej (tu rozumej nadobudnutím právoplatnosti tzv. rozvodového rozsudku v časti rozvodu manželstva, s ktorým konaním je zo zákona spojené aj konanie o úpravu rodičovských práv a povinností rozvedených manželov k ich maloletým deťom, tu porovnaj aj § 100 CMP).“
+  *Poznámka:* „U nich“ sa vzťahuje na rodičov maloletých detí, ktorí nie sú (a ani nikdy neboli) manželmi.
 
 ### § 101
 
@@ -1179,6 +1228,13 @@ Ustanovenie dopĺňa právo dieťaťa byť vypočuté (§ 38) o symetrické prá
 
 Ustanovenie upravuje výber procesného opatrovníka pre maloletého, ktorý v konaní potrebuje zastúpenie (napr. z dôvodu kolízie záujmov s rodičmi). Zákon preferuje ustanovenie blízkej osoby dieťaťa, ak je predpoklad, že bude konať v jeho záujme, a táto osoba s ustanovením súhlasí – takéto riešenie je z hľadiska záujmu dieťaťa spravidla vhodnejšie, keďže blízka osoba pozná pomery a potreby dieťaťa lepšie než neutrálny inštitucionálny opatrovník. Subsidiárne, ak vhodná blízka osoba nie je k dispozícii alebo nesúhlasí s ustanovením, súd ustanoví za opatrovníka orgán sociálnoprávnej ochrany detí a sociálnej kurately, ktorý disponuje odbornou kapacitou na výkon tejto funkcie.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6CdoR/11/2023](https://obcan.justice.sk/content/public/item/4b4de7fa-4446-47a5-b6d7-4273142e1a0e) — 26. 9. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6CdoR-11-2023.md)
+  > „Dovolací súd k tejto námietke poznamenáva, že súd do konania vo veci starostlivosti o maloletých ustanovuje ako opatrovníka orgán sociálnoprávnej ochrany detí a sociálnej kurately, a nie konkrétnu osobu konajúcu za uvedený orgán (§ 117 CMP).“
+  >
+  > „Podľa § 49 a nasl. CSP možno z konania z dôvodu zaujatosti vylúčiť sudcu, súdneho úradníka, iných zamestnancov súdu, znalca, prekladateľa alebo tlmočníka a podľa § 19 ods. 1 CMP súd rozhoduje o vylúčení notára ako súdneho komisára a jeho zamestnancov. Kolízneho opatrovníka nie je možné zaradiť do žiadnej z týchto skupín, preto aj o prípadnej námietke zaujatosti voči kolíznemu opatrovníkovi predloženej súdu nemohlo byť rozhodnuté.“
+
 ### § 118
 
 **Doslovné znenie:**
@@ -1195,12 +1251,24 @@ Ustanovenie prenáša zmierovaciu funkciu súdu, ktorú § 96 zakotvuje pre rozv
 
 Ustanovenie upravuje schvaľovaciu právomoc súdu vo vzťahu k právnym úkonom, ktoré za maloletého urobil jeho zákonný zástupca v prípadoch, keď hmotné právo vyžaduje súdne schválenie (napr. nakladanie s majetkom dieťaťa presahujúce bežnú správu). Jediným rozhodujúcim kritériom pre schválenie je záujem maloletého – súd teda neposudzuje formálnu správnosť úkonu izolovane, ale vecne skúma, či je úkon skutočne v prospech dieťaťa, čo je prejav ochrannej funkcie súdu voči osobe, ktorá sama nemôže plne chrániť vlastné záujmy.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1CdoGp/2/2021](https://obcan.justice.sk/content/public/item/874a9ed6-e15a-44d9-9473-9a04eb620d49) — 25. 11. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1CdoGp-2-2021.md)
+  > „Predmetom dokazovania v rámci konania podľa § 119 CMP je zistenie, či je právny úkon maloletého, ktorý za neho urobil jeho zákonný zástupca v záujme maloletého alebo nie. Preto musí súd, v danom prípade aj notár ako súdny komisár pri dokazovaní sústrediť pozornosť na množstvo hmotnoprávnych skutočností - či je právny úkon urobený v súlade so zákonom, či je jeho predmetom dovolené plnenie, či zmluvná voľnosť účastníkov konania nie je obmedzená, či jeho vykonaním nehrozí potencionálna možnosť, že maloletému z toho právneho úkonu vzniká povinnosť, ktorú by nebol schopný splniť, ako aj aký dosah bude mať takýto právny úkon na majetok maloletého (pokiaľ ide o zisk či stratu).“
+  >
+  > „Súd pri dokazovaní nie je viazaný návrhmi účastníkov, musí uplatniť vyhľadávací princíp a zistiť skutkový stav čo najobjektívnejšie. Len tak bude môcť rozhodnúť či právny úkon, ktorý za maloletého jeho zákonný zástupca urobil, je alebo nie je v súlade so záujmom maloletého.“
+
 ### § 120
 
 **Doslovné znenie:**
 > Súd rozhoduje vo veciach starostlivosti súdu o maloletých rozsudkom, ktorý okrem všeobecných náležitostí obsahuje aj poučenie o spôsoboch výkonu rozhodnutia.
 
 Ustanovenie potvrdzuje formu rozsudku pre meritórne rozhodnutia v tejto agende (v súlade so základným pravidlom § 39 ods. 1) a dopĺňa osobitnú obsahovú náležitosť – poučenie o spôsoboch výkonu rozhodnutia. Táto požiadavka reflektuje praktickú dôležitosť riadnej a včasnej vykonateľnosti rozhodnutí týkajúcich sa maloletých (napr. úpravy styku, odovzdania dieťaťa) a uľahčuje účastníkom orientáciu v tom, akým spôsobom sa môžu domáhať vynútenia rozhodnutia, ak nebude dobrovoľne plnené.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1CdoGp/2/2021](https://obcan.justice.sk/content/public/item/874a9ed6-e15a-44d9-9473-9a04eb620d49) — 25. 11. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1CdoGp-2-2021.md)
+  > „Dedičský súd rozhoduje o schválení právneho úkonu dediča uznesením. Takúto interpretáciu je potrebné prijať napriek tomu, že z ustanovenia § 120 ods. 1 CMP vyplýva, že poručenský súd rozhoduje o schválení právneho úkonu maloletého rozsudkom. Ustanovenie § 163 a ustanovenie § 160 ods. 2 CMP sú lex specialis vo vzťahu k právnej úprave ustanovení v § 120 ods. 1 CMP a to rozhodovanie vo forme rozsudku.“
 
 ### § 121
 
