@@ -8,7 +8,7 @@ Obsahovým zdrojom sú doslovné pasáže z odôvodnení rozhodnutí uložených
 
 **Oficiálne znenie komentovaného predpisu:** [161/2015 Z. z.](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/2015/161/)
 
-Vyťažených bolo 62 judikatúrnych téz z 54 miestnych rozhodnutí.
+Vyťažených bolo 76 judikatúrnych téz z 65 miestnych rozhodnutí.
 
 ## Prehľad podľa ustanovení
 
@@ -22,6 +22,15 @@ Vyťažených bolo 62 judikatúrnych téz z 54 miestnych rozhodnutí.
 - *NS SR* [5Ndc/2/2026](judikatura/NS-SR-5Ndc-2-2026.md) ([plný text](https://obcan.justice.sk/content/public/item/fcaa1a75-f3c8-4250-b7a0-1992558369f2)) — 26. 2. 2026, uznesenie, citovaná pasáž
   > „Keďže CMP vo vzťahu k možnosti prikázania veci z dôvodu vhodnosti, okrem práva vyjadriť sa k návrhu na prikázanie veci tých účastníkov, ktorých účasť v konaní vyšla najavo v čase podania návrhu (§ 4 CMP) neustanovuje inak, treba na danú vec aplikovať ustanovenie CSP o prikázaní veci inému súdu.“
 
+### [§ 13](01-chapter.md)
+
+- *NS SR* [3CdoR/2/2024](judikatura/NS-SR-3CdoR-2-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/eecd6e7b-b178-48d5-8a21-34b9dd8f7649)) — 10. 7. 2024, uznesenie, citovaná pasáž
+  > „Základným ustanovením CMP, ktorý upravuje postavenie prokurátora v mimosporových konaniach je § 13, ktorý umožňuje prokurátorovi v zákonom vymedzených prípadoch vstúpiť do konania (ods. 1) a podať návrh na začatie konania (ods. 2).“
+  >
+  > „Podľa dovolacieho súdu však ide o doslovný i zužujúci výklad daného ustanovenia (§ 13 ods. 2 CSP) v rozpore s čl. 3 ods. 2 CMP a jeho účelom vyjadreným aj v dôvodovej správe. Ako dovolateľ poznamenal vo svojom dovolaní, prokurátor by mohol podať návrh na začatie konania iba v prípade predpokladanom ustanovením § 114 CMP; čo možno považovať za zjavne nenáležitý výklad oprávnení prokurátora.“
+- *NS SR* [1CdoGp/1/2023](judikatura/NS-SR-1CdoGp-1-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/7d334796-f859-4a3a-b857-62dcca0e96a6)) — 13. 12. 2023, uznesenie, citovaná pasáž
+  > „Pričom prokurátor v civilnom procese je subjektom sui generis a jeho postavenie a rozsah oprávnení súvisí s postavením a úlohami a pôsobnosťou prokuratúry ako orgánu ochrany práva. Mimosporový proces je uspôsobený na procesnú realizáciu ochrany verejného záujmu, t. j. ochrany určitých spoločensky uznávaných a chránených hodnôt, kde záujem, respektíve autonómia vôle jej nositeľov ustupuje a je determinovaná záujmom štátu na ich ochrane.“
+
 ### [§ 23](01-chapter.md)
 
 - *NS SR* [8Cdo/72/2020](judikatura/NS-SR-8Cdo-72-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/781540eb-99e8-44af-a579-dca91fd88df7)) — 23. 9. 2020, rozsudok, citovaná pasáž
@@ -29,21 +38,40 @@ Vyťažených bolo 62 judikatúrnych téz z 54 miestnych rozhodnutí.
   >
   > „Súd teda môže prekročiť návrhy účastníkov a prisúdiť viac, než čoho sa domáhajú aj v prípade, ak sa konanie mohlo začať bez návrhu (pozri § 23 ods. 2 C. m. p.). Ide o prejav princípu oficiality a princípu materiálnej pravdy, ktoré sa uplatňujú v mimosporových konaniach.“
 
-### [§ 35](01-chapter.md)
+### [§ 36](01-chapter.md)
 
-- *NS SR* [3CdoR/9/2024](judikatura/NS-SR-3CdoR-9-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/1ec50bf3-d6a6-4fca-9f2a-134d141406fd)) — 19. 3. 2025, uznesenie, citovaná pasáž
-  > „Súd je povinný na účely zistenia skutočného stavu veci vykonať všetky potrebné dôkazy, aj keď ich účastníci konania nenavrhli. Uvedený článok determinuje materiálne vedenie konania a ukladá súdu povinnosť zistiť skutočný stav veci. Ak aj účastníci konania nevyvinú aktivitu, aby bol skutočný stav veci dostatočne spoľahlivo zistený pre následné rozhodnutie, má súd podľa vyšetrovacieho princípu povinnosť prebrať za nich procesnú aktivitu a vykonať aj dôkazy, ktoré účastníci nenavrhli. Dôkazné bremeno a zodpovednosť za riadne zistenie skutočného stavu veci má teda súd.“
-- *NS SR* [9Cdo/339/2021](judikatura/NS-SR-9Cdo-339-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/9c0253c5-33d5-46e8-98c6-6910cd4bdd99)) — 22. 2. 2022, uznesenie, citovaná pasáž
-  > „I keď súd v konaniach podľa Civilného mimosporového konania má zisťovať skutočný stav veci (§ 35 CMP), nemôže byť na neho prenášaná zodpovednosť účastníka za jeho vlastné záležitosti.“
 - *NS SR* [1CdoGp/2/2021](judikatura/NS-SR-1CdoGp-2-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/874a9ed6-e15a-44d9-9473-9a04eb620d49)) — 25. 11. 2021, uznesenie, citovaná pasáž
-  > „Dedičský súd, t. j. notár ako súdny komisár sa pri zisťovaní majetku a dlhov poručiteľa riadi všeobecnými pravidlami dokazovania v mimosporovom konaní (§ 35 až § 37 CMP). Dedičský súd je povinný zistiť skutočný stav veci (vyšetrovací princíp), pričom nie je limitovaným dôkaznými návrhmi účastníkov konania, ani ich zhodnými skutkovými tvrdeniami.“
+  > „Z citovaného zákonného ustanovenia § 36 CMP vyplýva, že v mimosporových konaniach, ktorým je aj konanie o schválení právneho úkonu maloletého (§ 111 písm. i) CMP), platí vyšetrovacia zásada, ktorá znamená, že súd je povinný zisťovať čo najdôslednejšie skutočný stav veci.“
+- *NS SR* [4Asan/4/2020](judikatura/NS-SR-4Asan-4-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/d0c3d4b7-4ca1-4d56-b06d-b903b3ddea61)) — 1. 3. 2021, uznesenie, citovaná pasáž
+  > „Kasačný súd taktiež považuje za nepochybný záver, zastávaný v doterajšej rozhodovacej praxi najvyššieho súdu (rozhodnutia najvyššieho súdu vedené v konaniach vedených pod sp. zn. 3Asan/3/2020, sp. zn. 6Asan/4/2020, sp. zn. 8Asan/7/2020), že sa podľa aktuálnej právnej úpravy na konanie podľa § 16 ods. 5 zákona o RPVS, a teda na konanie o námietkach, na konanie podľa § 12 a na konanie o pokute, primerane použijú ustanovenia Civilného mimosporového poriadku, s výnimkou aplikácie čl. 6 CMP a § 35 a § 36 CMP, nepochybne teda ide o konanie súkromnoprávneho nesporového charakteru.“
 
-### [§ 63](01-chapter.md)
+### [§ 39](01-chapter.md)
 
-- *NS SR* [8Cdo/187/2020](judikatura/NS-SR-8Cdo-187-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/8dda668b-42ec-4d53-ad8a-204339380426)) — 17. 9. 2020, uznesenie, citovaná pasáž
-  > „Na rozdiel od všeobecnej úpravy je v mimosporovom konaní zavedený systém úplnej apelácie, teda ešte aj v odvolacom konaní je možné prednášať nové skutočnosti a predkladať nové dôkazné návrhy, t. j. v zásade sú prípustné tzv. novoty v odvolacom konaní. Vzhľadom na zásadu uvedenú v čl. 6 CMP, a to povinnosť súdu zistiť skutočný stav veci (uplatnenie vyšetrovacieho princípu), v mimosporovom konaní možno odvolanie odôvodniť aj tým, že súd prvej inštancie nesprávne alebo neúplne zistil skutočný stav veci. V odvolacom konaní teda odvolací súd vykonáva ďalšie úkony smerujúce k zisteniu skutočného stavu veci.“
-- *NS SR* [4CdoR/13/2023](judikatura/NS-SR-4CdoR-13-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/ebadac18-d021-4b5a-ad0b-7fafef4abfac)) — 24. 10. 2023, uznesenie, citovaná pasáž
-  > „Dovolací súd zdôrazňuje, že vo veciach starostlivosti súdu o maloletých možno v odvolacom konaní uvádzať nové skutkové tvrdenia a predkladať nové dôkazné návrhy (§ 63 CMP). Súd je povinný zistiť skutočný stav veci a vykonať aj iné dôkazy, ako navrhli účastníci, ak je to na zistenie skutočného stavu veci potrebné (§ 35 a § 36 CMP).“
+- *NS SR* [4Cdo/157/2022](judikatura/NS-SR-4Cdo-157-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/8f47b060-7af8-4a07-80ee-3b3232d04505)) — 27. 10. 2022, uznesenie, citovaná pasáž
+  > „Neodkladné opatrenie bolo v prejednávanej veci vydané v priebehu civilného mimosporového konania, v ktorom sa vo veci samej rozhoduje rozsudkom (§ 39 ods. 1 CMP). Pokiaľ súd prvej inštancie zrušil nariadené neodkladné opatrenie a odvolací súd následne toto rozhodnutie zrušil, nie je zrušujúce rozhodnutie odvolacieho súdu rozhodnutím vo veci samej v zmysle § 420 CSP.“
+- *NS SR* [8Cdo/284/2019](judikatura/NS-SR-8Cdo-284-2019.md) ([plný text](https://obcan.justice.sk/content/public/item/0316aeee-35b8-4397-8459-2ad4b232c45c)) — 29. 3. 2021, uznesenie, citovaná pasáž
+  > „Ďalší charakteristický znak pre „rozhodnutie vo veci samej" je ten, že sa ním zakladá prekážka veci rozhodnutej (§ 230 CSP), na rozdiel od rozhodnutia nemeritórneho, ktoré takéto účinky nemá. Rozdiel možno nájsť aj, pokiaľ ide o formu prijatého rozhodnutia, vo veci samej v sporovom konaní sa bezvýnimočne rozhoduje rozsudkom, výnimkou sú len niektoré mimosporové konania, kedy sa podľa CMP rozhoduje vo veci samej uznesením (porovnaj § 212 ods. 1 CSP a § 39 ods. 2 CMP). Naopak, ak súd v sporovom konaní nerozhoduje vo veci samej, rozhoduje uznesením (§ 234 ods. 1 CSP).“
+
+### [§ 68](01-chapter.md)
+
+- *NS SR* [1Cdo/63/2021](judikatura/NS-SR-1Cdo-63-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/5626eeff-3b73-4268-b86b-c75ce359a048)) — 24. 8. 2022, rozsudok, citovaná pasáž
+  > „Uvedené ustanovenie zakotvuje povinnosť súdu zopakovať alebo doplniť dokazovanie, ak to je potrebné na to, aby bol skutočný stav zistený riadne a dôsledne. Z uvedeného vyplýva, že len čo sa odvolací súd domnieva, že súd prvej inštancie nedostatočne zistil skutkový stav, má sám povinnosť ho riadne zistiť, a to doplnením alebo zopakovaním dokazovania. Nedostatočne zistený skutkový stav môže byť dôsledkom toho, že súd na základe vykonaných dôkazov dospel k nesprávnym skutkovým zisteniam; vtedy prichádza do úvahy zopakovanie dokazovania. Doplnenie dokazovania prichádza do úvahy zase vtedy, ak súd prvej inštancie nevykonal dôkaz, ktorý strana navrhla, alebo ak súd sám ex offo považuje za potrebné dôkaz vykonať. Na tento účel odvolací súd nariadi pojednávanie.“
+- *NS SR* [8CdoR/9/2025](judikatura/NS-SR-8CdoR-9-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/bdebf251-8614-4600-acbb-f68142aaf824)) — 26. 11. 2025, rozsudok, citovaná pasáž
+  > „V zmysle CMP odvolací súd pritom dokazovanie zopakuje alebo doplní, (len) ak to pre zistenie skutočného stavu veci považuje za nevyhnutné (§ 68 CMP). O tom, či je potrebné vo veci zopakovať alebo doplniť dokazovanie, rozhoduje odvolací súd.“
+
+### [§ 67](01-chapter.md)
+
+- *NS SR* [1CdoR/13/2024](judikatura/NS-SR-1CdoR-13-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/64b20f1b-1fa6-4855-9df7-13ac65df2eb0)) — 26. 3. 2025, uznesenie, citovaná pasáž
+  > „Odvolací súd konštatoval, že síce došlo k pochybeniu, keď o tomto návrhu nebolo procesne rozhodnuté, na druhej strane však podrobne zdôvodnil, prečo toto pochybenie nemá za následok nesprávne rozhodnutie vo veci, na ktoré by bol odvolací súd povinný prihliadať“
+  >
+  > „Tento názor rovnako zdieľa aj dovolací súd a nepovažuje túto vadu konania vzhľadom na uvedené dôvody za vadu, ktorá by mala za následok porušenie práva na spravodlivý proces dovolateľa v zmysle § 420 písm. f) CSP. Aj podľa dovolacieho súdu nie každá procesná vada v konaní súdov musí znamenať porušenie práva na spravodlivý proces.“
+
+### [§ 80](01-chapter.md)
+
+- *NS SR* [2CdoGp/2/2021](judikatura/NS-SR-2CdoGp-2-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/8ea09503-f3ed-49b7-add0-173c98cc1c83)) — 24. 2. 2022, uznesenie, citovaná pasáž
+  > „Podľa § 13 ods. 1 CMP prokurátor môže vstúpiť do začatého konania okrem konania o rozvod manželstva.“
+  >
+  > „Z ustanovení § 80 a § 13 ods. 1 CMP vyplýva, že v konaní o zapretie otcovstva je dovolanie generálneho prokurátora prípustné, či už na podnet alebo bez podnetu.“
 
 ### [§ 92](01-chapter.md)
 
@@ -52,10 +80,10 @@ Vyťažených bolo 62 judikatúrnych téz z 54 miestnych rozhodnutí.
   >
   > „najvyšší súd konštatuje, že v danom prípade nemožno určiť miestnu príslušnosť podľa § 92 C.m.p. Nebolo by ju možné určiť ani v prípade, ak by sa posudzovala podľa právnej úpravy účinnej v čase podania návrhu na začatie konania, t. j. podľa § 88 ods. 1 písm. a/ O.s.p. v znení účinnom do 30. júna 2016, nakoľko toto ustanovenie kritéria miestnej príslušnosti konštruovalo v zásade rovnako“
 
-### [§ 100](01-chapter.md)
+### [§ 112](01-chapter.md)
 
-- *NS SR* [6CdoR/3/2024](judikatura/NS-SR-6CdoR-3-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/0047004b-01f2-4f7e-8aaa-6aeaabe590a3)) — 25. 4. 2024, uznesenie, citovaná pasáž
-  > „Len u nich totiž neprichádza k automatickému zániku tzv. predrozvodovej úpravy práv a povinností nadobudnutím účinnosti tej porozvodovej (tu rozumej nadobudnutím právoplatnosti tzv. rozvodového rozsudku v časti rozvodu manželstva, s ktorým konaním je zo zákona spojené aj konanie o úpravu rodičovských práv a povinností rozvedených manželov k ich maloletým deťom, tu porovnaj aj § 100 CMP).“
+- *NS SR* [6Ndc/65/2023](judikatura/NS-SR-6Ndc-65-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/226a81b5-14a8-46db-8699-d58b33bff19a)) — 25. 1. 2024, uznesenie, citovaná pasáž
+  > „Nadriadený súd nie je síce v ustanovení § 112 ods. 2 CMP špecifikovaný, no i s prihliadnutím na špecifickú povahu konaní podľa zákona, o ktorom je reč, pri aplikácii taktiež vyššie citovaného čl. 3 ods. 2 CMP (s prihliadnutím na zachovanie princípov všeobecnej spravodlivosti a princípov, na ktorých spočíva tento zákon, tak, aby výsledkom bolo rozumné usporiadanie procesných vzťahov), možno dospieť k záveru, že v týchto veciach bude aj nadriadeným súdom Krajský súd v Trnave (kauzálne nadriadený súd). Opačný záver by sa priečil účelu súdnej reformy (popieral by jej zmysel). Tu treba mať na zreteli aj zachovanie plynulosti a rýchlosti konania. Nie je možné vykladať pojem nadriadený súd v danom prípade inak, než vychádzajúc z uvedených princípov (nakoľko dôsledkom takéhoto iného výkladu by bol nežiadúci stav rozdelenia rozhodovania v čiastkových otázkach týkajúcich sa maloletého dieťaťa medzi viac súdov a tým aj predĺženie a spomalenie konania).“
 
 ### [§ 116](01-chapter.md)
 
@@ -64,10 +92,10 @@ Vyťažených bolo 62 judikatúrnych téz z 54 miestnych rozhodnutí.
 - *NS SR* [5Cdo/190/2018](judikatura/NS-SR-5Cdo-190-2018.md) ([plný text](https://www.nsud.sk/data/att/cc6/643218.b2ed88.pdf)) — 27. 11. 2019, uznesenie, citovaná pasáž
   > „Súd musí vždy s ohľadom na okolnosti prípadu dbať predovšetkým na to, aby jeho postupom pri zisťovaní názoru dieťaťa nedošlo k zbytočnému stretu a psychickej záťaži dieťaťa, osobitne to platí u detí predškolského veku. Preto nie je možné a to najmä u mladších detí, aby sa prianie dieťaťa zisťovalo nevhodnými otázkami typu "U koho by si chcel (a) bývať, ostať?"; prianie dieťaťa sa musí posudzovať komplexne, t.j. najmä formou nepriamych otázok.“
 
-### [§ 130](01-chapter.md)
+### [§ 106](01-chapter.md)
 
-- *NS SR* [3Cdo/238/2018](judikatura/NS-SR-3Cdo-238-2018.md) ([plný text](https://obcan.justice.sk/content/public/item/00c0b76b-c3cc-4fd7-b627-06caaf7d9212)) — 17. 1. 2019, uznesenie, citovaná pasáž
-  > „Z týchto dôvodov treba uzavrieť, že vylúčenie prípustnosti dovolania proti uzneseniu v konaní o návrat maloletého do cudziny vo veciach neoprávneného premiestnenia alebo zadržania (§ 76 CMP) sa vzťahuje tiež na dovolanie smerujúce proti takému uzneseniu odvolacieho súdu vydanému v čase pred realizáciou faktického návratu maloletého dieťaťa do cudziny, ktorým bolo po právoplatnosti uznesenia nariaďujúceho jeho návrat rozhodnuté o prijatí vhodného opatrenia v zmysle § 130 CMP. Prípustnosť dovolania proti tomuto uzneseniu nemôže založiť ani procesná vada zmätočnosti uvedená v § 420 CSP (viď judikát R 20/2017), ale ani okolnosť, ktorá by inak bola relevantná podľa § 421 ods. 1 CSP.“
+- *NS SR* [2Ndc/16/2020](judikatura/NS-SR-2Ndc-16-2020.md) ([plný text](https://www.nsud.sk/data/att/903/505633.abad3a.pdf)) — 27. 1. 2021, uznesenie, citovaná pasáž
+  > „Na základe uvedeného v danom prípade nemožno miestnu príslušnosť určiť podľa § 106 CMP, nakoľko zo spisu vyplýva, že maloletá žije spolu s matkou v S. a otec nie je účastníkom konania o prípustnosti podania návrhu na zapretie otcovstva dieťaťom (§ 108 ods. 4 CMP). Preto je postup podľa § 38 CSP v nadväznosti na § 40 zákona č. 97/1963 Zb. (maloletá, matka, aj v rodnom liste zapísaný otec sú štátni občania Slovenskej republiky) v predmetnej veci potrebný.“
 
 ### [§ 157](02-chapter.md)
 
@@ -78,26 +106,6 @@ Vyťažených bolo 62 judikatúrnych téz z 54 miestnych rozhodnutí.
   >
   > „Ak súd vyhovie návrhu na zmenu rozsudku podľa § 157 CMP, musí vo výroku rozsudku vyjadriť, že ide o zmenu pôvodného rozsudku. Zmena pomerov môže zahŕňať tak zmenu pomerov na strane oprávneného (jeho odôvodnené potreby), ako aj zmenu pomerov na strane povinného (jeho schopnosti, možnosti a majetkové pomery). Civilný mimosporový poriadok však pod pojmom "zmena pomerov" rozumie len zmenu podstatnú a závažnú, nie zmeny krátkodobého charakteru.“
 
-### [§ 161](02-chapter.md)
-
-- *NS SR* [8Cdo/100/2025](judikatura/NS-SR-8Cdo-100-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/6e9044bd-f112-4346-a1cd-f3d2cfeccd4b)) — 22. 10. 2025, uznesenie, citovaná pasáž
-  > „Napriek tomu, že dedičstvo prechádza na dedičov podľa samého práva okamihom smrti poručiteľa, platná právna úprava zachováva princíp úradnej ingerencie pri nadobudnutí dedičstva. Prejednanie dedičských vecí patrí do právomoci súdov s tým, že súd v konaní o dedičstve poverí notára, aby vo veci konal a rozhodoval (§161 CMP).“
-- *NS SR* [1CdoGp/1/2024](judikatura/NS-SR-1CdoGp-1-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/94ed4a5f-a21b-4228-99e6-ac3563bed13a)) — 28. 5. 2025, uznesenie, citovaná pasáž
-  > „V danej veci bolo teda zistené, že rozhodnutie o prejednaní dedičstva vydal notár, ktorý nebol súdom poverený zmysle § 161 ods. 1 CMP ako súdny komisár na vykonanie potrebných úkonov vo veci prejednania dedičstva“
-  >
-  > „V danom prípade aj podľa dovolacieho súdu došlo k tomu, že bolo porušené ust. § 83 písm. e) CMP, keď analogicky vo veci rozhodoval nesprávne obsadený súd.“
-  >
-  > „Keďže v predmetnej veci došlo k vydaniu rozhodnutia, ktoré vydal notár ako súdny komisár, bez poverenia zo strany súdu, dovolací súd sa stotožnil s názorom generálného prokurátora, že v danom prípade rozhodnutie vydal notár, ktorý nebol vo veci poverený, ide o takú fundamentálnu chybu, ktorá aj v budúcnosti môže spochybňovať rozhodnutie o dedičstve či už jedným z dedičov, veriteľmi poručiteľa alebo dotknutými tretími osobami, čo môže vyvolať stav neželanej právnej neistoty.“
-
-### [§ 188](02-chapter.md)
-
-- *NSS SR* [5Sfk/38/2025](judikatura/NSS-SR-5Sfk-38-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/0b3747aa-0817-45e1-ad1e-283fc8b5d732)) — 29. 4. 2026, uznesenie, citovaná pasáž
-  > „V tomto smere kasačný súd pripomína, že osoba, ktorá sa postarala o pohreb poručiteľa, a z tohto dôvodu nadobudla podprahový majetok, nevstupuje do práv a povinností poručiteľa a teda nie je jeho právnym nástupcom (R 18/1986), rovnako ako ostatní účastníci dedičského konania, ktoré bolo zastavené z dôvodu majetku poručiteľa nepatrnej hodnoty (§ 188 ods. 1 CMP), keďže v takomto konaní sa ani neprikročilo k zisťovaniu dedičského práva a k stanoveniu dedičských podielov (II. ÚS 525/2013).“
-- *NSS SR* [8Sfk/1/2025](judikatura/NSS-SR-8Sfk-1-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/bb0b115f-7eac-429f-9ef9-201232bb1fb7)) — 23. 4. 2026, uznesenie, citovaná pasáž
-  > „Právnym dôvodom nadobudnutia vlastníctva v takomto prípade je rozhodnutie štátneho orgánu, keďže majetok sa nenadobúda titulom dedenia po poručiteľovi.“
-  >
-  > „majetok poručiteľa nebol prejednaný ako dedičstvo. Z tohto titulu sa potenciálni dedičia sťažovateľa … nestali jeho právnymi nástupcami, preto s nimi neprichádzalo do úvahy pokračovať v konaní.“
-
 ### [§ 203](02-chapter.md)
 
 - *NS SR* [8Cdo/100/2025](judikatura/NS-SR-8Cdo-100-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/6e9044bd-f112-4346-a1cd-f3d2cfeccd4b)) — 22. 10. 2025, uznesenie, citovaná pasáž
@@ -107,36 +115,38 @@ Vyťažených bolo 62 judikatúrnych téz z 54 miestnych rozhodnutí.
   >
   > „Vychádzajúc z verejnej funkcie súdneho komisára, tento je oprávnený a súčasne povinný aj v takýchto prípadoch realizovať procesné úkony podľa CMP, ktoré zabezpečia nielen účinnú ochranu súkromných práv dotknutých účastníkom dedičského konania, ale aj verejného záujmu.“
 
+### [§ 211](02-chapter.md)
+
+- *NS SR* [5Cdo/166/2023](judikatura/NS-SR-5Cdo-166-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/c5127889-b0e5-4fdf-b3cf-a1e27d76098e)) — 28. 11. 2024, uznesenie, citovaná pasáž
+  > „Pokiaľ už došlo k dedičskému konaniu po žalovanej, žalobcovia môžu minimálne podať v zmysle ust. § 211 ods. 2 zákona č. 161/2015 Z. z. Civilný mimosporový poriadok (ďalej len „CMP“) podnet na dodatočné dedičské konanie o novoobjavenom majetku žalovanej (jej spoluvlastníckeho podielu na nehnuteľnostiach, ktoré boli predmetom sporu). Súčasne možno tiež konštatovať, že žalobcovia 2/ až 4/ ako do úvahy prichádzajúci dedičia po žalovanej môžu podať návrh na dodatočné dedičské konanie o novoobjavenom majetku žalovanej podľa ust. § 211 ods. 1 CMP“
+
+### [§ 359e — Rozhodnutie o návrhu na začatie konania](03-chapter.md)
+
+- *NS SR* [7Cdo/85/2025](judikatura/NS-SR-7Cdo-85-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/fb13e19e-dd1f-49ad-bb00-8221950c8263)) — 26. 5. 2026, uznesenie, citovaná pasáž
+  > „Najvyšší súd, i keď uvedomujúc si, že ide o mimosporové konanie podľa ustanovení CMP, s uplatňovaním vyšetrovacieho princípu, práve vzhľadom na špecifickosť tohto konania zdôrazňuje, že je to v prvom rade povinnosť navrhovateľky hodnoverne osvedčiť ňou tvrdené nadobudnutie vlastníckeho práva k nehnuteľnosti vydržaním. Hoci súd v zmysle § 359e CMP môže sám vykonať potrebné šetrenia na overenie správnosti tvrdení navrhovateliek alebo môže vyzvať navrhovateľku, aby označila ďalšie dôkazy na preukázanie skutočností, z ktorých vyplýva, že splnila predpoklady pre nadobudnutie vlastníckeho práva k nehnuteľnosti vydržaním, aktivita súdu nemá nahrádzať procesnú aktivitu a procesnú zodpovednosť navrhovateliek. Z formulácie zákonného ustanovenia je jasné, že ide o možnosť a nie o povinnosť súdu, pričom je na úvahe súdu, aký postup zvolí.“
+- *NS SR* [4Cdo/32/2025](judikatura/NS-SR-4Cdo-32-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/75507e16-4ec5-4ca1-a6d5-9f940ae44ec3)) — 31. 3. 2026, uznesenie, citovaná pasáž
+  > „Najvyšší súd dopĺňa, že hoci dovolateľom v konaní o potvrdení vydržania postačuje v prvej fáze konania podľa § 359e CMP osvedčiť splnenie zákonných predpokladov vydržania, ani štandard osvedčenia nevylučuje, aby súd návrh zamietol, ak z tvrdení a predložených listín už v tejto fáze vyplýva absencia niektorého zo základných predpokladov vydržania.“
+- *NS SR* [9Cdo/239/2022](judikatura/NS-SR-9Cdo-239-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/f1d38ca7-e5e5-42ae-a0ac-7879d040837f)) — 25. 1. 2024, uznesenie, citovaná pasáž
+  > „V konaní o potvrdení vydržania podľa § 359a CMP sa predpokladá jednoznačné a hodnoverné osvedčenie nadobudnutia vlastníckeho práva k nehnuteľnostiam vydržaním. Preto ak súdy nižších inštancií dospeli k záveru, že táto podmienka splnená nebola, pričom tento záver má dostatočný podklad v relevantných skutkových zisteniach a dostatočnú oporu v právnom posúdení, nemali inú možnosť, ako návrh navrhovateľky zamietnuť.“
+  >
+  > „To, že navrhovateľka bola v predmetnom konaní v zmysle § 359a CMP neúspešná, nijako nelimituje jej možnosť domáhať sa ochrany svojho vlastníckeho práva v sporovom konaní o určenie vlastníctva.“
+
+### [§ 362](03-chapter.md)
+
+- *NS SR* [5Cdo/18/2021](judikatura/NS-SR-5Cdo-18-2021.md) ([plný text](https://www.nsud.sk/data/att/fab/504695.e5bb22.pdf)) — 25. 2. 2021, uznesenie, citovaná pasáž
+  > „S poukazom na § 2 ods. 1 CMP predstavuje § 362 CMP výnimku z tejto všeobecnej konštrukcie kreovanej v sporovom konaní. Ako správne uvádza odvolací súd, ide o výnimočný inštitút, keď je potreba rýchlej a okamžitej ochrany, naviac v záujme maloletého a nie rodiča. Využitie predmetného ustanovenia odvolacím súdom by z hľadiska aplikácie malo prichádzať do úvahy len ako ultima ratio, t. j. ako posledné možné riešenie. Vždy však ide o rozhodnutie odvolacieho súdu, pričom je potrebné zdôrazniť výnimočnosť použitia tohto inštitútu, ktorý je ale bezpochyby jednoznačne inštitútom zákonným. Na veci nič nemení, že vo veci nie je vydané rozhodnutie súdu prvej inštancie. Je úplným základom procesného práva a logiky konania, že proti rozhodnutiu odvolacieho súdu, nie je možné podať ďalšie odvolanie.“
+- *NS SR* [3CdoR/7/2024](judikatura/NS-SR-3CdoR-7-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/90d089c9-6b9f-42ad-8a9a-c130514da1ce)) — 25. 9. 2024, uznesenie, citovaná pasáž
+  > „V danom prípade však dovolanie (v časti) smeruje proti výroku, ktorým Krajský súd v Trnave síce rozhodoval o nariadení neodkladného opatrenia v priebehu odvolacieho konania (§ 362 CMP), avšak nie ako súd rozhodujúci o odvolaní proti rozhodnutiu súdu prvej inštancie vo veci nariadenia neodkladného opatrenia. Dovolaním je teda napadnuté rozhodnutie iného než odvolacieho súdu, ktoré preto nie je spôsobilým predmetom dovolania v zmysle § 419 CSP. 10. Chýbajúca funkčná príslušnosť ktoréhokoľvek súdu na prejednanie určitej veci, ktorá inak patrí do právomoci súdu, predstavuje neodstrániteľný nedostatok podmienky konania.“
+
 ### [§ 363](03-chapter.md)
 
 - *NS SR* [5Cdo/206/2018](judikatura/NS-SR-5Cdo-206-2018.md) ([plný text](https://obcan.justice.sk/content/public/item/39b23c8d-0538-496e-b6af-ff39a763a421)) — 11. 12. 2018, uznesenie, citovaná pasáž
   > „Zároveň je v takomto prípade chránená aj ustanovením § 363 CMP, ktoré umožňuje súdu kedykoľvek aj bez návrhu nariadené neodkladné opatrenie zrušiť. Rozhodnutie v tejto veci teda nekonzumovalo vec samu a má len dočasný a provizórny charakter, je závislé na pokračovaní v konaní o novej úprave práv a povinností k maloletému, keďže o definitívnej úprave výchovy dieťaťa môže súd rozhodnúť len na základe zistenia skutočného stavu veci (§ 35 CMP), t.j. po vykonaní dokazovania a pri zachovaní procesných oprávnení účastníkov konania.“
 
-### [§ 366 — Neodkladné opatrenie vo veciach výživného](03-chapter.md)
+### [§ 390 — Zastavenie výkonu rozhodnutia](04-chapter.md)
 
-- *NS SR* [9CdoR/9/2025](judikatura/NS-SR-9CdoR-9-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/1a1f21a9-947d-476f-a3c9-121e4be9db4d)) — 17. 12. 2025, uznesenie, citovaná pasáž
-  > „Dovolací súd na tomto mieste pripomína, že neodkladným opatrením v zmysle § 366 CMP môže súd nariadiť platiť výživné v nevyhnutnej miere. Takto určené výživné má slúžiť len na uspokojovanie základných životných potrieb oprávneného, pričom nie je rozhodujúce, že povinný je schopný platiť výživné aj vo väčšom rozsahu.“
-
-### [§ 373](03-chapter.md)
-
-- *NS SR* [6Cdo/2/2017](judikatura/NS-SR-6Cdo-2-2017.md) ([plný text](https://www.nsud.sk/data/att/ebf/647340.93fb17.pdf)) — 29. 11. 2017, uznesenie, citovaná pasáž
-  > „To znamená, že v zmysle tohto ustanovenia platia pre výkon rozhodnutia vo veciach maloletých (okrem iného) tie ustanovenia všeobecnej časti Civilného mimosporového poriadku, ktoré nie sú vylúčené osobitnou úpravou tým, že rovnaká otázka je pre výkon rozhodnutia vo veciach maloletých upravená inak, prípadne tým, že ich aplikácia v tomto konaní je úplne vylúčená, vzhľadom na ich podstatu nezlučiteľnú s účelom tohto osobitného konania.“
 - *NS SR* [7CdoR/17/2024](judikatura/NS-SR-7CdoR-17-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/6b3fc066-0498-425d-9707-6759c01fc8dd)) — 19. 3. 2025, uznesenie, citovaná pasáž
-  > „Keďže ustanovenia § 370 až § 391 štvrtej časti Civilného mimosporového poriadku neobsahujú osobitné ustanovenia o dovolaní, aj pre výkon rozhodnutia platí vzájomný vzťah medzi Civilným mimosporovým poriadkom a Civilným sporovým poriadkom upravený v ustanovení § 2 ods. 1 CMP, podľa ktorého na konania podľa tohto zákona sa použijú ustanovenia Civilného sporového poriadku, ak tento zákon neustanovuje inak. Posudzovanie prípustnosti dovolania vo veciach výkonu rozhodnutia maloletých je preto potrebné posudzovať podľa ustanovení Civilného sporového poriadku.“
-
-### [§ 376](03-chapter.md)
-
-- *NS SR* [6Cdo/62/2017](judikatura/NS-SR-6Cdo-62-2017.md) ([plný text](https://www.nsud.sk/data/att/c2a/557527.083984.pdf)) — 20. 12. 2017, uznesenie, citovaná pasáž
-  > „Základným predpokladom pre nariadenie výkonu rozhodnutia vyplývajúceho z citovaného zákonného ustanovenia je, že povinný dobrovoľne nesplní povinnosť, ktorá mu bola uložená vykonateľným exekučným titulom.“
-
-### [§ 377](03-chapter.md)
-
-- *NS SR* [3CdoR/10/2024](judikatura/NS-SR-3CdoR-10-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/066bbffa-28a4-4579-87fb-6f9202bb5b76)) — 29. 1. 2025, uznesenie, citovaná pasáž
-  > „CMP v § 377 ods. 2 špecifikuje len dva odvolacie dôvody proti uzneseniu o nariadení výkonu rozhodnutia, a to, že 1/ exekučný titul nie je vykonateľný (z formálneho alebo materiálneho hľadiska). Pri materiálnej vykonateľnosti pôjde napr. o neurčitosť výroku, označenia účastníkov, lehoty na plnenie a pod., 2/ okolnosti, ktoré nastali po vzniku exekučného titulu, spôsobili zánik uloženej povinnosti. Dôvodom môže byť zrušenie, alebo zmena rozhodnutia ako exekučného titulu, smrť povinnej osoby znamenajúca zánik práva z exekučného titulu a pod.“
-  >
-  > „Samotná dohoda nie je spôsobilá nahradiť alebo zmeniť exekučný titul (autoritatívne rozhodnutia súdu) v tejto veci.“
-  >
-  > „Žiada sa pripomenúť, že odvolacie dôvody sa môžu týkať len takých skutočností, ktoré by znamenali nemožnosť realizovať výkon rozhodnutia.“
+  > „Jedným z dôvodov zastavenia sú aj okolnosti, ktoré nastali po vzniku exekučného titulu a spôsobili zánik uloženej povinnosti (§ 390 písm. d) CMP). Koncepcia inštitútu neodkladného opatrenia i keď vychádza zo všeobecnej premisy, že jeho účinky nie sú zákonom vopred časovo obmedzené, treba súčasne zdôrazniť, že trvanie neodkladného opatrenia je nezlučiteľné nie len s procesným neúspechom navrhovateľa vo veci samej, ale aj s uplynutím času, na ktorý bolo nariadené (§ 330 ods. 1 CSP). Pre každé časovo obmedzené neodkladné opatrenie platí, že uplynutím stanoveného času bez ďalšieho zaniká ex lege, pokiaľ už skôr nedošlo k jeho zrušeniu. V prípade zániku rozhodnutia logicky zaniká aj povinnosť ním uložená.“
 
 ### [§ 395](04-chapter.md)
 
@@ -185,17 +195,19 @@ Vyťažených bolo 62 judikatúrnych téz z 54 miestnych rozhodnutí.
 - *NS SR* [9Ndc/47/2023](judikatura/NS-SR-9Ndc-47-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/b27f8e0f-882c-4a64-a525-8640135977e0)) — 27. 9. 2023, uznesenie, citovaná pasáž
   > „Pokiaľ teda na konanie o odvolaní podľa predpisov účinných do 31. mája 2023 bol funkčne príslušný Krajský súd v Trenčíne, zatiaľ čo s účinnosťou od 1. júna 2023 je na konanie o odvolaní v zmysle § 3 ods. 5 písm. a/ CMP funkčne príslušný Krajský súd v Žiline a súčasne § 396b CMP ako intertemporálne ustanovenie explicitne neupravilo, že konanie o odvolaní začaté a právoplatne neskončené do 31. mája 2023 sa dokončí na súde funkčne príslušnom podľa predpisov účinných do 31. mája 2023, potom so zreteľom na princíp okamžitej aplikovateľnosti novej procesnej právnej úpravy, je na konanie o odvolaní začaté a právoplatne neskončené do 31. mája 2023 funkčne príslušný Krajský súd v Žiline.“
 
+### [§ 35](01-chapter.md)
+
+- *NS SR* [3CdoR/9/2024](judikatura/NS-SR-3CdoR-9-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/1ec50bf3-d6a6-4fca-9f2a-134d141406fd)) — 19. 3. 2025, uznesenie, citovaná pasáž
+  > „Súd je povinný na účely zistenia skutočného stavu veci vykonať všetky potrebné dôkazy, aj keď ich účastníci konania nenavrhli. Uvedený článok determinuje materiálne vedenie konania a ukladá súdu povinnosť zistiť skutočný stav veci. Ak aj účastníci konania nevyvinú aktivitu, aby bol skutočný stav veci dostatočne spoľahlivo zistený pre následné rozhodnutie, má súd podľa vyšetrovacieho princípu povinnosť prebrať za nich procesnú aktivitu a vykonať aj dôkazy, ktoré účastníci nenavrhli. Dôkazné bremeno a zodpovednosť za riadne zistenie skutočného stavu veci má teda súd.“
+- *NS SR* [9Cdo/339/2021](judikatura/NS-SR-9Cdo-339-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/9c0253c5-33d5-46e8-98c6-6910cd4bdd99)) — 22. 2. 2022, uznesenie, citovaná pasáž
+  > „I keď súd v konaniach podľa Civilného mimosporového konania má zisťovať skutočný stav veci (§ 35 CMP), nemôže byť na neho prenášaná zodpovednosť účastníka za jeho vlastné záležitosti.“
+- *NS SR* [1CdoGp/2/2021](judikatura/NS-SR-1CdoGp-2-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/874a9ed6-e15a-44d9-9473-9a04eb620d49)) — 25. 11. 2021, uznesenie, citovaná pasáž
+  > „Dedičský súd, t. j. notár ako súdny komisár sa pri zisťovaní majetku a dlhov poručiteľa riadi všeobecnými pravidlami dokazovania v mimosporovom konaní (§ 35 až § 37 CMP). Dedičský súd je povinný zistiť skutočný stav veci (vyšetrovací princíp), pričom nie je limitovaným dôkaznými návrhmi účastníkov konania, ani ich zhodnými skutkovými tvrdeniami.“
+
 ### [§ 396](04-chapter.md)
 
 - *NS SR* [1VObdo/1/2021](judikatura/NS-SR-1VObdo-1-2021.md) ([plný text](https://www.nsud.sk/data/att/237/501690.468965.pdf)) — 24. 6. 2021, uznesenie, citovaná pasáž
   > „Rozhodovaná vec sa síce s poukazom na znenie prechodného ustanovenia § 396 ods. 5 C. m. p. má dokončiť podľa právnej úpravy obsiahnutej v Občianskom súdnom poriadku (podľa ustanovenia § 200a O. s. p.), avšak právne závery vyslovené v predmetnom uznesení sú podľa názoru veľkého senátu obchodnoprávneho kolégia plne aplikovateľné aj na súčasnú právnu úpravu konaní vo veciach obchodného registra (podľa ustanovenia § 278 a nasl. C. m. p.).“
-
-### [§ 36](01-chapter.md)
-
-- *NS SR* [1CdoGp/2/2021](judikatura/NS-SR-1CdoGp-2-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/874a9ed6-e15a-44d9-9473-9a04eb620d49)) — 25. 11. 2021, uznesenie, citovaná pasáž
-  > „Z citovaného zákonného ustanovenia § 36 CMP vyplýva, že v mimosporových konaniach, ktorým je aj konanie o schválení právneho úkonu maloletého (§ 111 písm. i) CMP), platí vyšetrovacia zásada, ktorá znamená, že súd je povinný zisťovať čo najdôslednejšie skutočný stav veci.“
-- *NS SR* [4Asan/4/2020](judikatura/NS-SR-4Asan-4-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/d0c3d4b7-4ca1-4d56-b06d-b903b3ddea61)) — 1. 3. 2021, uznesenie, citovaná pasáž
-  > „Kasačný súd taktiež považuje za nepochybný záver, zastávaný v doterajšej rozhodovacej praxi najvyššieho súdu (rozhodnutia najvyššieho súdu vedené v konaniach vedených pod sp. zn. 3Asan/3/2020, sp. zn. 6Asan/4/2020, sp. zn. 8Asan/7/2020), že sa podľa aktuálnej právnej úpravy na konanie podľa § 16 ods. 5 zákona o RPVS, a teda na konanie o námietkach, na konanie podľa § 12 a na konanie o pokute, primerane použijú ustanovenia Civilného mimosporového poriadku, s výnimkou aplikácie čl. 6 CMP a § 35 a § 36 CMP, nepochybne teda ide o konanie súkromnoprávneho nesporového charakteru.“
 
 ### [§ 111](01-chapter.md)
 
@@ -207,13 +219,6 @@ Vyťažených bolo 62 judikatúrnych téz z 54 miestnych rozhodnutí.
   > „V zmysle tohto ustanovenia v konaní vo veciach starostlivosti súdu o maloletých súd rozhoduje o veciach maloletého, o ktorých sa rodičia nevedia dohodnúť. Z obsahu posudzovaného návrhu takéto vymedzenie predmetu konania nevyplýva.“
   >
   > „Civilný mimosporový poriadok s odkazom na jeho § 1 umožňuje súdom podľa jeho ustanovení prejednávať a rozhodovať veci v ňom ustanovené, medzi ktoré spory o ochranu osobnosti nepatria.“
-
-### [§ 68](01-chapter.md)
-
-- *NS SR* [1Cdo/63/2021](judikatura/NS-SR-1Cdo-63-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/5626eeff-3b73-4268-b86b-c75ce359a048)) — 24. 8. 2022, rozsudok, citovaná pasáž
-  > „Uvedené ustanovenie zakotvuje povinnosť súdu zopakovať alebo doplniť dokazovanie, ak to je potrebné na to, aby bol skutočný stav zistený riadne a dôsledne. Z uvedeného vyplýva, že len čo sa odvolací súd domnieva, že súd prvej inštancie nedostatočne zistil skutkový stav, má sám povinnosť ho riadne zistiť, a to doplnením alebo zopakovaním dokazovania. Nedostatočne zistený skutkový stav môže byť dôsledkom toho, že súd na základe vykonaných dôkazov dospel k nesprávnym skutkovým zisteniam; vtedy prichádza do úvahy zopakovanie dokazovania. Doplnenie dokazovania prichádza do úvahy zase vtedy, ak súd prvej inštancie nevykonal dôkaz, ktorý strana navrhla, alebo ak súd sám ex offo považuje za potrebné dôkaz vykonať. Na tento účel odvolací súd nariadi pojednávanie.“
-- *NS SR* [8CdoR/9/2025](judikatura/NS-SR-8CdoR-9-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/bdebf251-8614-4600-acbb-f68142aaf824)) — 26. 11. 2025, rozsudok, citovaná pasáž
-  > „V zmysle CMP odvolací súd pritom dokazovanie zopakuje alebo doplní, (len) ak to pre zistenie skutočného stavu veci považuje za nevyhnutné (§ 68 CMP). O tom, či je potrebné vo veci zopakovať alebo doplniť dokazovanie, rozhoduje odvolací súd.“
 
 ### [§ 121](01-chapter.md)
 
@@ -240,11 +245,6 @@ Vyťažených bolo 62 judikatúrnych téz z 54 miestnych rozhodnutí.
 - *NS SR* [9CdoR/14/2025](judikatura/NS-SR-9CdoR-14-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/cd77cdb9-a0ef-4ea6-9691-8d5306438998)) — 27. 1. 2026, uznesenie, citovaná pasáž
   > „Napokon je potrebné dodať, že konanie vo veciach starostlivosti súdu o maloletých je konaním, v ktorom súdy nie sú striktne viazané návrhmi účastníkov konania (§ 40 a § 65 CMP) a majú možnosť stanoviť vzájomné práva a povinnosti rodičov aj inak, než bolo vymedzené v návrhoch účastníkov konania.“
 
-### [§ 112](01-chapter.md)
-
-- *NS SR* [6Ndc/65/2023](judikatura/NS-SR-6Ndc-65-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/226a81b5-14a8-46db-8699-d58b33bff19a)) — 25. 1. 2024, uznesenie, citovaná pasáž
-  > „Nadriadený súd nie je síce v ustanovení § 112 ods. 2 CMP špecifikovaný, no i s prihliadnutím na špecifickú povahu konaní podľa zákona, o ktorom je reč, pri aplikácii taktiež vyššie citovaného čl. 3 ods. 2 CMP (s prihliadnutím na zachovanie princípov všeobecnej spravodlivosti a princípov, na ktorých spočíva tento zákon, tak, aby výsledkom bolo rozumné usporiadanie procesných vzťahov), možno dospieť k záveru, že v týchto veciach bude aj nadriadeným súdom Krajský súd v Trnave (kauzálne nadriadený súd). Opačný záver by sa priečil účelu súdnej reformy (popieral by jej zmysel). Tu treba mať na zreteli aj zachovanie plynulosti a rýchlosti konania. Nie je možné vykladať pojem nadriadený súd v danom prípade inak, než vychádzajúc z uvedených princípov (nakoľko dôsledkom takéhoto iného výkladu by bol nežiadúci stav rozdelenia rozhodovania v čiastkových otázkach týkajúcich sa maloletého dieťaťa medzi viac súdov a tým aj predĺženie a spomalenie konania).“
-
 ### [§ 53](01-chapter.md)
 
 - *NS SR* [6CdoR/1/2024](judikatura/NS-SR-6CdoR-1-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/08fbedbf-2bdf-487e-abd0-38b71ed5ff1d)) — 28. 11. 2024, rozsudok, citovaná pasáž
@@ -259,6 +259,15 @@ Vyťažených bolo 62 judikatúrnych téz z 54 miestnych rozhodnutí.
 
 - *NS SR* [9CdoR/2/2026](judikatura/NS-SR-9CdoR-2-2026.md) ([plný text](https://obcan.justice.sk/content/public/item/2743a218-2611-4511-afe2-84a075ec7e29)) — 16. 6. 2026, uznesenie, citovaná pasáž
   > „Keďže dovolateľka v dovolaní žiadala, aby dovolací súd rozhodol aj o povinnosti nahradiť jej trovy dovolacieho konania (§ 57 CMP), je súčasťou tohto rozhodnutia aj výrok o trovách.“
+
+### [§ 188](02-chapter.md)
+
+- *NSS SR* [5Sfk/38/2025](judikatura/NSS-SR-5Sfk-38-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/0b3747aa-0817-45e1-ad1e-283fc8b5d732)) — 29. 4. 2026, uznesenie, citovaná pasáž
+  > „V tomto smere kasačný súd pripomína, že osoba, ktorá sa postarala o pohreb poručiteľa, a z tohto dôvodu nadobudla podprahový majetok, nevstupuje do práv a povinností poručiteľa a teda nie je jeho právnym nástupcom (R 18/1986), rovnako ako ostatní účastníci dedičského konania, ktoré bolo zastavené z dôvodu majetku poručiteľa nepatrnej hodnoty (§ 188 ods. 1 CMP), keďže v takomto konaní sa ani neprikročilo k zisťovaniu dedičského práva a k stanoveniu dedičských podielov (II. ÚS 525/2013).“
+- *NSS SR* [8Sfk/1/2025](judikatura/NSS-SR-8Sfk-1-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/bb0b115f-7eac-429f-9ef9-201232bb1fb7)) — 23. 4. 2026, uznesenie, citovaná pasáž
+  > „Právnym dôvodom nadobudnutia vlastníctva v takomto prípade je rozhodnutie štátneho orgánu, keďže majetok sa nenadobúda titulom dedenia po poručiteľovi.“
+  >
+  > „majetok poručiteľa nebol prejednaný ako dedičstvo. Z tohto titulu sa potenciálni dedičia sťažovateľa … nestali jeho právnymi nástupcami, preto s nimi neprichádzalo do úvahy pokračovať v konaní.“
 
 ### [§ 62](01-chapter.md)
 
@@ -296,6 +305,11 @@ Vyťažených bolo 62 judikatúrnych téz z 54 miestnych rozhodnutí.
 - *NS SR* [4Cdo/157/2022](judikatura/NS-SR-4Cdo-157-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/8f47b060-7af8-4a07-80ee-3b3232d04505)) — 27. 10. 2022, uznesenie, citovaná pasáž
   > „Mimosporové konania sú ovládané princípom oficiality, z ktorého okrem iného vyplýva, že v odvolacom konaní platí zásada neviazanosti odvolacieho súdu rozsahom odvolania vo veciach, ktoré možno začať bez návrhu, ako aj zásada neviazanosti odvolacieho súdu odvolacími dôvodmi. Právna úprava odvolacieho konania v mimosporových konaniach teda neobmedzuje odvolací súd na preskúmanie odvolania len z dôvodov, ktoré uviedol účastník v odvolaní. V praxi to znamená, že ak odvolací súd v priebehu preskúmavania odvolania podaného účastníkom, rozhodnutia a postupu súdu prvej inštancie zistí, že je daný ďalší, účastníkom neuplatnený odvolací dôvod, môže preskúmať vec aj z tohto dôvodu. Z uvedeného vyplýva, že odvolací súd môže preskúmať rozhodnutie z pohľadu všetkých prípustných odvolacích dôvodov.“
 
+### [§ 100](01-chapter.md)
+
+- *NS SR* [6CdoR/3/2024](judikatura/NS-SR-6CdoR-3-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/0047004b-01f2-4f7e-8aaa-6aeaabe590a3)) — 25. 4. 2024, uznesenie, citovaná pasáž
+  > „Len u nich totiž neprichádza k automatickému zániku tzv. predrozvodovej úpravy práv a povinností nadobudnutím účinnosti tej porozvodovej (tu rozumej nadobudnutím právoplatnosti tzv. rozvodového rozsudku v časti rozvodu manželstva, s ktorým konaním je zo zákona spojené aj konanie o úpravu rodičovských práv a povinností rozvedených manželov k ich maloletým deťom, tu porovnaj aj § 100 CMP).“
+
 ### [§ 78](01-chapter.md)
 
 - *NS SR* [1CdoGp/1/2024](judikatura/NS-SR-1CdoGp-1-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/94ed4a5f-a21b-4228-99e6-ac3563bed13a)) — 28. 5. 2025, uznesenie, citovaná pasáž
@@ -313,3 +327,52 @@ Vyťažených bolo 62 judikatúrnych téz z 54 miestnych rozhodnutí.
   > „V danom prípade aj podľa dovolacieho súdu došlo k tomu, že bolo porušené ust. § 83 písm. e) CMP, keď analogicky vo veci rozhodoval nesprávne obsadený súd.“
   >
   > „Keďže v predmetnej veci došlo k vydaniu rozhodnutia, ktoré vydal notár ako súdny komisár, bez poverenia zo strany súdu, dovolací súd sa stotožnil s názorom generálného prokurátora, že v danom prípade rozhodnutie vydal notár, ktorý nebol vo veci poverený, ide o takú fundamentálnu chybu, ktorá aj v budúcnosti môže spochybňovať rozhodnutie o dedičstve či už jedným z dedičov, veriteľmi poručiteľa alebo dotknutými tretími osobami, čo môže vyvolať stav neželanej právnej neistoty.“
+
+### [§ 373](03-chapter.md)
+
+- *NS SR* [6Cdo/2/2017](judikatura/NS-SR-6Cdo-2-2017.md) ([plný text](https://www.nsud.sk/data/att/ebf/647340.93fb17.pdf)) — 29. 11. 2017, uznesenie, citovaná pasáž
+  > „To znamená, že v zmysle tohto ustanovenia platia pre výkon rozhodnutia vo veciach maloletých (okrem iného) tie ustanovenia všeobecnej časti Civilného mimosporového poriadku, ktoré nie sú vylúčené osobitnou úpravou tým, že rovnaká otázka je pre výkon rozhodnutia vo veciach maloletých upravená inak, prípadne tým, že ich aplikácia v tomto konaní je úplne vylúčená, vzhľadom na ich podstatu nezlučiteľnú s účelom tohto osobitného konania.“
+- *NS SR* [7CdoR/17/2024](judikatura/NS-SR-7CdoR-17-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/6b3fc066-0498-425d-9707-6759c01fc8dd)) — 19. 3. 2025, uznesenie, citovaná pasáž
+  > „Keďže ustanovenia § 370 až § 391 štvrtej časti Civilného mimosporového poriadku neobsahujú osobitné ustanovenia o dovolaní, aj pre výkon rozhodnutia platí vzájomný vzťah medzi Civilným mimosporovým poriadkom a Civilným sporovým poriadkom upravený v ustanovení § 2 ods. 1 CMP, podľa ktorého na konania podľa tohto zákona sa použijú ustanovenia Civilného sporového poriadku, ak tento zákon neustanovuje inak. Posudzovanie prípustnosti dovolania vo veciach výkonu rozhodnutia maloletých je preto potrebné posudzovať podľa ustanovení Civilného sporového poriadku.“
+
+### [§ 63](01-chapter.md)
+
+- *NS SR* [8Cdo/187/2020](judikatura/NS-SR-8Cdo-187-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/8dda668b-42ec-4d53-ad8a-204339380426)) — 17. 9. 2020, uznesenie, citovaná pasáž
+  > „Na rozdiel od všeobecnej úpravy je v mimosporovom konaní zavedený systém úplnej apelácie, teda ešte aj v odvolacom konaní je možné prednášať nové skutočnosti a predkladať nové dôkazné návrhy, t. j. v zásade sú prípustné tzv. novoty v odvolacom konaní. Vzhľadom na zásadu uvedenú v čl. 6 CMP, a to povinnosť súdu zistiť skutočný stav veci (uplatnenie vyšetrovacieho princípu), v mimosporovom konaní možno odvolanie odôvodniť aj tým, že súd prvej inštancie nesprávne alebo neúplne zistil skutočný stav veci. V odvolacom konaní teda odvolací súd vykonáva ďalšie úkony smerujúce k zisteniu skutočného stavu veci.“
+- *NS SR* [4CdoR/13/2023](judikatura/NS-SR-4CdoR-13-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/ebadac18-d021-4b5a-ad0b-7fafef4abfac)) — 24. 10. 2023, uznesenie, citovaná pasáž
+  > „Dovolací súd zdôrazňuje, že vo veciach starostlivosti súdu o maloletých možno v odvolacom konaní uvádzať nové skutkové tvrdenia a predkladať nové dôkazné návrhy (§ 63 CMP). Súd je povinný zistiť skutočný stav veci a vykonať aj iné dôkazy, ako navrhli účastníci, ak je to na zistenie skutočného stavu veci potrebné (§ 35 a § 36 CMP).“
+
+### [§ 376](03-chapter.md)
+
+- *NS SR* [6Cdo/62/2017](judikatura/NS-SR-6Cdo-62-2017.md) ([plný text](https://www.nsud.sk/data/att/c2a/557527.083984.pdf)) — 20. 12. 2017, uznesenie, citovaná pasáž
+  > „Základným predpokladom pre nariadenie výkonu rozhodnutia vyplývajúceho z citovaného zákonného ustanovenia je, že povinný dobrovoľne nesplní povinnosť, ktorá mu bola uložená vykonateľným exekučným titulom.“
+
+### [§ 130](01-chapter.md)
+
+- *NS SR* [3Cdo/238/2018](judikatura/NS-SR-3Cdo-238-2018.md) ([plný text](https://obcan.justice.sk/content/public/item/00c0b76b-c3cc-4fd7-b627-06caaf7d9212)) — 17. 1. 2019, uznesenie, citovaná pasáž
+  > „Z týchto dôvodov treba uzavrieť, že vylúčenie prípustnosti dovolania proti uzneseniu v konaní o návrat maloletého do cudziny vo veciach neoprávneného premiestnenia alebo zadržania (§ 76 CMP) sa vzťahuje tiež na dovolanie smerujúce proti takému uzneseniu odvolacieho súdu vydanému v čase pred realizáciou faktického návratu maloletého dieťaťa do cudziny, ktorým bolo po právoplatnosti uznesenia nariaďujúceho jeho návrat rozhodnuté o prijatí vhodného opatrenia v zmysle § 130 CMP. Prípustnosť dovolania proti tomuto uzneseniu nemôže založiť ani procesná vada zmätočnosti uvedená v § 420 CSP (viď judikát R 20/2017), ale ani okolnosť, ktorá by inak bola relevantná podľa § 421 ods. 1 CSP.“
+
+### [§ 161](02-chapter.md)
+
+- *NS SR* [8Cdo/100/2025](judikatura/NS-SR-8Cdo-100-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/6e9044bd-f112-4346-a1cd-f3d2cfeccd4b)) — 22. 10. 2025, uznesenie, citovaná pasáž
+  > „Napriek tomu, že dedičstvo prechádza na dedičov podľa samého práva okamihom smrti poručiteľa, platná právna úprava zachováva princíp úradnej ingerencie pri nadobudnutí dedičstva. Prejednanie dedičských vecí patrí do právomoci súdov s tým, že súd v konaní o dedičstve poverí notára, aby vo veci konal a rozhodoval (§161 CMP).“
+- *NS SR* [1CdoGp/1/2024](judikatura/NS-SR-1CdoGp-1-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/94ed4a5f-a21b-4228-99e6-ac3563bed13a)) — 28. 5. 2025, uznesenie, citovaná pasáž
+  > „V danej veci bolo teda zistené, že rozhodnutie o prejednaní dedičstva vydal notár, ktorý nebol súdom poverený zmysle § 161 ods. 1 CMP ako súdny komisár na vykonanie potrebných úkonov vo veci prejednania dedičstva“
+  >
+  > „V danom prípade aj podľa dovolacieho súdu došlo k tomu, že bolo porušené ust. § 83 písm. e) CMP, keď analogicky vo veci rozhodoval nesprávne obsadený súd.“
+  >
+  > „Keďže v predmetnej veci došlo k vydaniu rozhodnutia, ktoré vydal notár ako súdny komisár, bez poverenia zo strany súdu, dovolací súd sa stotožnil s názorom generálného prokurátora, že v danom prípade rozhodnutie vydal notár, ktorý nebol vo veci poverený, ide o takú fundamentálnu chybu, ktorá aj v budúcnosti môže spochybňovať rozhodnutie o dedičstve či už jedným z dedičov, veriteľmi poručiteľa alebo dotknutými tretími osobami, čo môže vyvolať stav neželanej právnej neistoty.“
+
+### [§ 366 — Neodkladné opatrenie vo veciach výživného](03-chapter.md)
+
+- *NS SR* [9CdoR/9/2025](judikatura/NS-SR-9CdoR-9-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/1a1f21a9-947d-476f-a3c9-121e4be9db4d)) — 17. 12. 2025, uznesenie, citovaná pasáž
+  > „Dovolací súd na tomto mieste pripomína, že neodkladným opatrením v zmysle § 366 CMP môže súd nariadiť platiť výživné v nevyhnutnej miere. Takto určené výživné má slúžiť len na uspokojovanie základných životných potrieb oprávneného, pričom nie je rozhodujúce, že povinný je schopný platiť výživné aj vo väčšom rozsahu.“
+
+### [§ 377](03-chapter.md)
+
+- *NS SR* [3CdoR/10/2024](judikatura/NS-SR-3CdoR-10-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/066bbffa-28a4-4579-87fb-6f9202bb5b76)) — 29. 1. 2025, uznesenie, citovaná pasáž
+  > „CMP v § 377 ods. 2 špecifikuje len dva odvolacie dôvody proti uzneseniu o nariadení výkonu rozhodnutia, a to, že 1/ exekučný titul nie je vykonateľný (z formálneho alebo materiálneho hľadiska). Pri materiálnej vykonateľnosti pôjde napr. o neurčitosť výroku, označenia účastníkov, lehoty na plnenie a pod., 2/ okolnosti, ktoré nastali po vzniku exekučného titulu, spôsobili zánik uloženej povinnosti. Dôvodom môže byť zrušenie, alebo zmena rozhodnutia ako exekučného titulu, smrť povinnej osoby znamenajúca zánik práva z exekučného titulu a pod.“
+  >
+  > „Samotná dohoda nie je spôsobilá nahradiť alebo zmeniť exekučný titul (autoritatívne rozhodnutia súdu) v tejto veci.“
+  >
+  > „Žiada sa pripomenúť, že odvolacie dôvody sa môžu týkať len takých skutočností, ktoré by znamenali nemožnosť realizovať výkon rozhodnutia.“

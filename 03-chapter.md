@@ -966,6 +966,17 @@ Odsek 1 upravuje predbežné, jednostranné (bez účasti ostatných účastník
 
 Odsek 2 upravuje zamietnutie návrhu v prípade, že napriek predbežnému preskúmaniu (prípadne aj po doplnení dôkazov) sa nepreukážu podmienky na vydanie vyzývacieho uznesenia — ide teda o rozhodnutie vo veci, ktorým sa konanie končí bez toho, aby dospelo do štádia verejnej výzvy. Odsek 3 zjednodušuje procesný postup pri odmietnutí alebo zamietnutí — rozhoduje sa bez vyjadrenia ostatných účastníkov a bez pojednávania, a rozhodnutie sa doručuje iba navrhovateľovi, čo je logické, keďže v tomto štádiu ostatní účastníci (mimo prípadu podľa § 359c ods. 2 písm. b) až d), ktorí síce formálne majú postavenie účastníka, ale konanie o odmietnutí/zamietnutí sa priamo ich vyjadrovacieho práva netýka) ešte neboli o konaní upovedomení a rozhodnutie sa ich procesne bezprostredne nedotýka.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Cdo/85/2025](https://obcan.justice.sk/content/public/item/fb13e19e-dd1f-49ad-bb00-8221950c8263) — 26. 5. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-7Cdo-85-2025.md)
+  > „Najvyšší súd, i keď uvedomujúc si, že ide o mimosporové konanie podľa ustanovení CMP, s uplatňovaním vyšetrovacieho princípu, práve vzhľadom na špecifickosť tohto konania zdôrazňuje, že je to v prvom rade povinnosť navrhovateľky hodnoverne osvedčiť ňou tvrdené nadobudnutie vlastníckeho práva k nehnuteľnosti vydržaním. Hoci súd v zmysle § 359e CMP môže sám vykonať potrebné šetrenia na overenie správnosti tvrdení navrhovateliek alebo môže vyzvať navrhovateľku, aby označila ďalšie dôkazy na preukázanie skutočností, z ktorých vyplýva, že splnila predpoklady pre nadobudnutie vlastníckeho práva k nehnuteľnosti vydržaním, aktivita súdu nemá nahrádzať procesnú aktivitu a procesnú zodpovednosť navrhovateliek. Z formulácie zákonného ustanovenia je jasné, že ide o možnosť a nie o povinnosť súdu, pričom je na úvahe súdu, aký postup zvolí.“
+- *NS SR* [4Cdo/32/2025](https://obcan.justice.sk/content/public/item/75507e16-4ec5-4ca1-a6d5-9f940ae44ec3) — 31. 3. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Cdo-32-2025.md)
+  > „Najvyšší súd dopĺňa, že hoci dovolateľom v konaní o potvrdení vydržania postačuje v prvej fáze konania podľa § 359e CMP osvedčiť splnenie zákonných predpokladov vydržania, ani štandard osvedčenia nevylučuje, aby súd návrh zamietol, ak z tvrdení a predložených listín už v tejto fáze vyplýva absencia niektorého zo základných predpokladov vydržania.“
+- *NS SR* [9Cdo/239/2022](https://obcan.justice.sk/content/public/item/f1d38ca7-e5e5-42ae-a0ac-7879d040837f) — 25. 1. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9Cdo-239-2022.md)
+  > „V konaní o potvrdení vydržania podľa § 359a CMP sa predpokladá jednoznačné a hodnoverné osvedčenie nadobudnutia vlastníckeho práva k nehnuteľnostiam vydržaním. Preto ak súdy nižších inštancií dospeli k záveru, že táto podmienka splnená nebola, pričom tento záver má dostatočný podklad v relevantných skutkových zisteniach a dostatočnú oporu v právnom posúdení, nemali inú možnosť, ako návrh navrhovateľky zamietnuť.“
+  >
+  > „To, že navrhovateľka bola v predmetnom konaní v zmysle § 359a CMP neúspešná, nijako nelimituje jej možnosť domáhať sa ochrany svojho vlastníckeho práva v sporovom konaní o určenie vlastníctva.“
+
 ### § 359f — Vyzývacie uznesenie
 
 **Doslovné znenie:**
@@ -1130,6 +1141,13 @@ Ustanovenie rozširuje dôvody nariadenia neodkladného opatrenia nad rámec ind
 > O návrhu na nariadenie neodkladného opatrenia, ktorý bol podaný v priebehu odvolacieho konania, je príslušný rozhodnúť odvolací súd. Odvolací súd môže neodkladné opatrenie nariadiť aj bez návrhu v konaniach, ktoré možno začať aj bez návrhu.
 
 Ustanovenie rieši otázku funkčnej príslušnosti na rozhodovanie o neodkladnom opatrení počas prebiehajúceho odvolacieho konania — namiesto toho, aby sa vec musela vracať súdu prvej inštancie (čo by zbytočne predlžovalo konanie a mohlo zmariť samotný účel neodkladného opatrenia, ktorým je rýchla reakcia na naliehavú potrebu), zákon prenáša túto právomoc priamo na odvolací súd, ktorý vo veci práve koná. Druhá veta rozširuje aj na odvolací súd možnosť nariadiť neodkladné opatrenie bez návrhu, analogicky k § 360 ods. 1, ak ide o konanie, ktoré možno začať aj bez návrhu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/18/2021](https://www.nsud.sk/data/att/fab/504695.e5bb22.pdf) — 25. 2. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-18-2021.md)
+  > „S poukazom na § 2 ods. 1 CMP predstavuje § 362 CMP výnimku z tejto všeobecnej konštrukcie kreovanej v sporovom konaní. Ako správne uvádza odvolací súd, ide o výnimočný inštitút, keď je potreba rýchlej a okamžitej ochrany, naviac v záujme maloletého a nie rodiča. Využitie predmetného ustanovenia odvolacím súdom by z hľadiska aplikácie malo prichádzať do úvahy len ako ultima ratio, t. j. ako posledné možné riešenie. Vždy však ide o rozhodnutie odvolacieho súdu, pričom je potrebné zdôrazniť výnimočnosť použitia tohto inštitútu, ktorý je ale bezpochyby jednoznačne inštitútom zákonným. Na veci nič nemení, že vo veci nie je vydané rozhodnutie súdu prvej inštancie. Je úplným základom procesného práva a logiky konania, že proti rozhodnutiu odvolacieho súdu, nie je možné podať ďalšie odvolanie.“
+- *NS SR* [3CdoR/7/2024](https://obcan.justice.sk/content/public/item/90d089c9-6b9f-42ad-8a9a-c130514da1ce) — 25. 9. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3CdoR-7-2024.md)
+  > „V danom prípade však dovolanie (v časti) smeruje proti výroku, ktorým Krajský súd v Trnave síce rozhodoval o nariadení neodkladného opatrenia v priebehu odvolacieho konania (§ 362 CMP), avšak nie ako súd rozhodujúci o odvolaní proti rozhodnutiu súdu prvej inštancie vo veci nariadenia neodkladného opatrenia. Dovolaním je teda napadnuté rozhodnutie iného než odvolacieho súdu, ktoré preto nie je spôsobilým predmetom dovolania v zmysle § 419 CSP. 10. Chýbajúca funkčná príslušnosť ktoréhokoľvek súdu na prejednanie určitej veci, ktorá inak patrí do právomoci súdu, predstavuje neodstrániteľný nedostatok podmienky konania.“
 
 ### § 363
 

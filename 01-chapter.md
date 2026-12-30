@@ -164,6 +164,16 @@ Ustanovenie umožňuje súdu fakultatívne pribrať do konania Centrum pre medzi
 
 Účasť prokurátora v mimosporovom konaní je prejavom ochrany verejného záujmu deklarovanej už v Čl. 1 základných princípov zákona. Odsek 1 dáva prokurátorovi všeobecné oprávnenie vstúpiť do už začatého konania s jedinou výslovnou výnimkou – konaním o rozvod manželstva, ktoré je považované za výsostne súkromnú záležitosť manželov bez verejnoprávneho prvku; ak je s rozvodovým konaním spojené konanie o úprave pomerov k maloletým deťom, prokurátor môže vstúpiť aspoň do tejto oddeliteľnej časti, kde je záujem na ochrane dieťaťa opodstatnený. Odsek 2 upravuje aktívnu procesnú legitimáciu prokurátora – návrh na začatie konania môže podať len tam, kde to zákon (CMP alebo osobitný predpis) výslovne pripúšťa a súčasne ide o vec, ktorú možno začať aj bez návrhu (teda tam, kde je daný verejný záujem prevažujúci nad dispozičnou zásadou).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3CdoR/2/2024](https://obcan.justice.sk/content/public/item/eecd6e7b-b178-48d5-8a21-34b9dd8f7649) — 10. 7. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3CdoR-2-2024.md)
+  > „Základným ustanovením CMP, ktorý upravuje postavenie prokurátora v mimosporových konaniach je § 13, ktorý umožňuje prokurátorovi v zákonom vymedzených prípadoch vstúpiť do konania (ods. 1) a podať návrh na začatie konania (ods. 2).“
+  >
+  > „Podľa dovolacieho súdu však ide o doslovný i zužujúci výklad daného ustanovenia (§ 13 ods. 2 CSP) v rozpore s čl. 3 ods. 2 CMP a jeho účelom vyjadreným aj v dôvodovej správe. Ako dovolateľ poznamenal vo svojom dovolaní, prokurátor by mohol podať návrh na začatie konania iba v prípade predpokladanom ustanovením § 114 CMP; čo možno považovať za zjavne nenáležitý výklad oprávnení prokurátora.“
+  *Poznámka:* Dovolací súd tu odmietol zužujúci výklad, podľa ktorého by prokurátor mohol podať návrh na začatie konania len v prípade podľa § 114 CMP; označenie „CSP“ v citácii je chybou v texte rozhodnutia.
+- *NS SR* [1CdoGp/1/2023](https://obcan.justice.sk/content/public/item/7d334796-f859-4a3a-b857-62dcca0e96a6) — 13. 12. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1CdoGp-1-2023.md)
+  > „Pričom prokurátor v civilnom procese je subjektom sui generis a jeho postavenie a rozsah oprávnení súvisí s postavením a úlohami a pôsobnosťou prokuratúry ako orgánu ochrany práva. Mimosporový proces je uspôsobený na procesnú realizáciu ochrany verejného záujmu, t. j. ochrany určitých spoločensky uznávaných a chránených hodnôt, kde záujem, respektíve autonómia vôle jej nositeľov ustupuje a je determinovaná záujmom štátu na ich ochrane.“
+
 ### § 13a
 
 **Doslovné znenie:**
@@ -421,6 +431,13 @@ Ustanovenie premieta do procesnej roviny právo dieťaťa byť vypočuté, vypl�
 > (2) Tento zákon ustanovuje, kedy súd rozhoduje vo veci samej uznesením.
 
 Základné pravidlo o forme rozhodnutia vo veci samej v mimosporovom konaní zodpovedá všeobecnej civilnoprocesnej terminológii – meritórne rozhodnutie má formu rozsudku. Odsek 2 pripúšťa výnimku, keď CMP pri konkrétnom type konania výslovne ustanovuje, že sa vo veci samej rozhoduje uznesením (napr. v niektorých rýchlejšie prejednávaných alebo procesne zjednodušených veciach, ako je konanie o dedičstve alebo konanie o umorenie listiny). Rozlíšenie formy rozhodnutia má praktický význam najmä pre spôsob doručovania, vykonateľnosť a prípustnosť opravných prostriedkov.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Cdo/157/2022](https://obcan.justice.sk/content/public/item/8f47b060-7af8-4a07-80ee-3b3232d04505) — 27. 10. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Cdo-157-2022.md)
+  > „Neodkladné opatrenie bolo v prejednávanej veci vydané v priebehu civilného mimosporového konania, v ktorom sa vo veci samej rozhoduje rozsudkom (§ 39 ods. 1 CMP). Pokiaľ súd prvej inštancie zrušil nariadené neodkladné opatrenie a odvolací súd následne toto rozhodnutie zrušil, nie je zrušujúce rozhodnutie odvolacieho súdu rozhodnutím vo veci samej v zmysle § 420 CSP.“
+- *NS SR* [8Cdo/284/2019](https://obcan.justice.sk/content/public/item/0316aeee-35b8-4397-8459-2ad4b232c45c) — 29. 3. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-284-2019.md)
+  > „Ďalší charakteristický znak pre „rozhodnutie vo veci samej" je ten, že sa ním zakladá prekážka veci rozhodnutej (§ 230 CSP), na rozdiel od rozhodnutia nemeritórneho, ktoré takéto účinky nemá. Rozdiel možno nájsť aj, pokiaľ ide o formu prijatého rozhodnutia, vo veci samej v sporovom konaní sa bezvýnimočne rozhoduje rozsudkom, výnimkou sú len niektoré mimosporové konania, kedy sa podľa CMP rozhoduje vo veci samej uznesením (porovnaj § 212 ods. 1 CSP a § 39 ods. 2 CMP). Naopak, ak súd v sporovom konaní nerozhoduje vo veci samej, rozhoduje uznesením (§ 234 ods. 1 CSP).“
 
 ### § 40
 
@@ -705,6 +722,13 @@ Na rozdiel od niektorých typov sporového konania, kde je odvolací súd pri pr
 
 Ustanovenie zavádza kauzálny korektív pre relevanciu procesných vád konania na prvom stupni – odvolací súd na ne prihliada (a teda ich zohľadní pri rozhodovaní o odvolaní) len vtedy, ak tieto vady mali skutočný vplyv na správnosť meritórneho rozhodnutia. Ide o vyjadrenie zásady, že samotná procesná vada bez preukázaného vplyvu na výsledok konania nie je dôvodom na zrušenie alebo zmenu rozhodnutia – vylučuje sa tak formalistický prístup, ktorý by mohol viesť k zbytočnému predlžovaniu konania pre procesne bezvýznamné nedostatky.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1CdoR/13/2024](https://obcan.justice.sk/content/public/item/64b20f1b-1fa6-4855-9df7-13ac65df2eb0) — 26. 3. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1CdoR-13-2024.md)
+  > „Odvolací súd konštatoval, že síce došlo k pochybeniu, keď o tomto návrhu nebolo procesne rozhodnuté, na druhej strane však podrobne zdôvodnil, prečo toto pochybenie nemá za následok nesprávne rozhodnutie vo veci, na ktoré by bol odvolací súd povinný prihliadať“
+  >
+  > „Tento názor rovnako zdieľa aj dovolací súd a nepovažuje túto vadu konania vzhľadom na uvedené dôvody za vadu, ktorá by mala za následok porušenie práva na spravodlivý proces dovolateľa v zmysle § 420 písm. f) CSP. Aj podľa dovolacieho súdu nie každá procesná vada v konaní súdov musí znamenať porušenie práva na spravodlivý proces.“
+
 ### § 68
 
 **Doslovné znenie:**
@@ -878,6 +902,13 @@ Odsek 1 vylučuje dovolanie generálneho prokurátora proti rozhodnutiam Najvyš
 > (2) Generálny prokurátor môže podať dovolanie aj bez podnetu vo veciach, v ktorých môže prokurátor do konania vstúpiť, a to aj vtedy, ak prokurátor do konania nevstúpil.
 
 Odsek 1 stanovuje ako všeobecné pravidlo viazanosť generálneho prokurátora podnetom účastníka alebo inej dotknutej osoby – sám z vlastnej iniciatívy dovolanie spravidla podať nemôže, čo zdôrazňuje, že tento prostriedok slúži na nápravu konkrétnej krivdy, nie na abstraktný dohľad nad zákonnosťou. Zároveň platí, že pri podnete sa uplatní rovnaká neviazanosť rozsahom ako pri dovolacom súde podľa § 77 – teda tam, kde je daný verejný záujem, generálny prokurátor nie je obmedzený rozsahom, v akom bol podnet formulovaný. Odsek 2 pripúšťa výnimku z väzby na podnet vo veciach, kde by inak mohol prokurátor do konania vstúpiť (§ 13) – v týchto veciach môže generálny prokurátor podať dovolanie aj bez podnetu a aj vtedy, ak prokurátor v pôvodnom konaní nevystupoval, čím sa zdôrazňuje kontinuita jeho dozorovej funkcie nad zákonnosťou vo veciach verejného záujmu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2CdoGp/2/2021](https://obcan.justice.sk/content/public/item/8ea09503-f3ed-49b7-add0-173c98cc1c83) — 24. 2. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2CdoGp-2-2021.md)
+  > „Podľa § 13 ods. 1 CMP prokurátor môže vstúpiť do začatého konania okrem konania o rozvod manželstva.“
+  >
+  > „Z ustanovení § 80 a § 13 ods. 1 CMP vyplýva, že v konaní o zapretie otcovstva je dovolanie generálneho prokurátora prípustné, či už na podnet alebo bez podnetu.“
 
 ### § 81
 
@@ -1120,6 +1151,11 @@ Ustanovenie taxatívne vymedzuje štyri typy konaní zaraďovaných pod spoločn
 > Na konania vo veciach určenia rodičovstva je miestne príslušný súd, v ktorého obvode má dieťa bydlisko. Ak takého súdu niet, je príslušný všeobecný súd matky, inak všeobecný súd toho, koho otcovstvo má byť určené alebo zapreté.
 
 Primárnym kritériom miestnej príslušnosti je bydlisko dieťaťa, ktoré je predmetom konania a v ktorého záujme sa má o jeho rodičovskom pôvode rozhodnúť – toto kritérium zabezpečuje blízkosť súdu k dieťaťu, čo môže byť významné najmä pre prípadné zisťovanie jeho pomerov. Subsidiárne (ak súd podľa bydliska dieťaťa nemožno určiť) nastupuje všeobecný súd matky, a ako posledná možnosť všeobecný súd muža, ktorého otcovstvo má byť určené alebo zapreté.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Ndc/16/2020](https://www.nsud.sk/data/att/903/505633.abad3a.pdf) — 27. 1. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Ndc-16-2020.md)
+  > „Na základe uvedeného v danom prípade nemožno miestnu príslušnosť určiť podľa § 106 CMP, nakoľko zo spisu vyplýva, že maloletá žije spolu s matkou v S. a otec nie je účastníkom konania o prípustnosti podania návrhu na zapretie otcovstva dieťaťom (§ 108 ods. 4 CMP). Preto je postup podľa § 38 CSP v nadväznosti na § 40 zákona č. 97/1963 Zb. (maloletá, matka, aj v rodnom liste zapísaný otec sú štátni občania Slovenskej republiky) v predmetnej veci potrebný.“
 
 ### § 107
 

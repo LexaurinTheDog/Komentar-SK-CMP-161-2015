@@ -16,6 +16,13 @@
 
 > „Keďže ustanovenia § 370 až § 391 štvrtej časti Civilného mimosporového poriadku neobsahujú osobitné ustanovenia o dovolaní, aj pre výkon rozhodnutia platí vzájomný vzťah medzi Civilným mimosporovým poriadkom a Civilným sporovým poriadkom upravený v ustanovení § 2 ods. 1 CMP, podľa ktorého na konania podľa tohto zákona sa použijú ustanovenia Civilného sporového poriadku, ak tento zákon neustanovuje inak. Posudzovanie prípustnosti dovolania vo veciach výkonu rozhodnutia maloletých je preto potrebné posudzovať podľa ustanovení Civilného sporového poriadku.“
 
+**K § 390 — Zastavenie výkonu rozhodnutia:**
+
+> „Jedným z dôvodov zastavenia sú aj okolnosti, ktoré nastali po vzniku exekučného titulu a spôsobili zánik uloženej povinnosti (§ 390 písm. d) CMP). Koncepcia inštitútu neodkladného opatrenia i keď vychádza zo všeobecnej premisy, že jeho účinky nie sú zákonom vopred časovo obmedzené, treba súčasne zdôrazniť, že trvanie neodkladného opatrenia je nezlučiteľné nie len s procesným neúspechom navrhovateľa vo veci samej, ale aj s uplynutím času, na ktorý bolo nariadené (§ 330 ods. 1 CSP). Pre každé časovo obmedzené neodkladné opatrenie platí, že uplynutím stanoveného času bez ďalšieho zaniká ex lege, pokiaľ už skôr nedošlo k jeho zrušeniu. V prípade zániku rozhodnutia logicky zaniká aj povinnosť ním uložená.“
+
+*Poznámka:* Rozhodnutie cituje § 390 písm. d) CMP; v aktuálnom znení ide o § 390 ods. 1 písm. d).
+
 ## Citované v komentári
 
 - § 373 — [03-chapter.md](../03-chapter.md)
+- § 390 — Zastavenie výkonu rozhodnutia — [04-chapter.md](../04-chapter.md)

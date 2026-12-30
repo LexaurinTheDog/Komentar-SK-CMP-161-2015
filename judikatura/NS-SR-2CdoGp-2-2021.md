@@ -18,6 +18,13 @@
 >
 > „Včasné podanie dovolania právneho otca treba v zmysle § 78 ods. 1 CMP považovať za iný opravný prostriedok, ktorým sa môže (aj keď nemusí) dosiahnuť náprava. Za takej situácie, pred rozhodnutím dovolacieho súdu o dovolaní právneho otca, potom dovolanie generálneho prokurátora nie je prípustné - ide o predčasne podaný subsidiárny opravný prostriedok.“
 
+**K § 80:**
+
+> „Podľa § 13 ods. 1 CMP prokurátor môže vstúpiť do začatého konania okrem konania o rozvod manželstva.“
+>
+> „Z ustanovení § 80 a § 13 ods. 1 CMP vyplýva, že v konaní o zapretie otcovstva je dovolanie generálneho prokurátora prípustné, či už na podnet alebo bez podnetu.“
+
 ## Citované v komentári
 
 - § 78 — [01-chapter.md](../01-chapter.md)
+- § 80 — [01-chapter.md](../01-chapter.md)

@@ -1081,6 +1081,12 @@ Odsek 1 upravuje inštitút dodatočného dedičského konania, ktoré rieši pr
 
 Odsek 2 rozširuje možnosť iniciovať dodatočné konanie aj z úradnej moci v odôvodnených prípadoch, s demonštratívnym výpočtom subjektov, ktorých podnet môže byť impulzom (súd, notár, štátny orgán, orgán územnej samosprávy) — odráža to verejný záujem na riadnom usporiadaní majetkových vzťahov aj bez aktívnej iniciatívy dedičov. Odsek 3 stanovuje procesný následok pre prípad, že sa tvrdenie o príslušnosti majetku poručiteľovi nepotvrdí — dodatočné konanie sa v takom prípade jednoducho zastaví, keďže chýba jeho predmet.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/166/2023](https://obcan.justice.sk/content/public/item/c5127889-b0e5-4fdf-b3cf-a1e27d76098e) — 28. 11. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-166-2023.md)
+  > „Pokiaľ už došlo k dedičskému konaniu po žalovanej, žalobcovia môžu minimálne podať v zmysle ust. § 211 ods. 2 zákona č. 161/2015 Z. z. Civilný mimosporový poriadok (ďalej len „CMP“) podnet na dodatočné dedičské konanie o novoobjavenom majetku žalovanej (jej spoluvlastníckeho podielu na nehnuteľnostiach, ktoré boli predmetom sporu). Súčasne možno tiež konštatovať, že žalobcovia 2/ až 4/ ako do úvahy prichádzajúci dedičia po žalovanej môžu podať návrh na dodatočné dedičské konanie o novoobjavenom majetku žalovanej podľa ust. § 211 ods. 1 CMP“
+  *Poznámka:* Prvá citovaná pasáž je záver odvolacieho súdu, ktorý dovolací súd výslovne aproboval.
+
 ### § 212
 
 **Doslovné znenie:**

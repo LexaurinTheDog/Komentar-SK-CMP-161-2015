@@ -206,6 +206,12 @@ Odsek 2 zakotvuje princíp kontinuity konania o výkon rozhodnutia — súd v ň
 
 Odsek 3 zavádza osobitnú kontrolnú a evidenčnú povinnosť pri konaniach o návrate maloletého do cudziny pri neoprávnenom premiestnení alebo zadržaní (teda pri konaniach podľa Haagskeho dohovoru a nadväzujúcich predpisov, ktoré sa vyznačujú prísnymi lehotami) — ak súd o zastavení takéhoto konania nerozhodne do šiestich týždňov od jeho začatia, je povinný bezodkladne do spisu zaznamenať dôvody omeškania. Táto povinnosť transparentnosti má motivovať súdy k rýchlemu konaniu v týchto mimoriadne časovo citlivých veciach a súčasne umožniť následnú kontrolu príčin prieťahov.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7CdoR/17/2024](https://obcan.justice.sk/content/public/item/6b3fc066-0498-425d-9707-6759c01fc8dd) — 19. 3. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-7CdoR-17-2024.md)
+  > „Jedným z dôvodov zastavenia sú aj okolnosti, ktoré nastali po vzniku exekučného titulu a spôsobili zánik uloženej povinnosti (§ 390 písm. d) CMP). Koncepcia inštitútu neodkladného opatrenia i keď vychádza zo všeobecnej premisy, že jeho účinky nie sú zákonom vopred časovo obmedzené, treba súčasne zdôrazniť, že trvanie neodkladného opatrenia je nezlučiteľné nie len s procesným neúspechom navrhovateľa vo veci samej, ale aj s uplynutím času, na ktorý bolo nariadené (§ 330 ods. 1 CSP). Pre každé časovo obmedzené neodkladné opatrenie platí, že uplynutím stanoveného času bez ďalšieho zaniká ex lege, pokiaľ už skôr nedošlo k jeho zrušeniu. V prípade zániku rozhodnutia logicky zaniká aj povinnosť ním uložená.“
+  *Poznámka:* Rozhodnutie cituje § 390 písm. d) CMP; v aktuálnom znení ide o § 390 ods. 1 písm. d).
+
 ### § 391 — Trovy konania
 
 **Doslovné znenie:**
