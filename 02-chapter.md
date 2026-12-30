@@ -289,6 +289,15 @@ Okruh účastníkov je vymedzený jednoducho a zodpovedá dvojstrannej povahe n�
 
 Ustanovenie reflektuje skutočnosť, že rozhodnutie o výživnom nemá povahu definitívne uzavretej veci (rei iudicatae v absolútnom zmysle), ale je viazané na aktuálny stav pomerov účastníkov v čase rozhodovania. Pri zmene pomerov (napríklad zmene majetkových či zdravotných pomerov niektorej zo strán) je preto možné pôvodné rozhodnutie na návrh zmeniť alebo aj úplne zrušiť. Ide o typický prejav zásady rebus sic stantibus uplatňovanej v prípade rozhodnutí o opakujúcom sa plnení, ktorých trvanie v nezmenenej podobe by bez tejto možnosti mohlo viesť k nespravodlivým výsledkom pri podstatnej zmene okolností.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9CdoR/2/2024](https://obcan.justice.sk/content/public/item/2ffaba04-1115-4d97-854d-3b6aa97057b5) — 27. 5. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9CdoR-2-2024.md)
+  > „Právna úprava tejto otázky vychádza z koncepcie zmeniteľnosti právoplatných rozhodnutí v prípade zmeny pomerov, a to v dôsledku uplatnenia klauzuly rebus sic stantibus. Nové rozhodnutie bude reflektovať zmenené pomery, bez potreby riešiť uvedené prostredníctvom systému opravných prostriedkov. Pri rozhodovaní súdu o zmene právoplatného rozsudku nejde o nové rozhodnutie, ale len o porovnanie stavu v čase pôvodného rozhodovania s neskoršími okolnosťami za účelom posúdenia toho, či sa zmenili okolnosti, ktoré sú rozhodujúce pre určenie výživného.“
+  >
+  > „Pri zmene takéhoto rozsudku už súd nemôže preskúmavať správnosť pôvodného rozsudku, môže sa zaoberať len otázkou, či došlo k zmene rozhodujúcich pomerov.“
+  >
+  > „Ak súd vyhovie návrhu na zmenu rozsudku podľa § 157 CMP, musí vo výroku rozsudku vyjadriť, že ide o zmenu pôvodného rozsudku. Zmena pomerov môže zahŕňať tak zmenu pomerov na strane oprávneného (jeho odôvodnené potreby), ako aj zmenu pomerov na strane povinného (jeho schopnosti, možnosti a majetkové pomery). Civilný mimosporový poriadok však pod pojmom "zmena pomerov" rozumie len zmenu podstatnú a závažnú, nie zmeny krátkodobého charakteru.“
+
 ## DRUHÁ HLAVA — KONANIE O DEDIČSTVE
 
 ## Miestna príslušnosť súdu
@@ -356,6 +365,17 @@ Odsek 2 umožňuje spojiť dve samostatné schvaľovacie rozhodnutia (schváleni
 Ustanovenie zakotvuje charakteristický inštitút slovenského dedičského konania — inštitút notára ako súdneho komisára. Namiesto toho, aby vo väčšine dedičských vecí konal a rozhodoval priamo sudca, zákon zveruje túto agendu poverenému notárovi, ktorý koná v mene a v zastúpení súdu. Tento model výrazne odľahčuje súdny systém a využíva notársku odbornosť pri overovaní právnych úkonov a zisťovaní skutkového stavu.
 
 Odsek 2 taxatívne vymedzuje výnimky, ktoré si zákon ponecháva výlučne pre súd (sudcu) a ktoré nemožno preniesť na notára — ide o úkony s osobitnou závažnosťou alebo formálnym významom: samotné rozhodnutie o začatí konania, žiadosti o právnu pomoc v cudzine (kde je vyžadovaná procesná forma súdneho orgánu), rozhodnutie o vylúčení notára pre zaujatosť (logicky nemôže o svojom vylúčení rozhodovať sám notár) a rozhodnutie o zrušení už vydaného rozhodnutia o dedičstve pri dodatočnom zistení, že poručiteľ v skutočnosti žije. Tieto výnimky chránia integritu konania v jeho najcitlivejších bodoch.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/100/2025](https://obcan.justice.sk/content/public/item/6e9044bd-f112-4346-a1cd-f3d2cfeccd4b) — 22. 10. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-100-2025.md)
+  > „Napriek tomu, že dedičstvo prechádza na dedičov podľa samého práva okamihom smrti poručiteľa, platná právna úprava zachováva princíp úradnej ingerencie pri nadobudnutí dedičstva. Prejednanie dedičských vecí patrí do právomoci súdov s tým, že súd v konaní o dedičstve poverí notára, aby vo veci konal a rozhodoval (§161 CMP).“
+- *NS SR* [1CdoGp/1/2024](https://obcan.justice.sk/content/public/item/94ed4a5f-a21b-4228-99e6-ac3563bed13a) — 28. 5. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1CdoGp-1-2024.md)
+  > „V danej veci bolo teda zistené, že rozhodnutie o prejednaní dedičstva vydal notár, ktorý nebol súdom poverený zmysle § 161 ods. 1 CMP ako súdny komisár na vykonanie potrebných úkonov vo veci prejednania dedičstva“
+  >
+  > „V danom prípade aj podľa dovolacieho súdu došlo k tomu, že bolo porušené ust. § 83 písm. e) CMP, keď analogicky vo veci rozhodoval nesprávne obsadený súd.“
+  >
+  > „Keďže v predmetnej veci došlo k vydaniu rozhodnutia, ktoré vydal notár ako súdny komisár, bez poverenia zo strany súdu, dovolací súd sa stotožnil s názorom generálného prokurátora, že v danom prípade rozhodnutie vydal notár, ktorý nebol vo veci poverený, ide o takú fundamentálnu chybu, ktorá aj v budúcnosti môže spochybňovať rozhodnutie o dedičstve či už jedným z dedičov, veriteľmi poručiteľa alebo dotknutými tretími osobami, čo môže vyvolať stav neželanej právnej neistoty.“
 
 ### § 162
 
@@ -934,6 +954,16 @@ Ustanovenie upravuje alternatívny (mimosúdny, zmluvný) spôsob vyriešenia pr
 Ustanovenie predstavuje kľúčové meritórne rozhodnutie celého dedičského konania — uznesenie o dedičstve, ktorým sa konečne autoritatívne rieši otázka nadobudnutia majetku poručiteľa. Zákon taxatívne vymenúva šesť možných variantov výroku, ktoré pokrývajú všetky typové situácie: nadobudnutie jediným dedičom (písm. a), odúmrť v prospech štátu (písm. b), schválenie dohody dedičov o vyporiadaní (písm. c, kde sa výslovne pripomína osobitné postavenie veriteľa ako účastníka dohody, ak sa vyporiadava jeho pohľadávka — nadväzujúc na § 168 písm. a), schválenie dohody o prenechaní predlženého dedičstva veriteľom (písm. d, nadväzujúc na § 202), a napokon prípady, keď dohoda medzi dedičmi buď vôbec nevznikla, alebo vznikla, ale súd ju neschválil (písm. e a f) — v oboch prípadoch súd sám potvrdí nadobudnutie podľa zákonných dedičských podielov alebo priamo vykoná vyporiadanie medzi dedičmi.
 
 Odsek 2 umožňuje procesnú hospodárnosť spojením viacerých súvisiacich rozhodnutí do jedného uznesenia — konkrétne rozhodnutia o vyporiadaní bezpodielového spoluvlastníctva manželov (§ 195) a o hodnote majetku a dlhov (§ 200) môžu byť súčasťou toho istého uznesenia, ktorým sa dedičské konanie definitívne uzatvára.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/100/2025](https://obcan.justice.sk/content/public/item/6e9044bd-f112-4346-a1cd-f3d2cfeccd4b) — 22. 10. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-100-2025.md)
+  > „Spôsoby rozhodnutia o dedičstve sú taxatívne vymedzené v zákone (§ 203 ods. 1 CMP). Jedným zo spôsobov je schválenie dohody o vyporiadaní dedičstva (§203 ods. 1 písm. c) CMP). Predpokladom uzavretia dedičskej dohody je existencia aspoň dvoch dedičov. K uzavretiu dohody sa vyžaduje konsenzus, teda súhlas (zhodná vôľa) všetkých dedičov, prípadne ich zástupcov. Formálnym potvrdením súhlasu s dohodou o vyporiadaní dedičstva je podpis účastníkov na listine, ktorá obsahuje jej znenie. Dohoda sa musí týkať všetkého známeho majetku patriaceho do dedičstva. Dedičská dohoda ponúka dedičom široké dispozičné oprávnenia. Ani dohoda, podľa ktorej by jeden z dedičov nenadobudol z dedičstva nič, nie je v rozpore s dobrými mravmi. Dedičskú dohodu možno až do právoplatného skončenia dedičského konania meniť, odvolať alebo nahradiť novou dohodou (8Cdo 151/2018).“
+- *NSS SR* [33D/25/2022](https://obcan.justice.sk/content/public/item/1ca0b74c-9804-4562-8f55-3d8a79e2b39b) — 2. 2. 2023, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-33D-25-2022.md)
+  > „V tomto období už neexistovali žiadne objektívne dôvody, pre ktoré by nemohla a nemala disciplinárne obvinená postupovať podľa § 203 ods. 1 písm. e) CMP a mala potvrdiť nadobudnutie dedičstva podľa zákonných podielov. Vzhľadom na dovtedajší priebeh dedičského konania a správanie dedičov mala disciplinárne obvinená ako súdna komisárka realizovať svoje oprávnenia podľa CMP a nevyčkávať na dohodu dedičov.“
+  >
+  > „Vychádzajúc z verejnej funkcie súdneho komisára, tento je oprávnený a súčasne povinný aj v takýchto prípadoch realizovať procesné úkony podľa CMP, ktoré zabezpečia nielen účinnú ochranu súkromných práv dotknutých účastníkom dedičského konania, ale aj verejného záujmu.“
+  *Poznámka:* Rozhodnutie disciplinárneho senátu NSS SR vo veci notára ako súdneho komisára, ktorý dlhodobo vyčkával na dohodu dedičov.
 
 ### § 204
 

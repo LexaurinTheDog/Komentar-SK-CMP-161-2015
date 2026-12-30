@@ -24,7 +24,16 @@
 >
 > „Keďže v predmetnej veci došlo k vydaniu rozhodnutia, ktoré vydal notár ako súdny komisár, bez poverenia zo strany súdu, dovolací súd sa stotožnil s názorom generálného prokurátora, že v danom prípade rozhodnutie vydal notár, ktorý nebol vo veci poverený, ide o takú fundamentálnu chybu, ktorá aj v budúcnosti môže spochybňovať rozhodnutie o dedičstve či už jedným z dedičov, veriteľmi poručiteľa alebo dotknutými tretími osobami, čo môže vyvolať stav neželanej právnej neistoty.“
 
+**K § 161:**
+
+> „V danej veci bolo teda zistené, že rozhodnutie o prejednaní dedičstva vydal notár, ktorý nebol súdom poverený zmysle § 161 ods. 1 CMP ako súdny komisár na vykonanie potrebných úkonov vo veci prejednania dedičstva“
+>
+> „V danom prípade aj podľa dovolacieho súdu došlo k tomu, že bolo porušené ust. § 83 písm. e) CMP, keď analogicky vo veci rozhodoval nesprávne obsadený súd.“
+>
+> „Keďže v predmetnej veci došlo k vydaniu rozhodnutia, ktoré vydal notár ako súdny komisár, bez poverenia zo strany súdu, dovolací súd sa stotožnil s názorom generálného prokurátora, že v danom prípade rozhodnutie vydal notár, ktorý nebol vo veci poverený, ide o takú fundamentálnu chybu, ktorá aj v budúcnosti môže spochybňovať rozhodnutie o dedičstve či už jedným z dedičov, veriteľmi poručiteľa alebo dotknutými tretími osobami, čo môže vyvolať stav neželanej právnej neistoty.“
+
 ## Citované v komentári
 
 - § 78 — [01-chapter.md](../01-chapter.md)
 - § 83 — [01-chapter.md](../01-chapter.md)
+- § 161 — [02-chapter.md](../02-chapter.md)

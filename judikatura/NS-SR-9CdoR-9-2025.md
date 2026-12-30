@@ -18,6 +18,11 @@
 >
 > „Procesný postup odvolacieho súdu preto nemožno v danom prípade považovať za formalistický, naopak, odvolací súd postupoval v súlade so základnými zásadami mimosporového konania, najmä vyšetrovacím princípom a princípom oficiality v záujme zistenia skutočného stavu veci.“
 
+**K § 366 — Neodkladné opatrenie vo veciach výživného:**
+
+> „Dovolací súd na tomto mieste pripomína, že neodkladným opatrením v zmysle § 366 CMP môže súd nariadiť platiť výživné v nevyhnutnej miere. Takto určené výživné má slúžiť len na uspokojovanie základných životných potrieb oprávneného, pričom nie je rozhodujúce, že povinný je schopný platiť výživné aj vo väčšom rozsahu.“
+
 ## Citované v komentári
 
 - § 65 — [01-chapter.md](../01-chapter.md)
+- § 366 — Neodkladné opatrenie vo veciach výživného — [03-chapter.md](../03-chapter.md)

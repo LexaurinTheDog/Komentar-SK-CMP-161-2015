@@ -254,6 +254,13 @@ Notár môže v rámci svojej organizačnej právomoci poveriť výkonom jednotl
 
 Odsek 1 stanovuje ako základné pravidlo dispozičný princíp – konanie sa začína na návrh oprávnenej osoby. Odsek 2 z tohto pravidla pripúšťa výnimku v podobe konania ex offo (bez návrhu), ktorá sa uplatní vždy, keď to CMP pri konkrétnom type konania výslovne pripúšťa (typicky vo veciach starostlivosti súdu o maloletých alebo pri niektorých detenčných a opatrovníckych konaniach), pričom o samotnom začatí takého konania musí súd formálne rozhodnúť uznesením – nejde teda o automatický ani neformálny úkon. Odsek 3 zavádza osobitný dôvod zastavenia konania špecifický pre konania začaté bez návrhu: ak v priebehu konania odpadnú dôvody, pre ktoré bolo z úradnej moci začaté (napr. pominie ohrozenie záujmu maloletého), súd konanie zastaví, keďže ďalšie pokračovanie by postrádalo vecné odôvodnenie.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/72/2020](https://obcan.justice.sk/content/public/item/781540eb-99e8-44af-a579-dca91fd88df7) — 23. 9. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Cdo-72-2020.md)
+  > „Súd je v zásade viazaný návrhom, čo znamená, že ho nemôže prekročiť a prisúdiť viac, než čoho sa navrhovateľ domáha.“
+  >
+  > „Súd teda môže prekročiť návrhy účastníkov a prisúdiť viac, než čoho sa domáhajú aj v prípade, ak sa konanie mohlo začať bez návrhu (pozri § 23 ods. 2 C. m. p.). Ide o prejav princípu oficiality a princípu materiálnej pravdy, ktoré sa uplatňujú v mimosporových konaniach.“
+
 ### § 24
 
 **Doslovné znenie:**
@@ -632,6 +639,13 @@ Odsek 1 rozširuje okruh prípustných odvolacích dôvodov oproti štandardném
 
 Ustanovenie zásadne prelamuje systém neúplnej apelácie (obmedzenie nových skutočností a dôkazov v odvolaní), ktorý platí v civilnom sporovom konaní – v mimosporovej agende je naopak prípustný tzv. systém úplnej apelácie, keď účastníci môžu v odvolacom konaní uvádzať úplne nové skutkové tvrdenia a predkladať nové dôkazné návrhy bez obmedzenia. Táto koncepcia je dôsledná aplikácia zásady materiálnej pravdy a povinnosti zistiť skutočný stav veci aj v odvolacom štádiu konania – nemôže byť obmedzená formálnou koncentráciou konania, ktorá by mohla viesť k rozhodnutiu na neúplnom skutkovom základe.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/187/2020](https://obcan.justice.sk/content/public/item/8dda668b-42ec-4d53-ad8a-204339380426) — 17. 9. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-187-2020.md)
+  > „Na rozdiel od všeobecnej úpravy je v mimosporovom konaní zavedený systém úplnej apelácie, teda ešte aj v odvolacom konaní je možné prednášať nové skutočnosti a predkladať nové dôkazné návrhy, t. j. v zásade sú prípustné tzv. novoty v odvolacom konaní. Vzhľadom na zásadu uvedenú v čl. 6 CMP, a to povinnosť súdu zistiť skutočný stav veci (uplatnenie vyšetrovacieho princípu), v mimosporovom konaní možno odvolanie odôvodniť aj tým, že súd prvej inštancie nesprávne alebo neúplne zistil skutočný stav veci. V odvolacom konaní teda odvolací súd vykonáva ďalšie úkony smerujúce k zisteniu skutočného stavu veci.“
+- *NS SR* [4CdoR/13/2023](https://obcan.justice.sk/content/public/item/ebadac18-d021-4b5a-ad0b-7fafef4abfac) — 24. 10. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4CdoR-13-2023.md)
+  > „Dovolací súd zdôrazňuje, že vo veciach starostlivosti súdu o maloletých možno v odvolacom konaní uvádzať nové skutkové tvrdenia a predkladať nové dôkazné návrhy (§ 63 CMP). Súd je povinný zistiť skutočný stav veci a vykonať aj iné dôkazy, ako navrhli účastníci, ak je to na zistenie skutočného stavu veci potrebné (§ 35 a § 36 CMP).“
+
 ### § 64
 
 **Doslovné znenie:**
@@ -972,6 +986,14 @@ Ustanovenie špecifikuje obsahovú náležitosť výroku rozsudku, ktorým sa ma
 > Na konanie o rozvod manželstva je miestne príslušný súd, v ktorého obvode mali manželia posledné spoločné bydlisko, ak v obvode tohto súdu má bydlisko aspoň jeden z nich. Inak je miestne príslušný všeobecný súd toho manžela, ktorý návrh nepodal. Ak takto príslušnosť súdu nemožno určiť, je príslušný všeobecný súd navrhovateľa.
 
 Ustanovenie zavádza trojstupňové (kaskádové) pravidlo určenia miestnej príslušnosti pre konanie o rozvod manželstva. Primárnym kritériom je posledné spoločné bydlisko manželov, ak v jeho obvode ešte býva aspoň jeden z nich – toto kritérium reflektuje väzbu veci na miesto, kde sa manželský vzťah reálne odohrával. Ak toto kritérium nemožno uplatniť, príslušný je všeobecný súd manžela, ktorý návrh nepodal – ide o ochranu odporcu pred nutnosťou cestovať za súdom v mieste navrhovateľa. Až ako posledná možnosť (ak ani tak príslušnosť nemožno určiť, napríklad pri neznámom pobyte druhého manžela) je príslušný všeobecný súd samotného navrhovateľa.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Ndc/11/2016](https://www.nsud.sk/data/att/b2c/653861.3556ef.pdf) — 27. 10. 2016, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Ndc-11-2016.md)
+  > „Z obsahu spisu vyplýva, že účastníci konania nikdy nemali spoločné bydlisko na území Slovenskej republiky, pričom žiaden z nich tu nemá ani svoj všeobecný súd“
+  >
+  > „najvyšší súd konštatuje, že v danom prípade nemožno určiť miestnu príslušnosť podľa § 92 C.m.p. Nebolo by ju možné určiť ani v prípade, ak by sa posudzovala podľa právnej úpravy účinnej v čase podania návrhu na začatie konania, t. j. podľa § 88 ods. 1 písm. a/ O.s.p. v znení účinnom do 30. júna 2016, nakoľko toto ustanovenie kritéria miestnej príslušnosti konštruovalo v zásade rovnako“
+  *Poznámka:* Najvyšší súd v tejto situácii určil miestne príslušný súd postupom podľa § 38 CSP.
 
 ### § 93
 
@@ -1359,6 +1381,11 @@ Podobne ako pri rozsudkoch o osobnom stave (§ 61 ods. 1), aj v konaní o návra
 > (3) O prijatí vhodných opatrení súd rozhoduje bezodkladne, spravidla bez výsluchu účastníkov.
 
 Odsek 1 priznáva súdu právomoc konať z úradnej moci pri prijímaní opatrení, ktoré majú zabezpečiť podmienky pre prípadný návrat dieťaťa (napr. predbežné opatrenia týkajúce sa miesta pobytu dieťaťa počas konania) – ide o výnimku z inak dispozičného charakteru tohto konania (§ 125), odôvodnenú potrebou okamžitej reakcie na riziko ďalšieho zhoršenia situácie dieťaťa. Odsek 2 dopĺňa možnosť dočasnej úpravy styku navrhovateľa s dieťaťom ešte pred meritórnym rozhodnutím vo veci, čo umožňuje zmierniť dôsledky odlúčenia počas prebiehajúceho konania. Odsek 3 zdôrazňuje naliehavosť tohto rozhodovania – súd rozhoduje bezodkladne a spravidla bez výsluchu účastníkov, čo je ďalším prejavom priority rýchlosti pred štandardným kontradiktórnym prejednaním pri predbežných opatreniach tohto druhu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Cdo/238/2018](https://obcan.justice.sk/content/public/item/00c0b76b-c3cc-4fd7-b627-06caaf7d9212) — 17. 1. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Cdo-238-2018.md)
+  > „Z týchto dôvodov treba uzavrieť, že vylúčenie prípustnosti dovolania proti uzneseniu v konaní o návrat maloletého do cudziny vo veciach neoprávneného premiestnenia alebo zadržania (§ 76 CMP) sa vzťahuje tiež na dovolanie smerujúce proti takému uzneseniu odvolacieho súdu vydanému v čase pred realizáciou faktického návratu maloletého dieťaťa do cudziny, ktorým bolo po právoplatnosti uznesenia nariaďujúceho jeho návrat rozhodnuté o prijatí vhodného opatrenia v zmysle § 130 CMP. Prípustnosť dovolania proti tomuto uzneseniu nemôže založiť ani procesná vada zmätočnosti uvedená v § 420 CSP (viď judikát R 20/2017), ale ani okolnosť, ktorá by inak bola relevantná podľa § 421 ods. 1 CSP.“
 
 ### § 131
 

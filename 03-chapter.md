@@ -1140,6 +1140,11 @@ Ustanovenie rieši otázku funkčnej príslušnosti na rozhodovanie o neodkladno
 
 Ustanovenie zakotvuje princíp zmeny pomerov (rebus sic stantibus) uplatňovaný na neodkladné opatrenia — keďže tieto opatrenia sú svojou povahou dočasné a viazané na existenciu konkrétnych okolností odôvodňujúcich naliehavý zásah, zánik alebo podstatná zmena týchto okolností musí viesť k zrušeniu opatrenia, aby nezostávalo v platnosti bezúčelne alebo dokonca na úkor osoby, voči ktorej bolo nariadené. Súd môže takto konať aj z vlastnej iniciatívy bez návrhu, čo zodpovedá jeho priebežnej zodpovednosti za primeranosť a aktuálnosť vlastných predbežných opatrení, najmä vo veciach týkajúcich sa maloletých, kde záujem dieťaťa vyžaduje priebežné prehodnocovanie situácie.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/206/2018](https://obcan.justice.sk/content/public/item/39b23c8d-0538-496e-b6af-ff39a763a421) — 11. 12. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-206-2018.md)
+  > „Zároveň je v takomto prípade chránená aj ustanovením § 363 CMP, ktoré umožňuje súdu kedykoľvek aj bez návrhu nariadené neodkladné opatrenie zrušiť. Rozhodnutie v tejto veci teda nekonzumovalo vec samu a má len dočasný a provizórny charakter, je závislé na pokračovaní v konaní o novej úprave práv a povinností k maloletému, keďže o definitívnej úprave výchovy dieťaťa môže súd rozhodnúť len na základe zistenia skutočného stavu veci (§ 35 CMP), t.j. po vykonaní dokazovania a pri zachovaní procesných oprávnení účastníkov konania.“
+
 ### § 364
 
 **Doslovné znenie:**
@@ -1184,6 +1189,11 @@ Odsek 5 upravuje osobitný, oneskorený spôsob doručovania uznesenia účastn�
 > Neodkladným opatrením môže súd nariadiť platiť výživné v nevyhnutnej miere.
 
 Ustanovenie umožňuje súdu rýchlo, ešte pred meritórnym rozhodnutím o výživnom, zabezpečiť aspoň minimálne (nevyhnutné) hmotné zaopatrenie oprávnenej osoby, spravidla maloletého dieťaťa. Ide o typický príklad predbežnej úpravy zameranej na preklenutie obdobia, kým prebehne riadne konanie vo veci samej o určenie výživného v jeho konečnej výške — dieťa (alebo iná oprávnená osoba) totiž nemôže čakať na výsledok často zdĺhavého konania, ak sú ohrozené jeho základné životné potreby. Obmedzenie na „nevyhnutnú mieru" zdôrazňuje, že ide iba o dočasné, minimálne zabezpečenie, nie o predbežné stanovenie výživného v plnej, definitívnej výške.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9CdoR/9/2025](https://obcan.justice.sk/content/public/item/1a1f21a9-947d-476f-a3c9-121e4be9db4d) — 17. 12. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9CdoR-9-2025.md)
+  > „Dovolací súd na tomto mieste pripomína, že neodkladným opatrením v zmysle § 366 CMP môže súd nariadiť platiť výživné v nevyhnutnej miere. Takto určené výživné má slúžiť len na uspokojovanie základných životných potrieb oprávneného, pričom nie je rozhodujúce, že povinný je schopný platiť výživné aj vo väčšom rozsahu.“
 
 ### § 367 — Neodkladné opatrenie vo veciach osobnej starostlivosti o maloletého
 
@@ -1338,6 +1348,11 @@ Ustanovenie potvrdzuje štandardnú procesnú formu rozhodnutia aj vo fáze výk
 
 Odsek 1 zakotvuje základné, návrhové začatie konania o výkone rozhodnutia, podmienené predchádzajúcim dobrovoľným nesplnením povinnosti uloženej vykonateľným exekučným titulom zo strany povinného. Odsek 2 dopĺňa túto úpravu možnosťou súdu nariadiť výkon aj bez návrhu, čo zodpovedá tomu, že vo veciach maloletých môže súd (rovnako ako pri iných konaniach podľa tohto zákona týkajúcich sa detí) konať z úradnej povinnosti, ak to vyžaduje záujem dieťaťa. Odsek 3 zakotvuje pre výkon neodkladných opatrení už priamo kogentnú (nie iba fakultatívnu) povinnosť súdu nariadiť konanie o výkone aj bez návrhu — čo odráža skutočnosť, že samotné neodkladné opatrenie bolo spravidla nariadené v naliehavom záujme dieťaťa a jeho výkon preto nemožno ponechať výlučne na iniciatíve oprávneného účastníka.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Cdo/62/2017](https://www.nsud.sk/data/att/c2a/557527.083984.pdf) — 20. 12. 2017, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Cdo-62-2017.md)
+  > „Základným predpokladom pre nariadenie výkonu rozhodnutia vyplývajúceho z citovaného zákonného ustanovenia je, že povinný dobrovoľne nesplní povinnosť, ktorá mu bola uložená vykonateľným exekučným titulom.“
+
 ### § 377
 
 **Doslovné znenie:**
@@ -1354,6 +1369,16 @@ Odsek 1 zakotvuje základné, návrhové začatie konania o výkone rozhodnutia,
 Odsek 1 stanovuje poriadkovú šesťmesačnú lehotu na rozhodnutie o nariadení, respektíve zamietnutí výkonu rozhodnutia, ktorá má zabezpečiť, aby sa výkon rozhodnutí týkajúcich sa maloletých nezdržiaval neprimerane dlho. Odsek 2 pripúšťa odvolanie proti obom typom rozhodnutí (kladnému aj zamietavému), avšak odsek 3 výrazne obmedzuje jeho vecný rozsah — odvolanie možno oprieť len o nevykonateľnosť samotného exekučného titulu alebo o následný zánik uloženej povinnosti v dôsledku okolností, ktoré nastali až po vzniku titulu. Táto reštrikcia vylučuje, aby sa v konaní o výkone rozhodnutia znovu preskúmavala vecná správnosť samotného titulu (napríklad či bolo správne rozhodnuté o zverení dieťaťa) — takéto námietky patria do konania vo veci samej, nie do konania o výkone už právoplatného a vykonateľného rozhodnutia.
 
 Odsek 4 zakotvuje zásadu, že odvolanie nemá odkladný účinok na samotný výkon — súd prvej inštancie môže výkon uskutočniť aj napriek podanému odvolaniu, čo zodpovedá naliehavosti záujmu na skutočnej, faktickej realizácii už právoplatne upravených pomerov k dieťaťu a zabraňuje zneužívaniu odvolania na účelové oddialenie výkonu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3CdoR/10/2024](https://obcan.justice.sk/content/public/item/066bbffa-28a4-4579-87fb-6f9202bb5b76) — 29. 1. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3CdoR-10-2024.md)
+  > „CMP v § 377 ods. 2 špecifikuje len dva odvolacie dôvody proti uzneseniu o nariadení výkonu rozhodnutia, a to, že 1/ exekučný titul nie je vykonateľný (z formálneho alebo materiálneho hľadiska). Pri materiálnej vykonateľnosti pôjde napr. o neurčitosť výroku, označenia účastníkov, lehoty na plnenie a pod., 2/ okolnosti, ktoré nastali po vzniku exekučného titulu, spôsobili zánik uloženej povinnosti. Dôvodom môže byť zrušenie, alebo zmena rozhodnutia ako exekučného titulu, smrť povinnej osoby znamenajúca zánik práva z exekučného titulu a pod.“
+  >
+  > „Samotná dohoda nie je spôsobilá nahradiť alebo zmeniť exekučný titul (autoritatívne rozhodnutia súdu) v tejto veci.“
+  >
+  > „Žiada sa pripomenúť, že odvolacie dôvody sa môžu týkať len takých skutočností, ktoré by znamenali nemožnosť realizovať výkon rozhodnutia.“
+  *Poznámka:* Rozhodnutie uvádza odvolacie dôvody ako § 377 ods. 2 CMP; v aktuálnom znení sú upravené v § 377 ods. 3.
 
 ### § 378 — Postup súdu pred uskutočnením výkonu rozhodnutia
 
