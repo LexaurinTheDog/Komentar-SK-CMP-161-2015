@@ -869,6 +869,10 @@ Ustanovenie rieši situáciu, keď bezpodielové spoluvlastníctvo manželov zan
 
 Ustanovenie zakotvuje jednu zo základných povinností súdu (notára) v dedičskom konaní — vecné zistenie a zdokumentovanie aktív aj pasív poručiteľa formou súpisu. Súpis majetku a dlhov je nevyhnutným podkladom pre všetky nasledujúce fázy konania, najmä pre určenie čistej hodnoty dedičstva (§ 200) a pre samotné rozhodnutie o dedičstve (§ 203).
 
+**Ktoré právo patrí do súpisu.** Najvyšší súd vytkol zaradenie obchodného podielu, ktorý na dedičku nemohol prejsť. Poukázal na jej právo na vyrovnací podiel (bod 18). V bode 11 uznesenia je pri pravidle o súpise uvedený § 196. V znení účinnom 6. marca 2017 aj 31. januára 2019 bolo toto pravidlo v § 197.
+
+*Najvyšší súd SR, uznesenie zo dňa 31. 1. 2019, [2CdoGp/1/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=132584), ECLI:SK:NSSR:2019:5316206001.1.*
+
 ### § 198
 
 **Doslovné znenie:**
@@ -1376,6 +1380,14 @@ Ustanovenie kladie na návrh zvýšené obsahové nároky presahujúce všeobecn
 Odsek 1 kladie na navrhovateľa s právnym záujmom (najširšiu, a teda potenciálne najmenej jednoznačnú kategóriu podľa § 233 ods. 1) osobitnú dôkaznú bremeno — musí v návrhu opísať aj skutočnosti odôvodňujúce samotné oprávnenie podať návrh, čím sa predchádza zneužívaniu tohto konania osobami bez skutočného legitímneho záujmu.
 
 Odseky 2 a 3 zavádzajú procesný nástroj na overenie dôvodnosti návrhu ešte v skorej fáze konania — súd môže od navrhovateľa s právnym záujmom alebo blízkej osoby vyžiadať lekársku správu o zdravotnom stave dotknutej osoby, a ak ju navrhovateľ v stanovenej lehote nepredloží, konanie sa zastaví. Tento mechanizmus slúži ako procesná poistka proti zjavne nepodloženým alebo šikanóznym návrhom, ktoré by inak zaťažovali dotknutú osobu zbytočným konaním zasahujúcim do jej práv bez dostatočného medicínskeho podkladu.
+
+**Účel výzvy na predloženie lekárskej správy.** Súd v bode 14 spojil potrebu preveriť návrh so závažnosťou možného zásahu do práv človeka. Pri nekonkrétnych tvrdeniach využil možnosť vyžiadať správu. Navrhovateľ podľa súdu nepreukázal ani právny záujem a z bývalého manželstva mu postavenie blízkej osoby nevyplývalo. Po nepredložení správy súd konanie zastavil.
+
+*Okresný súd Rožňava, uznesenie zo dňa 1. 4. 2022, [12Ps/1/2022](https://obcan.justice.sk/content/public/item/e7b751da-4f2d-4ad9-aabb-26bac84d1349), ECLI:SK:OSRV:2022:8322200130.3.*
+
+**Voľba súdu a následok nesplnenia výzvy.** Podľa krajského súdu má súd po zvážení údajov o oprávnení podať návrh možnosť vyžiadať lekársku správu. Keď však jej predloženie uložil a navrhovateľ ju v určenej dvadsaťdňovej lehote nepredložil, uplatnil sa následok podľa odseku 3. Odvolací súd potvrdil zastavenie ešte pred dokazovaním vo veci samej.
+
+*Krajský súd v Košiciach, uznesenie zo dňa 28. 2. 2023, [8Co/27/2022](https://obcan.justice.sk/content/public/item/476e6c23-28cf-4884-8314-5fd530b7163b), ECLI:SK:KSKE:2023:8322200130.1.*
 
 ### § 236
 

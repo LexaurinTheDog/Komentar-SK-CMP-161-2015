@@ -22,7 +22,7 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 65 rozhodnutí,
 | NS SR | [2CdoR/1/2025](NS-SR-2CdoR-1-2025.md) | 30. 4. 2025 | rozsudok | § 38 | [NS-SR-2CdoR-1-2025.md](NS-SR-2CdoR-1-2025.md) |
 | NS SR | [2Ndc/16/2020](NS-SR-2Ndc-16-2020.md) | 27. 1. 2021 | uznesenie | § 106 | [NS-SR-2Ndc-16-2020.md](NS-SR-2Ndc-16-2020.md) |
 | NS SR | [3Cdo/238/2018](NS-SR-3Cdo-238-2018.md) | 17. 1. 2019 | uznesenie | § 130 | [NS-SR-3Cdo-238-2018.md](NS-SR-3Cdo-238-2018.md) |
-| NS SR | [3Cdo/88/2017](NS-SR-3Cdo-88-2017.md) | 19. 3. 2018 | rozsudok | § 77 | [NS-SR-3Cdo-88-2017.md](NS-SR-3Cdo-88-2017.md) |
+| NS SR | [3Cdo/88/2017](NS-SR-3Cdo-88-2017.md) | 19. 3. 2018 | uznesenie | § 77 | [NS-SR-3Cdo-88-2017.md](NS-SR-3Cdo-88-2017.md) |
 | NS SR | [3Cdo/925/2015](NS-SR-3Cdo-925-2015.md) | 18. 10. 2016 | uznesenie | § 395 | [NS-SR-3Cdo-925-2015.md](NS-SR-3Cdo-925-2015.md) |
 | NS SR | [3CdoR/10/2024](NS-SR-3CdoR-10-2024.md) | 29. 1. 2025 | uznesenie | § 377 | [NS-SR-3CdoR-10-2024.md](NS-SR-3CdoR-10-2024.md) |
 | NS SR | [3CdoR/2/2024](NS-SR-3CdoR-2-2024.md) | 10. 7. 2024 | uznesenie | § 13 | [NS-SR-3CdoR-2-2024.md](NS-SR-3CdoR-2-2024.md) |
@@ -31,7 +31,7 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 65 rozhodnutí,
 | NS SR | [4Asan/4/2020](NS-SR-4Asan-4-2020.md) | 1. 3. 2021 | uznesenie | § 36 | [NS-SR-4Asan-4-2020.md](NS-SR-4Asan-4-2020.md) |
 | NS SR | [4Cdo/137/2022](NS-SR-4Cdo-137-2022.md) | 25. 7. 2023 | uznesenie | § 38 | [NS-SR-4Cdo-137-2022.md](NS-SR-4Cdo-137-2022.md) |
 | NS SR | [4Cdo/157/2022](NS-SR-4Cdo-157-2022.md) | 27. 10. 2022 | uznesenie | § 66; § 39 | [NS-SR-4Cdo-157-2022.md](NS-SR-4Cdo-157-2022.md) |
-| NS SR | [4Cdo/210/2017](NS-SR-4Cdo-210-2017.md) | 23. 5. 2018 | rozsudok | § 62 | [NS-SR-4Cdo-210-2017.md](NS-SR-4Cdo-210-2017.md) |
+| NS SR | [4Cdo/210/2017](NS-SR-4Cdo-210-2017.md) | 23. 5. 2018 | uznesenie | § 62 | [NS-SR-4Cdo-210-2017.md](NS-SR-4Cdo-210-2017.md) |
 | NS SR | [4Cdo/32/2025](NS-SR-4Cdo-32-2025.md) | 31. 3. 2026 | uznesenie | § 359e | [NS-SR-4Cdo-32-2025.md](NS-SR-4Cdo-32-2025.md) |
 | NS SR | [4CdoR/13/2023](NS-SR-4CdoR-13-2023.md) | 24. 10. 2023 | uznesenie | § 63 | [NS-SR-4CdoR-13-2023.md](NS-SR-4CdoR-13-2023.md) |
 | NS SR | [4CdoR/6/2025](NS-SR-4CdoR-6-2025.md) | 25. 6. 2025 | uznesenie | § 76 | [NS-SR-4CdoR-6-2025.md](NS-SR-4CdoR-6-2025.md) |
@@ -49,7 +49,7 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 65 rozhodnutí,
 | NS SR | [5Ndc/58/2023](NS-SR-5Ndc-58-2023.md) | 14. 12. 2023 | uznesenie | § 6 | [NS-SR-5Ndc-58-2023.md](NS-SR-5Ndc-58-2023.md) |
 | NS SR | [6Cdo/2/2017](NS-SR-6Cdo-2-2017.md) | 29. 11. 2017 | uznesenie | § 373 | [NS-SR-6Cdo-2-2017.md](NS-SR-6Cdo-2-2017.md) |
 | NS SR | [6Cdo/62/2017](NS-SR-6Cdo-62-2017.md) | 20. 12. 2017 | uznesenie | § 376 | [NS-SR-6Cdo-62-2017.md](NS-SR-6Cdo-62-2017.md) |
-| NS SR | [6CdoR/1/2024](NS-SR-6CdoR-1-2024.md) | 28. 11. 2024 | rozsudok | § 53 | [NS-SR-6CdoR-1-2024.md](NS-SR-6CdoR-1-2024.md) |
+| NS SR | [6CdoR/1/2024](NS-SR-6CdoR-1-2024.md) | 28. 11. 2024 | rozsudok · **zrušené** (IV. ÚS 224/2025) | § 53 | [NS-SR-6CdoR-1-2024.md](NS-SR-6CdoR-1-2024.md) |
 | NS SR | [6CdoR/11/2023](NS-SR-6CdoR-11-2023.md) | 26. 9. 2023 | uznesenie | § 117 | [NS-SR-6CdoR-11-2023.md](NS-SR-6CdoR-11-2023.md) |
 | NS SR | [6CdoR/3/2024](NS-SR-6CdoR-3-2024.md) | 25. 4. 2024 | uznesenie | § 100 | [NS-SR-6CdoR-3-2024.md](NS-SR-6CdoR-3-2024.md) |
 | NS SR | [6Ndc/65/2023](NS-SR-6Ndc-65-2023.md) | 25. 1. 2024 | uznesenie | § 112 | [NS-SR-6Ndc-65-2023.md](NS-SR-6Ndc-65-2023.md) |
