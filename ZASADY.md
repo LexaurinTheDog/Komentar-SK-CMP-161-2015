@@ -187,7 +187,7 @@ Vyťažených bolo 76 judikatúrnych téz z 65 miestnych rozhodnutí.
 
 - *NS SR* [5CdoR/17/2023](judikatura/NS-SR-5CdoR-17-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/f5c733bc-cd5a-4986-aa3c-8e27f0dc729b)) — 25. 1. 2024, rozsudok, citovaná pasáž
   > „Ak dovolateľka v tejto súvislosti poukázala na § 77 CMP, v zmysle ktorého dovolací súd nie je viazaný rozsahom dovolania vo veciach, v ktorých možno začať konanie aj bez návrhu, žiada sa uviesť, že konaním, ktoré možno začať aj bez návrhu je aj (vychádzajúc z § 121 CMP) konanie o priznaní, obmedzení alebo o pozbavení rodičovských práv a povinností alebo o pozastavení ich výkonu. Z právnej úpravy Civilného sporového poriadku možno ale vyvodiť, že rozsahom dovolania (§ 439 CSP) treba rozumieť napadnuté výroky rozhodnutia odvolacieho súdu, dôvodmi dovolania sú námietky uvedené dovolateľom podľa ustanovení § 431 CSP a § 432 CSP. Rozsahom dovolania teda nemožno rozumieť revíziu skutkových zistení (skutočného stavu veci) urobených (zisteného) v právoplatne skončenom konaní súdov nižších inštancií.“
-- *NS SR* [3Cdo/88/2017](judikatura/NS-SR-3Cdo-88-2017.md) ([plný text](https://obcan.justice.sk/content/public/item/6192ab7d-d3e1-47cc-b6be-bc9e6a876dd3)) — 19. 3. 2018, rozsudok, citovaná pasáž
+- *NS SR* [3Cdo/88/2017](judikatura/NS-SR-3Cdo-88-2017.md) ([plný text](https://obcan.justice.sk/content/public/item/6192ab7d-d3e1-47cc-b6be-bc9e6a876dd3)) — 19. 3. 2018, uznesenie, citovaná pasáž
   > „Dovolací súd je dovolacími dôvodmi viazaný (§ 440 CSP). Dovolacím dôvodom je nesprávnosť vytýkaná v dovolaní (porovnaj § 428 CSP). Dovolací súd nie je viazaný rozsahom dovolania vo veciach, v ktorých možno začať konanie aj bez návrhu (§ 77 CMP). Rozsahom dovolania (kvantitatívnou stránkou dovolania) sa rozumie dovolateľom vykonané určenie toho, či napáda všetky výroky rozhodnutia odvolacieho súdu, alebo len niektorý (niektoré) z nich.“
 
 ### [§ 396b — Prechodné ustanovenie k úpravám účinným od 1. júna 2023](04-chapter.md)
@@ -248,6 +248,9 @@ Vyťažených bolo 76 judikatúrnych téz z 65 miestnych rozhodnutí.
 ### [§ 53](01-chapter.md)
 
 - *NS SR* [6CdoR/1/2024](judikatura/NS-SR-6CdoR-1-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/08fbedbf-2bdf-487e-abd0-38b71ed5ff1d)) — 28. 11. 2024, rozsudok, citovaná pasáž
+
+  **Zrušené rozhodnutie.** ÚS SR, IV. ÚS 224/2025 z 27. júna 2025, výrok 2, zrušil citované rozhodnutie a vec vrátil na ďalšie konanie. Ústavný súd vytkol výklad prechodného ustanovenia § 119b zákona o rodine pri posudzovaní lehoty na zapretie otcovstva (body 32 až 37). Citovaná úvaha o trovách podľa § 53 CMP vychádzala z neúspechu žalobcu v zrušenom rozsudku. Z nálezu nemožno vyvodiť, komu majú po novom rozhodnutí patriť trovy.
+
   > „V takto skončenom dovolacom konaní žalobca s dovolaním neuspel a takémuto jeho neúspechu zodpovedal (s ohľadom na povahu veci plný) procesný úspech žalovaných (jeho súperov). Dovolací súd preto, pre už vyššie spomínanú povahu konania v prejednávanej veci ako sporu (navzdory jeho legislatívnemu zaradeniu do CMP) a v súlade s úpravou z ustanovení §§ 53 a 105 CMP a § 255 ods. 1, § 262 ods. 1 a § 438 ods. 1 CSP rozhodol o nároku úspešných žalovaných na náhradu trov dovolacieho konania“
 
 ### [§ 55](01-chapter.md)
@@ -271,7 +274,7 @@ Vyťažených bolo 76 judikatúrnych téz z 65 miestnych rozhodnutí.
 
 ### [§ 62](01-chapter.md)
 
-- *NS SR* [4Cdo/210/2017](judikatura/NS-SR-4Cdo-210-2017.md) ([plný text](https://www.nsud.sk/data/att/f48/545714.f092ba.pdf)) — 23. 5. 2018, rozsudok, citovaná pasáž
+- *NS SR* [4Cdo/210/2017](judikatura/NS-SR-4Cdo-210-2017.md) ([plný text](https://www.nsud.sk/data/att/f48/545714.f092ba.pdf)) — 23. 5. 2018, uznesenie, citovaná pasáž
   > „Civilný mimosporový poriadok na rozdiel od všeobecnej úpravy v Civilnom sporovom poriadku je postavený na koncepcii úplného apelačného systému. V mimosporových konaniach zmena a dopĺňanie odvolacích dôvodov nie je obmedzená lehotou na podanie odvolania a procesnú aktivitu účastníkov konania vrátane tzv. práva novôt neobmedzuje princíp koncentrácie. Z toho vyplýva, že aj v odvolacom konaní je možné uvádzať nové skutočnosti a predkladať nové dôkazné návrhy a súd je povinný v súčinnosti s účastníkmi konania zistiť skutočný stav veci a na účely tohto zistenia vykonať všetky potrebné dôkazy, aj keď ich účastníci konania nenavrhli (čl. 6 C.m.p.).“
 
 ### [§ 120](01-chapter.md)

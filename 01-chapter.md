@@ -209,6 +209,10 @@ Ak je obsahom zápisnice o podaní (spísanej podľa § 14 alebo inak počas kon
 
 Inštitút súdneho komisára predstavuje delegáciu časti súdnej právomoci na notára, tradične najmä v konaní o dedičstve. Odsek 1 objasňuje právnu povahu poverenia – nejde o súdne rozhodnutie (teda nie je proti nemu prípustný opravný prostriedok ako proti rozhodnutiu vo veci), ale o organizačný úkon, ktorým súd určuje, kto bude v konkrétnej veci vykonávať procesné úkony a rozhodovať. Odsek 2 má kľúčový dôsledok pre kvalifikáciu výstupov notárskej činnosti – hoci úkony fakticky vykonáva notár, z hľadiska ich právnej povahy a opravných prostriedkov sa považujú za rozhodnutia a úkony súdu prvej inštancie, teda podliehajú rovnakému procesnému režimu ako rozhodnutia sudcu.
 
+**Právne posúdenie súdnym komisárom.** Najvyšší súd pripísal chybu pri určení aktív notárovi konajúcemu ako súdny komisár. Na základe dovolania generálneho prokurátora zrušil uznesenie okresného súdu o dedičstve a vec vrátil tomuto súdu (body 9, 18 a 20).
+
+*Najvyšší súd SR, uznesenie zo dňa 31. 1. 2019, [2CdoGp/1/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=132584), ECLI:SK:NSSR:2019:5316206001.1.*
+
 ### § 17
 
 **Doslovné znenie:**
@@ -285,6 +289,10 @@ Ustanovenie presne fixuje okamih začatia konania podľa toho, o ktorý z dvoch 
 
 Ustanovenie dopĺňa k všeobecným náležitostiam podania (upraveným v CSP) osobitné obsahové náležitosti návrhu na začatie mimosporového konania. Navrhovateľ musí presne označiť všetkých účastníkov a ich prípadných zástupcov, pravdivo a úplne opísať rozhodujúce skutočnosti (skutkový základ návrhu), označiť dôkazy na ich preukázanie a formulovať návrh tak, aby z neho bolo zjavné, čoho sa domáha (petit). Požiadavka pravdivosti opisu skutočností je v mimosporovej agende zdôraznená osobitne, keďže vzhľadom na zásadu vyšetrovaciu (§ 36) a spoluúčinkovaciu povinnosť účastníkov (§ 32) sa od navrhovateľa očakáva vyššia miera procesnej korektnosti než v čisto sporovom konaní ovládanom kontradiktórnosťou.
 
+**Opis rozhodujúcich skutočností.** V bode 14 súd vysvetlil, čo v návrhu chýbalo. Navrhovateľ všeobecne hodnotil zdravotný stav, no neopísal konkrétne prejavy, z ktorých vyvodzoval potrebu obmedzenia spôsobilosti.
+
+*Okresný súd Rožňava, uznesenie zo dňa 1. 4. 2022, [12Ps/1/2022](https://obcan.justice.sk/content/public/item/e7b751da-4f2d-4ad9-aabb-26bac84d1349), ECLI:SK:OSRV:2022:8322200130.3.*
+
 ### § 26
 
 **Doslovné znenie:**
@@ -293,6 +301,10 @@ Ustanovenie dopĺňa k všeobecným náležitostiam podania (upraveným v CSP) o
 > (2) Ak je splnenie povinnosti uvedenej v odseku 1 spojené s nepomernými ťažkosťami, postačí, ak účastník označí v návrhu listinné dôkazy, na ktoré sa odvoláva.
 
 Odsek 1 ukladá navrhovateľovi povinnosť predložiť spolu s návrhom listinné dôkazy, na ktoré sa vo svojich tvrdeniach odvoláva, čo umožňuje súdu už od začiatku konania posúdiť dôkaznú situáciu. Odsek 2 zmierňuje túto povinnosť tam, kde by jej doslovné splnenie bolo spojené s nepomernými ťažkosťami (napr. listina sa nachádza u tretej osoby, v cudzine, alebo je jej získanie časovo či finančne neprimerane náročné) – v takom prípade postačuje, ak účastník listinu v návrhu iba označí, a jej zabezpečenie sa presúva na ďalší priebeh dokazovania, spravidla za súčinnosti súdu uplatňujúceho vyšetrovaciu zásadu.
+
+**Označenie listiny pri nepomerných ťažkostiach.** Odvolací súd pripomenul možnosť listinu iba označiť. Osobitne však posúdil už uloženú povinnosť podľa § 235 ods. 2. Hoci navrhovateľ vysvetlil, prečo nemal súhlas na získanie správy, súd pri chýbajúcich konkrétnych tvrdeniach a nepredložení správy potvrdil zastavenie konania.
+
+*Krajský súd v Košiciach, uznesenie zo dňa 28. 2. 2023, [8Co/27/2022](https://obcan.justice.sk/content/public/item/476e6c23-28cf-4884-8314-5fd530b7163b), ECLI:SK:KSKE:2023:8322200130.1.*
 
 ### § 27
 
@@ -321,6 +333,10 @@ Zmena návrhu na začatie konania je na rozdiel od bežného sporového procesu 
 
 Odsek 1 upravuje štandardný následok späťvzatia návrhu – celkové alebo čiastočné zastavenie konania zodpovedajúce rozsahu späťvzatia. Odseky 2 a 3 však oslabujú dispozičnú voľnosť navrhovateľa v mimosporovej agende v prospech verejného záujmu a záujmov ostatných účastníkov: ak ide o vec, ktorú by bolo možné začať aj bez návrhu a súd považuje za potrebné v konaní pokračovať (typicky pri ohrození záujmu maloletého alebo inej chránenej hodnoty), zastavenie konania napriek späťvzatiu nenastane a súd v konaní pokračuje ako v konaní začatom ex offo. Rovnako súd konanie nezastaví, ak so späťvzatím z vážnych dôvodov nesúhlasí niektorý z ostatných účastníkov – tento mechanizmus chráni legitímny záujem účastníka na meritórnom vyriešení veci pred jednostranným ukončením konania navrhovateľom.
 
+**Úplné späťvzatie na pojednávaní.** Navrhovateľka vzala späť celý návrh na rozvod. Okresný súd v bodoch 2 až 6 posúdil rozsah späťvzatia spolu s osobitným pravidlom § 95 a po zistení súhlasu druhého manžela zastavil celé konanie.
+
+*Okresný súd Skalica, uznesenie zo dňa 15. 2. 2022, [1Pc/2/2021](https://obcan.justice.sk/content/public/item/1bc2f14a-f10f-44e3-b67c-86770833d20c), ECLI:SK:OSSI:2022:2721200265.6.*
+
 ### § 30
 
 **Doslovné znenie:**
@@ -343,6 +359,10 @@ Na rozdiel od typického sporového konania, kde nečinnosť strán môže vies�
 > (2) Účastníci sú povinní označiť dôkazy na preukázanie svojich skutkových tvrdení.
 
 Ustanovenie zakotvuje procesnú povinnosť účastníkov aktívne prispievať k zisteniu skutkového stavu, čo dopĺňa vyšetrovaciu zásadu uplatňovanú súdom (§ 36) – ani v mimosporovom konaní totiž nie je zisťovanie skutkového stavu výlučne vecou súdu, ale je výsledkom súčinnosti súdu a účastníkov. Povinnosť úplného a pravdivého opisu skutkových okolností (odsek 1) je prísnejšia než všeobecná procesná povinnosť tvrdenia v spore, čo zodpovedá vyššiemu verejnému záujmu na správnom zistení skutkového stavu vo veciach dotýkajúcich sa napr. maloletých alebo osobného statusu. Odsek 2 dopĺňa dôkaznú povinnosť (označenie, nie nutne predloženie dôkazov), pričom aj tu platí, že súd môže a v prípade potreby musí vykonať dôkazy aj nad rámec návrhov účastníkov.
+
+**Vzťah tvrdení a dôkazov.** Súd v bodoch 5 a 14 poukázal na predložený úryvok zápisnice. Popri ňom chýbali konkrétne skutkové okolnosti aj dôkazy, z ktorých by vyplývalo opodstatnenie zásahu do spôsobilosti.
+
+*Okresný súd Rožňava, uznesenie zo dňa 1. 4. 2022, [12Ps/1/2022](https://obcan.justice.sk/content/public/item/e7b751da-4f2d-4ad9-aabb-26bac84d1349), ECLI:SK:OSRV:2022:8322200130.3.*
 
 ### § 33
 
@@ -381,6 +401,14 @@ Toto ustanovenie je jadrom vyšetrovacej (inkvizičnej, resp. oficiálnej vyšet
 - *NS SR* [1CdoGp/2/2021](https://obcan.justice.sk/content/public/item/874a9ed6-e15a-44d9-9473-9a04eb620d49) — 25. 11. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1CdoGp-2-2021.md)
   > „Dedičský súd, t. j. notár ako súdny komisár sa pri zisťovaní majetku a dlhov poručiteľa riadi všeobecnými pravidlami dokazovania v mimosporovom konaní (§ 35 až § 37 CMP). Dedičský súd je povinný zistiť skutočný stav veci (vyšetrovací princíp), pričom nie je limitovaným dôkaznými návrhmi účastníkov konania, ani ich zhodnými skutkovými tvrdeniami.“
 
+**Zistenie skutočného stavu pri rozvode.** V bodoch 9 a 12 odvolací súd spojil vyšetrovací princíp s povinnosťou objasniť, ako manželia skutočne zabezpečujú chod domácnosti a plnia vzájomné povinnosti. Samotné zistenie, že bývajú v jednom dome, nepostačovalo na záver o možnosti obnovy spolužitia.
+
+*Krajský súd v Trnave, uznesenie zo dňa 28. 9. 2021, [25CoP/44/2021](https://obcan.justice.sk/content/public/item/bbd4ee16-f41b-4044-a473-0273be492b52), ECLI:SK:KSTT:2021:2721200265.1.*
+
+**Rozsah zisťovania pri zastavení konania.** Odvolací súd považoval skutkový podklad na zastavenie podľa § 235 ods. 3 za dostatočný. Pri námietke týkajúcej sa stanoviska prokurátora vysvetlil, že k zastaveniu došlo ešte pred dokazovaním vo veci samej, na ktoré prokurátor navrhol aj výsluch znalca.
+
+*Krajský súd v Košiciach, uznesenie zo dňa 28. 2. 2023, [8Co/27/2022](https://obcan.justice.sk/content/public/item/476e6c23-28cf-4884-8314-5fd530b7163b), ECLI:SK:KSKE:2023:8322200130.1.*
+
 ### § 36
 
 **Doslovné znenie:**
@@ -396,12 +424,20 @@ Ustanovenie konkretizuje zásadu z § 35 do podoby konkrétnej procesnej povinno
   > „Kasačný súd taktiež považuje za nepochybný záver, zastávaný v doterajšej rozhodovacej praxi najvyššieho súdu (rozhodnutia najvyššieho súdu vedené v konaniach vedených pod sp. zn. 3Asan/3/2020, sp. zn. 6Asan/4/2020, sp. zn. 8Asan/7/2020), že sa podľa aktuálnej právnej úpravy na konanie podľa § 16 ods. 5 zákona o RPVS, a teda na konanie o námietkach, na konanie podľa § 12 a na konanie o pokute, primerane použijú ustanovenia Civilného mimosporového poriadku, s výnimkou aplikácie čl. 6 CMP a § 35 a § 36 CMP, nepochybne teda ide o konanie súkromnoprávneho nesporového charakteru.“
   *Poznámka:* Rozhodnutie sa týka konaní podľa zákona č. 315/2016 Z. z. o registri partnerov verejného sektora, nie konaní upravených priamo v CMP.
 
+**Čo mal okresný súd doplniť.** Odvolací súd v bodoch 17 až 20 poukázal na neobjasnenú úlohu rodinných kontaktov pri vzniku nezhôd. Pri ďalšom dokazovaní mal okresný súd zistiť aj pohľad navrhovateľky na túto možnú príčinu rozvratu.
+
+*Krajský súd v Trnave, uznesenie zo dňa 28. 9. 2021, [25CoP/44/2021](https://obcan.justice.sk/content/public/item/bbd4ee16-f41b-4044-a473-0273be492b52), ECLI:SK:KSTT:2021:2721200265.1.*
+
 ### § 37
 
 **Doslovné znenie:**
 > Súd si môže osvojiť zhodné skutkové tvrdenia účastníkov, ak nemá pochybnosti o ich pravdivosti, len ak nie sú v rozpore s vykonaným dokazovaním.
 
 Ustanovenie umožňuje súdu procesnú ekonómiu tam, kde sa účastníci zhodujú na určitých skutkových tvrdeniach – súd tieto tvrdenia nemusí opätovne dokazovať, ak nemá pochybnosti o ich pravdivosti. Táto možnosť je však výrazne obmedzená v porovnaní so sporovým konaním, kde zhodné tvrdenia strán majú v zásade väčšiu záväznosť – v mimosporovej agende súd zhodné tvrdenia nesmie osvojiť, ak sú v rozpore s už vykonaným dokazovaním. Ide o ďalší prejav prednosti materiálnej pravdy pred procesnou zhodou účastníkov, ktorá by inak mohla byť zneužitá na obchádzanie ochrany tretích osôb (napr. maloletého dieťaťa) alebo verejného záujmu.
+
+**Dosah zhody medzi manželmi.** V bode 12 krajský súd prijal zhodné tvrdenia týkajúce sa vernosti, keďže o ich pravdivosti nevznikli pochybnosti a neodporovali dokazovaniu. Zhodu v tejto otázke nebolo možné rozšíriť na iné okolnosti rozhodujúce pre posúdenie rozvratu.
+
+*Krajský súd v Trnave, uznesenie zo dňa 28. 9. 2021, [25CoP/44/2021](https://obcan.justice.sk/content/public/item/bbd4ee16-f41b-4044-a473-0273be492b52), ECLI:SK:KSTT:2021:2721200265.1.*
 
 ### § 38
 
@@ -545,6 +581,10 @@ Základné pravidlo pre náhradu trov konania medzi účastníkmi navzájom je v
 - *NS SR* [9CdoR/2/2026](https://obcan.justice.sk/content/public/item/2743a218-2611-4511-afe2-84a075ec7e29) — 16. 6. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9CdoR-2-2026.md)
   > „Keďže neboli dané dôvody na priznanie náhrady trov konania podľa § 54 ani podľa § 55 CMP, dovolací súd aplikoval základnú úpravu náhrady trov mimosporového konania ustanovenú v § 52 CMP, podľa ktorej žiaden z účastníkov nemá nárok na náhradu trov konania.“
 
+**Trovy pri späťvzatí návrhu na rozvod.** Po úplnom späťvzatí návrhu so súhlasom druhého manžela okresný súd konanie zastavil. Vo výroku II a v bode 7 nepriznal nárok na náhradu trov ani jednému z účastníkov.
+
+*Okresný súd Skalica, uznesenie zo dňa 15. 2. 2022, [1Pc/2/2021](https://obcan.justice.sk/content/public/item/1bc2f14a-f10f-44e3-b67c-86770833d20c), ECLI:SK:OSSI:2022:2721200265.6.*
+
 ### § 53
 
 **Doslovné znenie:**
@@ -555,6 +595,9 @@ Ustanovenie zavádza výnimku zo zásady vylúčenia náhrady trov (§ 52) pre d
 **Judikatúra (z miestnych zdrojov):**
 
 - *NS SR* [6CdoR/1/2024](https://obcan.justice.sk/content/public/item/08fbedbf-2bdf-487e-abd0-38b71ed5ff1d) — 28. 11. 2024, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6CdoR-1-2024.md)
+
+  **Zrušené rozhodnutie.** ÚS SR, IV. ÚS 224/2025 z 27. júna 2025, výrok 2, zrušil citované rozhodnutie a vec vrátil na ďalšie konanie. Ústavný súd vytkol výklad prechodného ustanovenia § 119b zákona o rodine pri posudzovaní lehoty na zapretie otcovstva (body 32 až 37). Citovaná úvaha o trovách podľa § 53 CMP vychádzala z neúspechu žalobcu v zrušenom rozsudku. Z nálezu nemožno vyvodiť, komu majú po novom rozhodnutí patriť trovy.
+
   > „V takto skončenom dovolacom konaní žalobca s dovolaním neuspel a takémuto jeho neúspechu zodpovedal (s ohľadom na povahu veci plný) procesný úspech žalovaných (jeho súperov). Dovolací súd preto, pre už vyššie spomínanú povahu konania v prejednávanej veci ako sporu (navzdory jeho legislatívnemu zaradeniu do CMP) a v súlade s úpravou z ustanovení §§ 53 a 105 CMP a § 255 ods. 1, § 262 ods. 1 a § 438 ods. 1 CSP rozhodol o nároku úspešných žalovaných na náhradu trov dovolacieho konania“
 
 ### § 54
@@ -640,11 +683,21 @@ Odsek 1 vylučuje pre rozsudky o rozvode, neplatnosti alebo neexistencii manžel
 >
 > (3) Ak odvolanie neobsahuje odvolacie dôvody alebo ak sú odvolacie dôvody nezrozumiteľné, súd vyzve odvolateľa na doplnenie odvolacích dôvodov.
 
+<a name="jud-sk-62"></a>
+
+**Judikatúra k odseku 2 — postupné dopĺňanie odvolania**
+
+V konaní o rozvode a úprave práv a povinností k maloletej advokát po výzve súdu doplnil odvolací dôvod a návrh. Po predložení veci krajskému súdu doplnil aj námietku nedostatočného odôvodnenia. Ústavný súd pri preskúmaní poriadkovej pokuty vysvetlil, že možnosť dopĺňať dôvody až do rozhodnutia o odvolaní ponecháva priestor na posúdenie, či konkrétny postup advokáta sťažil konanie.
+
+Význam má aj to, kedy sa odvolateľ mohol o rozhodujúcich skutočnostiach dozvedieť. Ak by nové závažné skutočnosti nastali bezprostredne pred doplnením, požiadavka zistiť skutočný stav veci by mala prednosť pred hospodárnosťou konania. V posudzovanej veci advokát také okolnosti ani netvrdil. Ústavný súd jeho sťažnosť proti pokute odmietol ako zjavne neopodstatnenú.
+
+*ÚS SR, uznesenie z 27. 3. 2025, I. ÚS 193/2025-11, výrok a body 2 až 6, 13 až 16 a 18 až 21.*
+
 Odsek 1 rozširuje okruh prípustných odvolacích dôvodov oproti štandardnému civilnému procesu o samostatný dôvod spočívajúci v nesprávnom alebo neúplnom zistení skutkového stavu – táto širšia možnosť napadnutia skutkových záverov prvostupňového súdu je prirodzeným dôsledkom vyšetrovacej zásady a povinnosti súdu zistiť skutočný stav veci (§ 35). Odsek 2 umožňuje flexibilnú zmenu a doplnenie odvolacích dôvodov až do rozhodnutia o odvolaní, čo je výnimka z inak prísnejšieho režimu koncentrácie odvolacieho konania v spore (porov. aj § 63 o možnosti uvádzať nové skutkové tvrdenia). Odsek 3 zakotvuje procesnú povinnosť súdu vyzvať odvolateľa na doplnenie odvolania, ak neobsahuje odvolacie dôvody vôbec, alebo sú nezrozumiteľné – ide o prejav poučovacej povinnosti súdu smerujúcej k tomu, aby formálny nedostatok podania nezmaril meritórne posúdenie odvolania.
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [4Cdo/210/2017](https://www.nsud.sk/data/att/f48/545714.f092ba.pdf) — 23. 5. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Cdo-210-2017.md)
+- *NS SR* [4Cdo/210/2017](https://www.nsud.sk/data/att/f48/545714.f092ba.pdf) — 23. 5. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Cdo-210-2017.md)
   > „Civilný mimosporový poriadok na rozdiel od všeobecnej úpravy v Civilnom sporovom poriadku je postavený na koncepcii úplného apelačného systému. V mimosporových konaniach zmena a dopĺňanie odvolacích dôvodov nie je obmedzená lehotou na podanie odvolania a procesnú aktivitu účastníkov konania vrátane tzv. práva novôt neobmedzuje princíp koncentrácie. Z toho vyplýva, že aj v odvolacom konaní je možné uvádzať nové skutočnosti a predkladať nové dôkazné návrhy a súd je povinný v súčinnosti s účastníkmi konania zistiť skutočný stav veci a na účely tohto zistenia vykonať všetky potrebné dôkazy, aj keď ich účastníci konania nenavrhli (čl. 6 C.m.p.).“
 
 ### § 63
@@ -662,6 +715,10 @@ Ustanovenie zásadne prelamuje systém neúplnej apelácie (obmedzenie nových s
   > „Na rozdiel od všeobecnej úpravy je v mimosporovom konaní zavedený systém úplnej apelácie, teda ešte aj v odvolacom konaní je možné prednášať nové skutočnosti a predkladať nové dôkazné návrhy, t. j. v zásade sú prípustné tzv. novoty v odvolacom konaní. Vzhľadom na zásadu uvedenú v čl. 6 CMP, a to povinnosť súdu zistiť skutočný stav veci (uplatnenie vyšetrovacieho princípu), v mimosporovom konaní možno odvolanie odôvodniť aj tým, že súd prvej inštancie nesprávne alebo neúplne zistil skutočný stav veci. V odvolacom konaní teda odvolací súd vykonáva ďalšie úkony smerujúce k zisteniu skutočného stavu veci.“
 - *NS SR* [4CdoR/13/2023](https://obcan.justice.sk/content/public/item/ebadac18-d021-4b5a-ad0b-7fafef4abfac) — 24. 10. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4CdoR-13-2023.md)
   > „Dovolací súd zdôrazňuje, že vo veciach starostlivosti súdu o maloletých možno v odvolacom konaní uvádzať nové skutkové tvrdenia a predkladať nové dôkazné návrhy (§ 63 CMP). Súd je povinný zistiť skutočný stav veci a vykonať aj iné dôkazy, ako navrhli účastníci, ak je to na zistenie skutočného stavu veci potrebné (§ 35 a § 36 CMP).“
+
+**Nové tvrdenia a návrhy v odvolaní.** Pri rozhodovaní o výživnom po rozvode ústavný súd spojil úplnú apeláciu s povinnosťou zistiť skutočný stav. Účastníci môžu nové skutkové tvrdenia a dôkazné návrhy predložiť až do rozhodnutia o odvolaní. Súd posúdi, ktoré dôkazy vykoná. Ak zistí medzery v skutkových zisteniach, musí sa zaoberať aj [doplnením dokazovania podľa § 68](#judex-cmp-68).
+
+*ÚS SR, nález, 21. 11. 2024, I. ÚS 470/2024-35, [ECLI:SK:USSR:2024:1.US.470.2024.2](https://www.ustavnysud.sk/docDownload/9584f0eb-bf3e-423b-af75-875978e95cf9), body 18 až 20.*
 
 ### § 64
 
@@ -715,6 +772,10 @@ Na rozdiel od niektorých typov sporového konania, kde je odvolací súd pri pr
 - *NS SR* [4Cdo/157/2022](https://obcan.justice.sk/content/public/item/8f47b060-7af8-4a07-80ee-3b3232d04505) — 27. 10. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Cdo-157-2022.md)
   > „Mimosporové konania sú ovládané princípom oficiality, z ktorého okrem iného vyplýva, že v odvolacom konaní platí zásada neviazanosti odvolacieho súdu rozsahom odvolania vo veciach, ktoré možno začať bez návrhu, ako aj zásada neviazanosti odvolacieho súdu odvolacími dôvodmi. Právna úprava odvolacieho konania v mimosporových konaniach teda neobmedzuje odvolací súd na preskúmanie odvolania len z dôvodov, ktoré uviedol účastník v odvolaní. V praxi to znamená, že ak odvolací súd v priebehu preskúmavania odvolania podaného účastníkom, rozhodnutia a postupu súdu prvej inštancie zistí, že je daný ďalší, účastníkom neuplatnený odvolací dôvod, môže preskúmať vec aj z tohto dôvodu. Z uvedeného vyplýva, že odvolací súd môže preskúmať rozhodnutie z pohľadu všetkých prípustných odvolacích dôvodov.“
 
+**Prieskum nad rámec právneho posúdenia.** V bode 6 súd zaznamenal odvolací dôvod podľa § 365 ods. 1 písm. h) CSP a vysvetlil rozsah prieskumu. V bode 18 popri nesprávnom právnom posúdení zistil aj nevykonanie potrebných dôkazov podľa písm. e).
+
+*Krajský súd v Trnave, uznesenie zo dňa 28. 9. 2021, [25CoP/44/2021](https://obcan.justice.sk/content/public/item/bbd4ee16-f41b-4044-a473-0273be492b52), ECLI:SK:KSTT:2021:2721200265.1.*
+
 ### § 67
 
 **Doslovné znenie:**
@@ -744,6 +805,20 @@ Ustanovenie priznáva odvolaciemu súdu v mimosporovej agende širšie dokazovac
   > „Uvedené ustanovenie zakotvuje povinnosť súdu zopakovať alebo doplniť dokazovanie, ak to je potrebné na to, aby bol skutočný stav zistený riadne a dôsledne. Z uvedeného vyplýva, že len čo sa odvolací súd domnieva, že súd prvej inštancie nedostatočne zistil skutkový stav, má sám povinnosť ho riadne zistiť, a to doplnením alebo zopakovaním dokazovania. Nedostatočne zistený skutkový stav môže byť dôsledkom toho, že súd na základe vykonaných dôkazov dospel k nesprávnym skutkovým zisteniam; vtedy prichádza do úvahy zopakovanie dokazovania. Doplnenie dokazovania prichádza do úvahy zase vtedy, ak súd prvej inštancie nevykonal dôkaz, ktorý strana navrhla, alebo ak súd sám ex offo považuje za potrebné dôkaz vykonať. Na tento účel odvolací súd nariadi pojednávanie.“
 - *NS SR* [8CdoR/9/2025](https://obcan.justice.sk/content/public/item/bdebf251-8614-4600-acbb-f68142aaf824) — 26. 11. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8CdoR-9-2025.md)
   > „V zmysle CMP odvolací súd pritom dokazovanie zopakuje alebo doplní, (len) ak to pre zistenie skutočného stavu veci považuje za nevyhnutné (§ 68 CMP). O tom, či je potrebné vo veci zopakovať alebo doplniť dokazovanie, rozhoduje odvolací súd.“
+
+<a name="judex-cmp-68"></a>
+
+**Kedy je doplnenie dokazovania nevyhnutné.** V konaní o výživnom krajský súd sám zistil nedostatky v objasnení príjmov a majetkových pomerov rodičov a potrieb dieťaťa. Podľa ústavného súdu mal na pojednávaní dokazovanie zopakovať alebo doplniť. Zo spisu nevyplývala prekážka, ktorá by mu v tom bránila. Ústavný súd zrušil uznesenie, ktorým krajský súd vec znova vrátil na prvý stupeň.
+
+*ÚS SR, nález, 21. 11. 2024, I. ÚS 470/2024-35, [ECLI:SK:USSR:2024:1.US.470.2024.2](https://www.ustavnysud.sk/docDownload/9584f0eb-bf3e-423b-af75-875978e95cf9), výroky 1 a 2 a body 4 a 17 až 24.*
+
+V spore o úpravu styku naopak odvolací súd považoval zistenia za dostatočné a stotožnil sa so skutkovými aj právnymi závermi súdu prvej inštancie. Podľa najvyššieho súdu v tomto prípade neporušil právo otca na spravodlivý proces tým, že dokazovanie nezopakoval a v odôvodnení znova nevymenoval všetky dôkazy. Dovolanie otca zamietol.
+
+*NS SR, [8CdoR/9/2025](https://obcan.justice.sk/content/public/item/bdebf251-8614-4600-acbb-f68142aaf824), rozsudok z 26. 11. 2025, ECLI:SK:NSSR:2025:3822204576.1, body 18.1 a 18.2 a 31.*
+
+**Dokazovanie v odvolacom konaní.** Krajský súd v bodoch 6 a 18 až 20 vysvetlil, prečo na zrušenie zamietavého rozsudku nepotreboval dokazovanie sám doplniť. Rozsah chýbajúcich zistení o rozvrate viedol k tomu, že doplnenie až na odvolacom súde nepovažoval za účelné.
+
+*Krajský súd v Trnave, uznesenie zo dňa 28. 9. 2021, [25CoP/44/2021](https://obcan.justice.sk/content/public/item/bbd4ee16-f41b-4044-a473-0273be492b52), ECLI:SK:KSTT:2021:2721200265.1.*
 
 ### § 69
 
@@ -853,7 +928,7 @@ Ustanovenie prenáša princíp neviazanosti súdu rozsahom opravného prostriedk
 
 - *NS SR* [5CdoR/17/2023](https://obcan.justice.sk/content/public/item/f5c733bc-cd5a-4986-aa3c-8e27f0dc729b) — 25. 1. 2024, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5CdoR-17-2023.md)
   > „Ak dovolateľka v tejto súvislosti poukázala na § 77 CMP, v zmysle ktorého dovolací súd nie je viazaný rozsahom dovolania vo veciach, v ktorých možno začať konanie aj bez návrhu, žiada sa uviesť, že konaním, ktoré možno začať aj bez návrhu je aj (vychádzajúc z § 121 CMP) konanie o priznaní, obmedzení alebo o pozbavení rodičovských práv a povinností alebo o pozastavení ich výkonu. Z právnej úpravy Civilného sporového poriadku možno ale vyvodiť, že rozsahom dovolania (§ 439 CSP) treba rozumieť napadnuté výroky rozhodnutia odvolacieho súdu, dôvodmi dovolania sú námietky uvedené dovolateľom podľa ustanovení § 431 CSP a § 432 CSP. Rozsahom dovolania teda nemožno rozumieť revíziu skutkových zistení (skutočného stavu veci) urobených (zisteného) v právoplatne skončenom konaní súdov nižších inštancií.“
-- *NS SR* [3Cdo/88/2017](https://obcan.justice.sk/content/public/item/6192ab7d-d3e1-47cc-b6be-bc9e6a876dd3) — 19. 3. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Cdo-88-2017.md)
+- *NS SR* [3Cdo/88/2017](https://obcan.justice.sk/content/public/item/6192ab7d-d3e1-47cc-b6be-bc9e6a876dd3) — 19. 3. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Cdo-88-2017.md)
   > „Dovolací súd je dovolacími dôvodmi viazaný (§ 440 CSP). Dovolacím dôvodom je nesprávnosť vytýkaná v dovolaní (porovnaj § 428 CSP). Dovolací súd nie je viazaný rozsahom dovolania vo veciach, v ktorých možno začať konanie aj bez návrhu (§ 77 CMP). Rozsahom dovolania (kvantitatívnou stránkou dovolania) sa rozumie dovolateľom vykonané určenie toho, či napáda všetky výroky rozhodnutia odvolacieho súdu, alebo len niektorý (niektoré) z nich.“
 
 ### § 77a
@@ -885,6 +960,10 @@ Dovolanie generálneho prokurátora predstavuje mimoriadny opravný prostriedok 
   >
   > „Včasné podanie dovolania právneho otca treba v zmysle § 78 ods. 1 CMP považovať za iný opravný prostriedok, ktorým sa môže (aj keď nemusí) dosiahnuť náprava. Za takej situácie, pred rozhodnutím dovolacieho súdu o dovolaní právneho otca, potom dovolanie generálneho prokurátora nie je prípustné - ide o predčasne podaný subsidiárny opravný prostriedok.“
 
+**Ochrana práv spoločnosti a právna istota.** Pri nesprávnom zahrnutí obchodného podielu do dedičstva súd v bode 19 zohľadnil možný zásah do majetku spoločnosti aj nad rámec zdedeného majetku. Iný prostriedok nápravy nebol dostupný. Potreba zrušenia uznesenia preto prevážila nad záujmom na jeho nezmeniteľnosti.
+
+*Najvyšší súd SR, uznesenie zo dňa 31. 1. 2019, [2CdoGp/1/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=132584), ECLI:SK:NSSR:2019:5316206001.1.*
+
 ### § 79
 
 **Doslovné znenie:**
@@ -909,6 +988,10 @@ Odsek 1 stanovuje ako všeobecné pravidlo viazanosť generálneho prokurátora 
   > „Podľa § 13 ods. 1 CMP prokurátor môže vstúpiť do začatého konania okrem konania o rozvod manželstva.“
   >
   > „Z ustanovení § 80 a § 13 ods. 1 CMP vyplýva, že v konaní o zapretie otcovstva je dovolanie generálneho prokurátora prípustné, či už na podnet alebo bez podnetu.“
+
+**Podnet dotknutej spoločnosti.** Podnet na dovolanie dala spoločnosť, ktorej obchodný podiel súd zahrnul do dedičstva. Generálny prokurátor napadol nesprávne určenie aktív. V bode 19 dovolací súd výslovne prihliadol na ochranu práv spoločnosti (body 2, 6 a 19).
+
+*Najvyšší súd SR, uznesenie zo dňa 31. 1. 2019, [2CdoGp/1/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=132584), ECLI:SK:NSSR:2019:5316206001.1.*
 
 ### § 81
 
@@ -949,6 +1032,10 @@ Ustanovenie taxatívne vymenúva deväť dovolacích dôvodov, ktoré možno roz
   >
   > „Keďže v predmetnej veci došlo k vydaniu rozhodnutia, ktoré vydal notár ako súdny komisár, bez poverenia zo strany súdu, dovolací súd sa stotožnil s názorom generálného prokurátora, že v danom prípade rozhodnutie vydal notár, ktorý nebol vo veci poverený, ide o takú fundamentálnu chybu, ktorá aj v budúcnosti môže spochybňovať rozhodnutie o dedičstve či už jedným z dedičov, veriteľmi poručiteľa alebo dotknutými tretími osobami, čo môže vyvolať stav neželanej právnej neistoty.“
 
+**Právna kvalifikácia aktíva.** Dôvod podľa písmena i) spočíval v zaradení obchodného podielu, ktorý dedička podľa osobitného predpisu nemohla nadobudnúť. V bodoch 17 až 19 najvyšší súd posudzoval samotnú povahu dediteľného práva. Výšku vyrovnacieho podielu nevypočítaval.
+
+*Najvyšší súd SR, uznesenie zo dňa 31. 1. 2019, [2CdoGp/1/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=132584), ECLI:SK:NSSR:2019:5316206001.1.*
+
 ### § 84
 
 **Doslovné znenie:**
@@ -969,6 +1056,10 @@ Ustanovenie zabezpečuje informovanosť o výsledku dovolacieho konania nielen �
 > Na konanie o dovolaní generálneho prokurátora sa primerane použijú ustanovenia Civilného sporového poriadku o konaní na dovolacom súde, ak tento zákon neustanovuje inak.
 
 Ustanovenie uzatvára úpravu tohto mimoriadneho opravného prostriedku odkazom na primeranú (nie doslovnú) aplikáciu všeobecných ustanovení CSP o dovolacom konaní, pokiaľ CMP v predchádzajúcich ustanoveniach (§ 78 až § 85) neustanovuje osobitný režim. Ide o typickú legislatívno-technickú konštrukciu subsidiarity, ktorá zabraňuje duplicitnej úprave procesných otázok spoločných pre všetky typy dovolacieho konania (napr. zloženie senátu, forma rozhodnutia, právne účinky zrušujúceho rozhodnutia).
+
+**Spôsob rozhodnutia o dovolaní generálneho prokurátora.** V bode 20 najvyšší súd prostredníctvom § 86 použil § 438 ods. 1, § 449 ods. 1 a § 450 CSP. Zrušil uznesenie o dedičstve a vrátil vec okresnému súdu na ďalšie konanie.
+
+*Najvyšší súd SR, uznesenie zo dňa 31. 1. 2019, [2CdoGp/1/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=132584), ECLI:SK:NSSR:2019:5316206001.1.*
 
 ### § 87
 
@@ -1049,6 +1140,10 @@ Okruh účastníkov konania o rozvod je jednoznačne vymedzený na oboch manžel
 
 Ustanovenie modifikuje všeobecný režim späťvzatia návrhu (§ 29) pre špecifiká rozvodového konania – ak druhý manžel so späťvzatím návrhu na rozvod nesúhlasí, súd konanie nezastaví, ale pokračuje v konaní o pôvodnom návrhu. Táto úprava chráni legitímny záujem manžela, ktorý si praje rozvod dosiahnuť, pred jednostranným zmarením konania druhým manželom prostredníctvom odmietnutia súhlasu so späťvzatím, ktoré by inak druhá strana nemohla iniciatívne dosiahnuť. Odsek 2 časovo obmedzuje potrebu tohto súhlasu – kým odporcovi nebol návrh na rozvod doručený, ešte sa nestal aktívnym účastníkom brániacim svoje procesné postavenie, a preto sa jeho súhlas so späťvzatím nevyžaduje.
 
+**Späťvzatie po doručení návrhu.** V bodoch 5 a 6 okresný súd odlíšil situáciu pred doručením návrhu od prejednávanej veci. Návrh už bol druhému manželovi doručený a ten so späťvzatím výslovne súhlasil. Súd preto konanie zastavil bez rozhodnutia o rozvode.
+
+*Okresný súd Skalica, uznesenie zo dňa 15. 2. 2022, [1Pc/2/2021](https://obcan.justice.sk/content/public/item/1bc2f14a-f10f-44e3-b67c-86770833d20c), ECLI:SK:OSSI:2022:2721200265.6.*
+
 ### § 96
 
 **Doslovné znenie:**
@@ -1057,6 +1152,10 @@ Ustanovenie modifikuje všeobecný režim späťvzatia návrhu (§ 29) pre špec
 > (2) Ak je to účelné a umožňujú to okolnosti prejednávanej veci, môže súd účastníkov vyzvať, aby sa o zmierne riešenie pokúsili mediáciou.
 
 Ustanovenie zakotvuje zmierovaciu (konciliačnú) funkciu súdu v rozvodovom konaní – súd nie je len pasívnym rozhodcom o dôvodnosti rozvodu, ale má aktívne usilovať o odstránenie príčin rozvratu manželstva a o zmierenie manželov, čo zodpovedá spoločenskému záujmu na zachovaní funkčných manželstiev, kde je to možné. Odsek 2 dopĺňa túto funkciu o možnosť odporúčania mediácie ako mimosúdneho nástroja na dosiahnutie zmierneho riešenia, ak to okolnosti prípadu umožňujú – ide o fakultatívny nástroj, ktorý súd použije podľa vlastnej úvahy o vhodnosti a účelnosti v danom prípade.
+
+**Mediácia po vrátení veci.** V bode 20 krajský súd ponechal okresnému súdu na zváženie, či je vzhľadom na okolnosti prípadu ďalší pokus o zmierne riešenie mediáciou účelný a možný. Z uznesenia nevyplýva, že by sa mediácia uskutočnila.
+
+*Krajský súd v Trnave, uznesenie zo dňa 28. 9. 2021, [25CoP/44/2021](https://obcan.justice.sk/content/public/item/bbd4ee16-f41b-4044-a473-0273be492b52), ECLI:SK:KSTT:2021:2721200265.1.*
 
 ### § 97
 
@@ -1082,6 +1181,10 @@ Ustanovenie umožňuje manželom spoločne dosiahnuť prerušenie rozvodového k
 > Ak jeden z manželov stratí procesnú subjektivitu skôr, ako sa konanie právoplatne skončilo, súd konanie zastaví; ak bol vydaný rozsudok, súd ho uznesením zruší a konanie zastaví.
 
 Rozvodové konanie je z povahy veci naviazané na existenciu oboch manželov ako subjektov s procesnou spôsobilosťou – ak jeden z manželov (typicky smrťou) stratí procesnú subjektivitu ešte pred právoplatným skončením konania, manželstvo v takom prípade zaniká smrťou, a preto ďalšie vedenie rozvodového konania stráca zmysel; súd ho zastaví. Ak by medzitým už bol vydaný (ešte neprávoplatný) rozsudok o rozvode, zákon ukladá súdu povinnosť tento rozsudok uznesením zrušiť a následne konanie zastaviť, aby nezostalo v právnom poriadku nekonzistentné, hoci neprávoplatné rozhodnutie popri už nastalom zániku manželstva smrťou.
+
+**Strata procesnej subjektivity pri rozvode.** Krajský súd vysvetlil, že smrťou manžela počas konania zaniká manželstvo a odpadá predmet rozvodu. Ak rozsudok už bol vyhlásený, ale ešte nenadobudol právoplatnosť, súd ho zruší a konanie zastaví. Tvrdeným zdravotným stavom v čase podania návrhu na rozvod navrhovateľ zrušenie skoršieho rozsudku podľa § 99 nedosiahol.
+
+*Krajský súd v Košiciach, uznesenie zo dňa 28. 2. 2023, [8Co/27/2022](https://obcan.justice.sk/content/public/item/476e6c23-28cf-4884-8314-5fd530b7163b), ECLI:SK:KSKE:2023:8322200130.1.*
 
 ### § 100
 

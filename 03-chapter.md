@@ -104,6 +104,10 @@ PIATA HLAVA — Konania v niektorých veciach právnických osôb
 
 Ustanovenie má taxatívny výpočtový (katalogizačný) charakter — vymedzuje jedenásť typov konaní, ktoré zákon subsumuje pod spoločné označenie „konania v niektorých veciach právnických osôb", predovšetkým obchodných spoločností a družstiev. Spoločným menovateľom je väzba na existenciu, zmenu, zánik alebo vnútorné pomery právnickej osoby, ktorá si vyžaduje osobitnú procesnú úpravu odlišnú od štandardného sporového konania — ide typicky o otázky, kde výsledok konania pôsobí voči širokému okruhu osôb (spoločníkom, veriteľom, tretím osobám) a kde prevažuje verejný záujem na riadnom fungovaní a transparentnosti právnických osôb nad individuálnym záujmom jednotlivých účastníkov. Nasledujúce ustanovenia tejto hlavy upravujú spoločnú príslušnosť a základné procesné pravidlá pre tieto konania, pričom pre niektoré z nich (najmä zrušenie spoločnosti, dodatočná likvidácia, potvrdenie audítora) zákon ďalej stanovuje osobitnú podrobnú úpravu.
 
+**Návrh na poverenie a oprávnenie zvolať schôdzu.** V spore o schôdzu družstva z roku 2014 krajský súd pri zmienke o možnosti žiadať súd o poverenie odkázal na vtedajší § 200e ods. 1 písm. f) OSP a od 1. júla 2016 na § 304 písm. f) CMP. To hovorí o valnom zhromaždení. Okruh oprávnených osôb súd viazal na hmotnoprávnu úpravu. O samotnom poverení v tomto spore nerozhodoval (bod 36).
+
+*Krajský súd v Trenčíne, rozsudok zo dňa 19. 3. 2019, [16Cob/106/2018](https://obcan.justice.sk/content/public/item/98e6e673-82ab-4e71-bdc8-a8608ecbba02), ECLI:SK:KSTN:2019:3514204006.3.*
+
 ### § 305
 
 **Doslovné znenie:**

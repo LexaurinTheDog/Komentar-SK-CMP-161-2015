@@ -1,5 +1,7 @@
 # NS SR 6CdoR/1/2024
 
+**Zrušené rozhodnutie.** ÚS SR, IV. ÚS 224/2025 z 27. júna 2025, výrok 2, zrušil citované rozhodnutie a vec vrátil na ďalšie konanie. Ústavný súd vytkol výklad prechodného ustanovenia § 119b zákona o rodine pri posudzovaní lehoty na zapretie otcovstva (body 32 až 37). Citovaná úvaha o trovách podľa § 53 CMP vychádzala z neúspechu žalobcu v zrušenom rozsudku. Z nálezu nemožno vyvodiť, komu majú po novom rozhodnutí patriť trovy.
+
 | | |
 |---|---|
 | Súd | Najvyšší súd Slovenskej republiky |
